@@ -886,7 +886,8 @@ body::before {
 .floating-back-btn {
   position: fixed;
   z-index: 85;
-  top: max(0.85rem, env(safe-area-inset-top, 0px));
+  /* Below the sticky mobile header (h-11) so it never covers the logo. */
+  top: calc(2.75rem + 0.6rem + env(safe-area-inset-top, 0px));
   left: max(0.85rem, env(safe-area-inset-left, 0px));
   display: flex;
   align-items: center;
@@ -2284,4 +2285,36 @@ body::before {
 h1, h2, h3, .font-display {
   font-family: var(--font-display);
   letter-spacing: -0.02em;
+}
+
+/* Subtle scroll-in for cards and tiles; CSS-only, skipped where unsupported or reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .product-card,
+    .category-tile {
+      animation: bb-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+  .hero-tile {
+    animation: bb-float 7s ease-in-out infinite;
+  }
+}
+
+@keyframes bb-rise {
+  from {
+    opacity: 0.35;
+    transform: translateY(14px);
+  }
+}
+
+@keyframes bb-float {
+  50% {
+    translate: 0 -6px;
+  }
+}
+
+.hero-showroom {
+  background: radial-gradient(60% 70% at 50% 0%, rgba(var(--accent-rgb), 0.12), transparent 70%);
 }

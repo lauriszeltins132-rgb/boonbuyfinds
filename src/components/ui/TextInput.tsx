@@ -50,7 +50,9 @@ export default function TextInput({
           value={value}
           placeholder={placeholder}
           onChange={(event) => onChange(event.target.value)}
-          className={`control-input ${icon ? "pl-11" : ""} ${fullWidth ? "w-full" : ""}`}
+          // Inline: .control-input padding is unlayered CSS and beats the pl-11 utility.
+          style={icon ? { paddingLeft: "2.75rem" } : undefined}
+          className={`control-input ${fullWidth ? "w-full" : ""}`}
         />
       </div>
     </div>

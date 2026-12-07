@@ -26,4 +26,13 @@ describe("buildProductMetaTitleDetailed", () => {
     assert.equal(title.includes("Nike Nike"), false);
     assert.match(title, /^Nike Slippers/);
   });
+
+  it("omits homepage feed names like Trending Now", () => {
+    const title = buildProductMetaTitleDetailed({
+      name: "Nike Slippers",
+      brand: "Nike",
+      category: "Trending Now",
+    });
+    assert.equal(title, "Nike Slippers Find — QC Photos & BoonBuy Link");
+  });
 });

@@ -4,7 +4,12 @@ import { DEFAULT_AGENT_ID, buildAgentProductUrl } from "@/lib/agents";
 import type { Product } from "@/lib/types";
 import { trackProductContext } from "@/lib/analytics-events";
 
-type BuyLocation = "product_card" | "product_page" | "product_modal" | "daily_drop";
+type BuyLocation =
+  | "product_card"
+  | "product_page"
+  | "product_page_sticky"
+  | "product_modal"
+  | "daily_drop";
 
 type BuyWithAgentButtonProps = {
   product: Product;

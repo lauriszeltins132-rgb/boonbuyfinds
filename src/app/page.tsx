@@ -20,8 +20,9 @@ import RecentlyViewedRail from "@/components/RecentlyViewedRail";
 import SchemaScript from "@/components/SchemaScript";
 import ServerDiscoveryRail from "@/components/ServerDiscoveryRail";
 import { SITE_DESCRIPTION, SITE_NAME } from "@/lib/constants";
-import { getHomepageSurfaceRails } from "@/lib/homepage-rails";
+import { getHomepageEditorsPicks, getHomepageSurfaceRails } from "@/lib/homepage-rails";
 import { getCategories } from "@/lib/products";
+import { getListingKey } from "@/lib/affiliate-source";
 import { buildWebPageSchema } from "@/lib/schema";
 import { buildHomepageMetadata } from "@/lib/seo";
 
@@ -33,6 +34,18 @@ export const revalidate = 3600;
 export default async function HomePage() {
   const categories = getCategories();
   const rails = getHomepageSurfaceRails(6);
+  const railProducts = [
+    rails.popularToday,
+    rails.latestFinds,
+    rails.bestUnder50,
+    rails.nikeFinds,
+    rails.monclerFinds,
+  ].flat();
+  const heroPicks = getHomepageEditorsPicks(
+    8,
+    new Set(railProducts.map((product) => product.id)),
+    new Set(railProducts.map(getListingKey))
+  );
 
   return (
     <>
@@ -45,7 +58,7 @@ export default async function HomePage() {
         })}
       />
 
-      <DiscoveryHero />
+      <DiscoveryHero products={heroPicks} />
 
       <nav aria-label="BoonBuy resources" className="px-4 pb-2 sm:px-6">
         <ul className="mx-auto flex max-w-7xl flex-wrap gap-2">
@@ -77,6 +90,8 @@ export default async function HomePage() {
         preloadImages
       />
 
+      <HomepageCategories categories={categories} />
+
       <LazyMount minHeight={320} rootMargin="240px 0px">
         <ServerDiscoveryRail
           title="Latest Finds"
@@ -86,7 +101,6 @@ export default async function HomePage() {
         />
       </LazyMount>
 
-      <HomepageCategories categories={categories} />
       <HomepageBrands />
 
       {rails.bestUnder50.length > 0 ? (

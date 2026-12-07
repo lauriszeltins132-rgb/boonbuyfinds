@@ -220,8 +220,11 @@ export function buildProductMetaTitleDetailed(options: {
   const { name, brand, category } = options;
   const lead = joinBrandAndProductName(name, brand);
   // Skip category when it already appears in the lead (e.g. "Nike Shoes" + category Shoes).
+  // "Trending Now" / "Latest Finds" are homepage feeds, not product types nobody searches for.
   const cat =
-    category && !lead.toLowerCase().includes(category.trim().toLowerCase())
+    category &&
+    !/^(trending now|latest finds)$/i.test(category.trim()) &&
+    !lead.toLowerCase().includes(category.trim().toLowerCase())
       ? ` ${category.trim()}`
       : "";
   return truncateMetaTitle(`${lead}${cat} Find — QC Photos & BoonBuy Link`, 70);

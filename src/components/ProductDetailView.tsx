@@ -23,6 +23,7 @@ import { trackProductContext, trackSaveClick } from "@/lib/analytics-events";
 import { resolveProductDisplayImage } from "@/lib/product-image-presentation";
 import HowToBuySteps from "./HowToBuySteps";
 import ProductImage from "./ProductImage";
+import ProductStickyBuyBar from "./ProductStickyBuyBar";
 import BuyWithAgentButton from "./agents/BuyWithAgentButton";
 import ProductAiActions from "./ai/ProductAiActions";
 
@@ -149,6 +150,30 @@ export default function ProductDetailView({
             <span className="rounded-full border border-border px-3 py-1.5 text-xs font-bold uppercase text-muted">
               {source}
             </span>
+            <span className="ml-auto flex gap-1.5">
+              <button
+                type="button"
+                onClick={() => {
+                  if (!saved) trackSaveClick(product.id, "product_page");
+                  toggleWishlist(product.id);
+                }}
+                aria-pressed={saved}
+                className={`rounded-full border px-3 py-1.5 text-xs font-bold ${
+                  saved
+                    ? "border-accent bg-accent text-white"
+                    : "border-border text-foreground hover:border-accent/40"
+                }`}
+              >
+                {saved ? "♥ Saved" : "♥ Save"}
+              </button>
+              <button
+                type="button"
+                onClick={() => shareProduct().catch(() => {})}
+                className="rounded-full border border-border px-3 py-1.5 text-xs font-bold hover:border-accent/40"
+              >
+                {copied ? "Link copied" : "Share"}
+              </button>
+            </span>
           </div>
 
           <div className="mt-6 inline-flex flex-col gap-2 rounded-2xl border border-accent/20 bg-accent/8 px-5 py-4">
@@ -177,7 +202,7 @@ export default function ProductDetailView({
             />
           </div>
 
-          <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+          <div id="pdp-primary-cta" className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             {product.affiliate_link && (
               <BuyWithAgentButton
                 product={product}
@@ -225,42 +250,17 @@ export default function ProductDetailView({
 
           <HowToBuySteps />
 
-          <div className="mt-6 flex flex-wrap gap-2">
-            <button
-              type="button"
-              onClick={() => {
-                if (!saved) trackSaveClick(product.id, "product_page");
-                toggleWishlist(product.id);
-              }}
-              className={`rounded-full border px-5 py-2.5 text-sm font-bold ${
-                saved
-                  ? "border-accent bg-accent text-white"
-                  : "border-border text-foreground hover:border-accent/40"
-              }`}
-            >
-              {saved ? "Saved" : "Save"}
-            </button>
-            <button
-              type="button"
-              onClick={shareProduct}
-              className="rounded-full border border-border px-5 py-2.5 text-sm font-bold text-foreground hover:border-accent/40"
-            >
-              Share
-            </button>
-            <button
-              type="button"
-              onClick={copyLink}
-              className="rounded-full border border-border px-5 py-2.5 text-sm font-bold text-foreground hover:border-accent/40"
-            >
-              {copied ? "Copied" : "Copy link"}
-            </button>
-          </div>
-
           <div className="mt-4">
             <DataFreshness variant="block" label="Catalog synced" />
           </div>
         </div>
       </div>
+      <ProductStickyBuyBar
+        product={product}
+        name={facts.displayName}
+        price={formatProductPrice(product.price, currency, product.price_conflict)}
+        targetId="pdp-primary-cta"
+      />
     </section>
   );
 }

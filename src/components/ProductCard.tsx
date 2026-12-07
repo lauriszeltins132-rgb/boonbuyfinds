@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useMemo } from "react";
 import type { Product } from "@/lib/types";
 import { getDisplayProductName, getDisplayBrand } from "@/lib/product-validation";
 import { formatProductPrice, getPriceStatus } from "@/lib/pricing";
@@ -58,7 +58,6 @@ export default function ProductCard({
 }: ProductCardProps) {
   const { currency } = usePreferences();
   const { isInWishlist, toggleWishlist } = useWishlist();
-  const [copied, setCopied] = useState(false);
   const saved = isInWishlist(product.id);
   const displayName = getDisplayProductName(product);
   const brand = getDisplayBrand(product);
@@ -74,27 +73,19 @@ export default function ProductCard({
   );
   const freshness = display?.freshness ?? null;
 
-  async function handleCopy() {
-    const url = `${window.location.origin}${productHref}`;
-    await navigator.clipboard.writeText(url);
-    setCopied(true);
-    window.setTimeout(() => setCopied(false), 1500);
-  }
-
   function openProduct() {
     if (onOpen) onOpen(product);
   }
 
-  const iconBtn =
-    "flex h-8 w-8 items-center justify-center rounded-full border border-border text-muted transition-colors hover:border-accent/40 hover:text-accent";
+  const priceExact = getPriceStatus(product.price) === "exact";
 
   return (
     <article
-      className={`product-card group flex h-full flex-col overflow-hidden rounded-xl border border-border bg-panel active:scale-[0.99] sm:rounded-2xl ${
+      className={`product-card group flex h-full flex-col overflow-hidden rounded-xl border border-border bg-panel transition-[border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-accent/40 active:scale-[0.99] sm:rounded-2xl ${
         compact ? "text-[12px] sm:text-[13px]" : ""
       }`}
     >
-      <div className="product-card-media">
+      <div className="product-card-media relative">
         <Link
           href={productHref}
           className="product-image-shell product-image-shell--card product-image-hover relative block aspect-square overflow-hidden"
@@ -109,13 +100,31 @@ export default function ProductCard({
             productHref={productHref}
             priority={priority}
           />
-          <div className="product-card-hover-hint bg-gradient-to-t from-background/55 to-transparent px-3 py-2.5 opacity-0 transition-opacity group-hover:opacity-100">
-            <p className="text-[10px] font-bold uppercase tracking-wider text-accent">
-              View details
-            </p>
-          </div>
         </Link>
         <ProductBadges badges={badges} />
+        <button
+          type="button"
+          onClick={() => {
+            if (!saved) trackSaveClick(product.id, "product_card");
+            toggleWishlist(product.id);
+          }}
+          aria-label={saved ? "Remove from saved" : "Save item"}
+          aria-pressed={saved}
+          className={`absolute right-2 top-2 z-20 flex h-9 w-9 items-center justify-center rounded-full border text-sm backdrop-blur-md transition ${
+            saved
+              ? "border-accent bg-accent text-white"
+              : "border-black/10 bg-background/70 text-foreground hover:text-accent"
+          }`}
+        >
+          ♥
+        </button>
+        <span
+          className={`pointer-events-none absolute bottom-2 left-2 z-20 rounded-full bg-background/85 px-2.5 py-1 font-black backdrop-blur-md ${
+            priceExact ? "text-accent" : "text-muted"
+          } ${compact ? "text-xs" : "text-sm sm:text-base"}`}
+        >
+          {formatProductPrice(product.price, currency, product.price_conflict)}
+        </span>
       </div>
 
       <div
@@ -123,6 +132,16 @@ export default function ProductCard({
           compact ? "gap-1 p-2.5 sm:gap-1.5 sm:p-3" : "gap-1.5 p-3 sm:p-3.5"
         }`}
       >
+        <div className="flex min-w-0 items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-muted">
+          {brand ? <BrandMark name={brand} size="sm" /> : null}
+          <span className="truncate">{source}</span>
+          {freshness ? (
+            <span className="ml-auto shrink-0 normal-case tracking-normal text-accent/80">
+              {freshness}
+            </span>
+          ) : null}
+        </div>
+
         <Link href={productHref} className="text-left">
           <h3
             className={`line-clamp-2 font-bold leading-snug text-foreground ${
@@ -133,37 +152,19 @@ export default function ProductCard({
           </h3>
         </Link>
 
-        <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-muted">
-          {brand ? <BrandMark name={brand} size="sm" /> : null}
-          <span className="rounded bg-surface px-1.5 py-0.5 uppercase">{source}</span>
-          {freshness ? (
-            <span className="text-[10px] font-semibold text-accent/80">{freshness}</span>
-          ) : null}
-        </div>
-
-        <p
-          className={`font-black ${
-            getPriceStatus(product.price) === "exact"
-              ? "text-accent"
-              : "text-muted text-sm"
-          } ${compact ? "text-sm" : "text-base sm:text-lg"}`}
-        >
-          {formatProductPrice(product.price, currency, product.price_conflict)}
-        </p>
-
-        <div className="mt-auto flex flex-wrap items-center gap-1.5 pt-1.5">
+        <div className="mt-auto flex items-center gap-1.5 pt-2">
           {product.affiliate_link ? (
             <BuyWithAgentButton
               product={product}
               location="product_card"
-              showAgentPicker
               compact
+              className="flex-1"
             />
           ) : (
             <button
               type="button"
               onClick={openProduct}
-              className="rounded-full border border-border px-3 py-1.5 text-[11px] font-semibold text-muted"
+              className="flex-1 rounded-full border border-border px-3 py-2 text-[11px] font-semibold text-muted"
             >
               View
             </button>
@@ -175,49 +176,21 @@ export default function ProductCard({
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => trackProductContext("qc_click", product, "product_card")}
-              className="rounded-full border border-border px-2.5 py-1.5 text-[11px] font-bold text-foreground hover:border-accent/40"
+              className="rounded-full border border-accent/40 px-2.5 py-2 text-[11px] font-black text-accent hover:bg-accent/10"
             >
               QC
             </a>
-          ) : (
-            <span className="rounded-full border border-border/50 px-2.5 py-1.5 text-[11px] text-muted/50">
-              QC
-            </span>
-          )}
+          ) : null}
 
           <button
             type="button"
-            onClick={() => {
-              if (!saved) trackSaveClick(product.id, "product_card");
-              toggleWishlist(product.id);
-            }}
-            aria-label={saved ? "Remove from saved" : "Save item"}
-            className={`${iconBtn} ${
-              saved ? "border-accent bg-accent text-white" : ""
-            }`}
-          >
-            ♥
-          </button>
-
-          <button
-            type="button"
-            onClick={() => shareProduct(product, displayName)}
+            onClick={() => shareProduct(product, displayName).catch(() => {})}
             aria-label="Share product"
-            className={iconBtn}
+            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-border text-muted transition-colors hover:border-accent/40 hover:text-accent"
           >
             ↗
           </button>
-
-          <button
-            type="button"
-            onClick={handleCopy}
-            aria-label="Copy product link"
-            className={iconBtn}
-          >
-            {copied ? "✓" : "⧉"}
-          </button>
         </div>
-
       </div>
     </article>
   );
