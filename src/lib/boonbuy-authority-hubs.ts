@@ -1,6 +1,7 @@
 import { BOONBUY_INVITE_CODE, BOONBUY_SHIPPING_DISCOUNT_PERCENT } from "@/lib/constants";
 import type { AuthorityHubConfig } from "@/lib/boonbuy-authority-hub-types";
 import { getAuthorityCatalogStats } from "@/lib/boonbuy-authority-stats";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 const AUTHORITY_GRAPH = [
   { href: "/boonbuy", label: "What is BoonBuy" },
@@ -31,13 +32,13 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       path: "/boonbuy-spreadsheet",
       badge: "BoonBuy spreadsheet",
       breadcrumbLabel: "BoonBuy Spreadsheet",
-      title: `BoonBuy Spreadsheet 2026 | Updated Finds & QC Photos`,
+      title: `BoonBuy Spreadsheet ${SEO_YEAR} | Updated Finds & QC Photos`,
       metaDescription: `Updated BoonBuy spreadsheet alternative — ${stats.findCountLabel} searchable finds, ${stats.qcCountLabel} QC references, brands, categories, and direct BoonBuy checkout links. Last sync ${stats.lastUpdatedLabel}.`,
-      h1: "BoonBuy Spreadsheet 2026",
+      h1: `BoonBuy Spreadsheet ${SEO_YEAR}`,
       intro: "Search updated BoonBuy finds with product links, prices, brands and QC references.",
       keywords: [
         "boonbuy spreadsheet",
-        "boonbuy spreadsheet 2026",
+        `boonbuy spreadsheet ${SEO_YEAR}`,
         "best boonbuy spreadsheet",
         "boonbuy finds spreadsheet",
         "boonbuy spreadsheet links",
@@ -48,7 +49,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       intentCluster: [
         "boonbuy spreadsheet",
         "best boonbuy spreadsheet",
-        "boonbuy spreadsheet 2026",
+        `boonbuy spreadsheet ${SEO_YEAR}`,
         "boonbuy finds spreadsheet",
         "boonbuy product spreadsheet",
         "updated boonbuy spreadsheet",
@@ -231,7 +232,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
           title: "Spreadsheet intent → where to go",
           headers: ["You searched", "Use this"],
           rows: [
-            ["boonbuy spreadsheet / 2026", "This page + /browse"],
+            [`boonbuy spreadsheet / ${SEO_YEAR}`, "This page + /browse"],
             ["best boonbuy spreadsheet", "This page (canonical)"],
             ["spreadsheet QC", "/boonbuy-qc + QC filters"],
             ["shoes / clothing spreadsheet", "/categories + this catalog"],
@@ -246,7 +247,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
             "Same product universe. BoonBuy Finds is the searchable spreadsheet alternative with product pages, filters, and direct buy links — not a replacement for your BoonBuy account.",
         },
         {
-          question: "What is the best BoonBuy spreadsheet in 2026?",
+          question: `What is the best BoonBuy spreadsheet in ${SEO_YEAR}?`,
           answer: `For most buyers, the best “spreadsheet” experience is this live catalog (${stats.findCountLabel} finds, updated ${stats.lastUpdatedLabel}) rather than downloading a new Google Sheet every week.`,
         },
         {
@@ -281,9 +282,9 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       path: "/boonbuy-qc",
       badge: "BoonBuy QC",
       breadcrumbLabel: "BoonBuy QC",
-      title: "BoonBuy QC Photos 2026 | Find QC Before You Buy",
+      title: `BoonBuy QC Photos ${SEO_YEAR} | Find QC Before You Buy`,
       metaDescription: `BoonBuy QC hub — ${stats.qcCountLabel} QC-linked finds (${stats.qcPercent}% coverage), brand QC coverage, newest QC finds, and how warehouse QC works before shipping.`,
-      h1: "BoonBuy QC Photos 2026",
+      h1: `BoonBuy QC Photos ${SEO_YEAR}`,
       intro: `Find QC-linked BoonBuy products fast — ${stats.qcCountLabel} catalog listings with QC references (${stats.qcPercent}% of indexed finds), then still request warehouse QC on BoonBuy for your exact order.`,
       keywords: [
         "boonbuy qc",
@@ -460,10 +461,10 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       path: "/boonbuy-shipping",
       badge: "BoonBuy shipping",
       breadcrumbLabel: "BoonBuy Shipping",
-      title: "BoonBuy Shipping Guide 2026 | Cost, Lines & Coupons",
+      title: `BoonBuy Shipping Guide ${SEO_YEAR} | Cost, Lines & Coupons`,
       metaDescription:
         "BoonBuy shipping guide — warehouse to parcel, what affects cost, volumetric weight, lines, coupons (JOINUP / up to 40% off shipping when available), without invented ETAs or fees.",
-      h1: "BoonBuy Shipping Guide 2026",
+      h1: `BoonBuy Shipping Guide ${SEO_YEAR}`,
       intro:
         "BoonBuy shipping cost and lines explained — how freight works after warehouse QC, what changes the quote, and where the shipping coupon fits. No invented fees or delivery dates.",
       keywords: [
@@ -602,9 +603,9 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       path: "/boonbuy-finds",
       badge: "BoonBuy Finds",
       breadcrumbLabel: "BoonBuy Finds",
-      title: `BoonBuy Finds 2026 | Products, Links & QC Photos`,
+      title: `BoonBuy Finds ${SEO_YEAR} | Products, Links & QC Photos`,
       metaDescription: `Browse BoonBuy finds — ${stats.findCountLabel} indexed products, ${stats.qcCountLabel} QC references, brands, categories, trending/latest rails, and direct BoonBuy checkout links. Updated ${stats.lastUpdatedLabel}.`,
-      h1: "BoonBuy Finds 2026",
+      h1: `BoonBuy Finds ${SEO_YEAR}`,
       intro: `Live BoonBuy product discovery — ${stats.findCountLabel} indexed finds, ${stats.qcCountLabel} QC references, updated ${stats.lastUpdatedLabel}. Search first; the guide content is below.`,
       keywords: [
         "boonbuy finds",
@@ -612,7 +613,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "boonbuy product finds",
         "boonbuy clothing finds",
         "boonbuy shoe finds",
-        "boonbuy finds 2026",
+        `boonbuy finds ${SEO_YEAR}`,
       ],
       intentCluster: [
         "boonbuy finds",
@@ -621,7 +622,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "boonbuy clothing finds",
         "boonbuy shoe finds",
         "boonbuy reps",
-        "boonbuy finds 2026",
+        `boonbuy finds ${SEO_YEAR}`,
       ],
       directAnswer: `BoonBuy Finds is the searchable discovery catalog for BoonBuy shoppers — ${stats.findCountLabel} indexed finds, ${stats.qcCountLabel} QC-linked rows, brand/category directories, and direct checkout links. Updated ${stats.lastUpdatedLabel}.`,
       keyFacts: [
@@ -737,10 +738,10 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       path: "/boonbuy-review",
       badge: "BoonBuy review",
       breadcrumbLabel: "BoonBuy Review",
-      title: "BoonBuy Review 2026 | Features, QC, Shipping & Who It Suits",
+      title: `BoonBuy Review ${SEO_YEAR} | Features, QC, Shipping & Who It Suits`,
       metaDescription:
         "Balanced BoonBuy review — what the shopping agent is, ordering, QC, warehouse, shipping, payments, coupons, strengths, limitations, and how BoonBuy Finds fits in. No fake star ratings.",
-      h1: "BoonBuy Review 2026",
+      h1: `BoonBuy Review ${SEO_YEAR}`,
       intro:
         "A factual BoonBuy agent review for shoppers comparing features, QC, shipping, and risk — without fabricated testimonials or star ratings.",
       keywords: [
@@ -748,14 +749,14 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "boonbuy reviews",
         "boonbuy agent review",
         "is boonbuy good",
-        "boonbuy review 2026",
+        `boonbuy review ${SEO_YEAR}`,
       ],
       intentCluster: [
         "boonbuy review",
         "boonbuy reviews",
         "boonbuy agent review",
         "is boonbuy good",
-        "boonbuy review 2026",
+        `boonbuy review ${SEO_YEAR}`,
       ],
       directAnswer:
         "BoonBuy is a China shopping agent: you order Weidian/Taobao-style links into a warehouse, review QC, then ship internationally. Whether it is “good” depends on fees, shipping to your country, and how carefully you QC — use live BoonBuy terms, not hype.",
@@ -857,7 +858,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       },
       faqs: [
         {
-          question: "Is BoonBuy good in 2026?",
+          question: `Is BoonBuy good in ${SEO_YEAR}?`,
           answer:
             "It can be a solid agent if shipping to your country is reasonable and you QC carefully. Compare live fees and lines — do not rely on outdated screenshots.",
         },
@@ -1031,7 +1032,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       path: "/boonbuy-telegram",
       badge: "Telegram",
       breadcrumbLabel: "BoonBuy Telegram",
-      title: "BoonBuy Telegram | Join BoonBuy Finds Channel 2026",
+      title: `BoonBuy Telegram | Join BoonBuy Finds Channel ${SEO_YEAR}`,
       metaDescription:
         "Join BoonBuy Telegram for daily finds, QC alerts, spreadsheet updates, and price drops. Official BoonBuy Finds channel with above-the-fold join CTA.",
       h1: "BoonBuy Telegram",
@@ -1126,7 +1127,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       path: "/boonbuy-warehouse",
       badge: "BoonBuy warehouse",
       breadcrumbLabel: "BoonBuy Warehouse",
-      title: "BoonBuy Warehouse 2026 | Arrival, QC, Storage & Parcels",
+      title: `BoonBuy Warehouse ${SEO_YEAR} | Arrival, QC, Storage & Parcels`,
       metaDescription:
         "How the BoonBuy warehouse works — seller shipping in, arrival, QC inspection, storage, parcel creation, consolidation, and shipping out. No invented timeframes.",
       h1: "BoonBuy Warehouse – How It Works",

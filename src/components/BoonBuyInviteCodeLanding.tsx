@@ -9,6 +9,7 @@ import {
 } from "@/lib/constants";
 import { getBoonBuyCouponsLastVerifiedLabel } from "@/lib/boonbuy-coupons-hub";
 import { buildWebPageSchema } from "@/lib/schema";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 const PATH = "/boonbuy-invite-code";
 
@@ -24,7 +25,7 @@ export default function BoonBuyInviteCodeLanding() {
     <>
       <SchemaScript
         data={buildWebPageSchema({
-          name: "BoonBuy Invite Code 2026",
+          name: `BoonBuy Invite Code ${SEO_YEAR}`,
           description,
           path: PATH,
         })}
@@ -38,7 +39,7 @@ export default function BoonBuyInviteCodeLanding() {
               BoonBuy registration
             </p>
             <h1 className="mt-3 text-3xl font-black tracking-tight text-foreground sm:text-4xl">
-              BoonBuy Invite Code 2026
+              BoonBuy Invite Code {SEO_YEAR}
             </h1>
             <p className="mx-auto mt-4 max-w-lg text-sm leading-relaxed text-muted">
               The BoonBuy invite code published by BoonBuy Finds is {BOONBUY_INVITE_CODE}.

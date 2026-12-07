@@ -8,6 +8,7 @@ import { getCollectionFaqs } from "./collection-faqs";
 import { filterFeaturedEligible } from "./product-media";
 import { hasExactPrice } from "./pricing";
 import { getAllProducts, getTrendingProducts } from "./products";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 function priced(items: ReturnType<typeof getAllProducts>) {
   return items.filter((p) => hasExactPrice(p.price));
@@ -50,7 +51,7 @@ function wrap(
 
 export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
   "best-nike-finds": wrap("best-nike-finds", {
-    title: "Best Nike BoonBuy Finds 2026",
+    title: `Best Nike BoonBuy Finds ${SEO_YEAR}`,
     metaDescription:
       "Shareable collection of the best Nike BoonBuy finds — Dunks, Air Max, Travis Scott and more with QC references and direct links.",
     badge: "Collection",
@@ -69,7 +70,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
     ],
   }),
   "best-jordan-finds": wrap("best-jordan-finds", {
-    title: "Best Jordan BoonBuy Finds 2026",
+    title: `Best Jordan BoonBuy Finds ${SEO_YEAR}`,
     metaDescription:
       "Best Jordan finds on BoonBuy — retros, collabs, and grails with photos, QC links, and agent buy buttons.",
     badge: "Collection",

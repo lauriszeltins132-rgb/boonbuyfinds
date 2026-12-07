@@ -6,6 +6,7 @@ import { hasExactPrice } from "./pricing";
 import { getAllProducts, getTrendingProducts } from "./products";
 import { TOP_LISTS } from "./top-lists";
 import type { Product } from "./types";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 export type SeoLandingConfig = {
   slug: string;
@@ -53,9 +54,9 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
   "boonbuy-spreadsheet": {
     slug: "boonbuy-spreadsheet",
     path: "/boonbuy-spreadsheet",
-    title: "BoonBuy Spreadsheet 2026 | Searchable Finds Catalog",
+    title: `BoonBuy Spreadsheet ${SEO_YEAR} | Searchable Finds Catalog`,
     metaDescription:
-      "Browse the BoonBuy spreadsheet alternative — searchable QC finds, direct BoonBuy links, 40% shipping coupons, brands, and daily updates for 2026.",
+      `Browse the BoonBuy spreadsheet alternative — searchable QC finds, direct BoonBuy links, 40% shipping coupons, brands, and daily updates for ${SEO_YEAR}.`,
     badge: "BoonBuy spreadsheet",
     h1: "BoonBuy Spreadsheet",
     intro:
@@ -187,9 +188,9 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
   "best-boonbuy-spreadsheet": {
     slug: "best-boonbuy-spreadsheet",
     path: "/best-boonbuy-spreadsheet",
-    title: "Best BoonBuy Spreadsheet 2026 | QC Finds & 40% Shipping Coupon",
+    title: `Best BoonBuy Spreadsheet ${SEO_YEAR} | QC Finds & 40% Shipping Coupon`,
     metaDescription:
-      "Best BoonBuy spreadsheet alternative for 2026 — searchable QC finds, direct links, and up to 40% off BoonBuy shipping with our invite coupon.",
+      `Best BoonBuy spreadsheet alternative for ${SEO_YEAR} — searchable QC finds, direct links, and up to 40% off BoonBuy shipping with our invite coupon.`,
     badge: "Best spreadsheet",
     h1: "Best BoonBuy Spreadsheet",
     intro:
@@ -221,7 +222,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     ],
     faqs: [
       {
-        question: "What is the best BoonBuy spreadsheet in 2026?",
+        question: `What is the best BoonBuy spreadsheet in ${SEO_YEAR}?`,
         answer:
           "Most buyers now prefer a searchable catalog like BoonBuy Finds over downloading a new Google Sheet every week. You get the same Weidian and Taobao product universe with better mobile search and shareable links.",
       },
@@ -245,7 +246,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
   "boonbuy-qc": {
     slug: "boonbuy-qc",
     path: "/boonbuy-qc",
-    title: "BoonBuy QC Photos 2026 | How to Check Before Shipping",
+    title: `BoonBuy QC Photos ${SEO_YEAR} | How to Check Before Shipping`,
     metaDescription:
       "BoonBuy QC photos guide — warehouse QC, what to check before shipping, and where to find QC-approved finds on BoonBuy Finds.",
     badge: "BoonBuy QC",
@@ -344,7 +345,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
   "boonbuy-finds": {
     slug: "boonbuy-finds",
     path: "/boonbuy-finds",
-    title: "BoonBuy Finds 2026 | QC Catalog & Direct Links",
+    title: `BoonBuy Finds ${SEO_YEAR} | QC Catalog & Direct Links`,
     metaDescription:
       "Browse BoonBuy finds — sneakers, fashion and streetwear with QC photos, spreadsheet-style discovery, 40% shipping coupon, and direct checkout links.",
     badge: "BoonBuy Finds",
@@ -443,7 +444,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
   boonbuyfinds: {
     slug: "boonbuyfinds",
     path: "/boonbuyfinds",
-    title: "Boonbuyfinds | Official BoonBuy Finds Catalog 2026",
+    title: `Boonbuyfinds | Official BoonBuy Finds Catalog ${SEO_YEAR}`,
     metaDescription:
       "Boonbuyfinds (BoonBuy Finds) — searchable BoonBuy spreadsheet finds, QC photos, 40% shipping coupon, Telegram. The catalog at boonbuyfinds.net.",
     badge: "Boonbuyfinds",
@@ -518,7 +519,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
   "boonbuy-sneakers": {
     slug: "boonbuy-sneakers",
     path: "/boonbuy-sneakers",
-    title: "BoonBuy Sneakers Hub 2026 | Nike, Jordan & More",
+    title: `BoonBuy Sneakers Hub ${SEO_YEAR} | Nike, Jordan & More`,
     metaDescription:
       "BoonBuy sneakers hub — Nike, Jordan, Adidas, New Balance picks with QC links and verified agent buy buttons.",
     badge: "BoonBuy sneakers",
@@ -587,7 +588,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
   "boonbuy-jackets": {
     slug: "boonbuy-jackets",
     path: "/boonbuy-jackets",
-    title: "BoonBuy Jackets Hub 2026 | Outerwear Finds",
+    title: `BoonBuy Jackets Hub ${SEO_YEAR} | Outerwear Finds`,
     metaDescription:
       "BoonBuy jackets and outerwear hub — Moncler, Arc'teryx, Stone Island, puffers and shells with direct links.",
     badge: "BoonBuy jackets",
@@ -741,7 +742,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
   "boonbuy-guide": {
     slug: "boonbuy-guide",
     path: "/boonbuy-guide",
-    title: "BoonBuy Guide 2026 | Spreadsheet, QC & How to Buy",
+    title: `BoonBuy Guide ${SEO_YEAR} | Spreadsheet, QC & How to Buy`,
     metaDescription:
       "BoonBuy guide hub — spreadsheets, QC photos, Weidian, Taobao, sneakers, jackets, coupons, and how to buy through BoonBuy Finds.",
     badge: "BoonBuy guide",
@@ -793,9 +794,9 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
   "best-boonbuy-finds": {
     slug: "best-boonbuy-finds",
     path: "/best-boonbuy-finds",
-    title: "Best BoonBuy Finds 2026",
+    title: `Best BoonBuy Finds ${SEO_YEAR}`,
     metaDescription:
-      "Best BoonBuy finds in 2026 — editor picks, QC-approved products, trending sneakers and streetwear with direct links.",
+      `Best BoonBuy finds in ${SEO_YEAR} — editor picks, QC-approved products, trending sneakers and streetwear with direct links.`,
     badge: "Best finds",
     h1: "Best BoonBuy finds",
     intro:

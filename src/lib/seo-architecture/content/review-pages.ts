@@ -1,5 +1,6 @@
 import { buildGuideFaqs } from "@/lib/seo-architecture/content-builders";
 import type { SeoArchitecturePage } from "@/lib/seo-architecture/types";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 function page(
   config: Omit<SeoArchitecturePage, "path"> & { slug: string }
@@ -18,14 +19,14 @@ export const REVIEW_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "best-chinese-shopping-agent": page({
     slug: "best-chinese-shopping-agent",
     category: "review",
-    title: "Best Chinese Shopping Agent 2026 | Compared",
+    title: `Best Chinese Shopping Agent ${SEO_YEAR} | Compared`,
     metaDescription:
-      "Best Chinese shopping agents in 2026 — BoonBuy, Kakobuy, MuleBuy, OopBuy compared for fees, QC, shipping, and spreadsheet workflow.",
+      `Best Chinese shopping agents in ${SEO_YEAR} — BoonBuy, Kakobuy, MuleBuy, OopBuy compared for fees, QC, shipping, and spreadsheet workflow.`,
     badge: "Agent review",
     h1: "Best Chinese shopping agent",
     intro:
       "Chinese shopping agents buy from domestic marketplaces and ship worldwide. The best agent for you depends on shipping quotes to your country, UI preference, and whether you discover finds through BoonBuy Finds or another ecosystem.",
-    keywords: ["best chinese shopping agent", "best china agent", "shopping agent 2026"],
+    keywords: ["best chinese shopping agent", "best china agent", `shopping agent ${SEO_YEAR}`],
     sections: [
       {
         heading: "Evaluation criteria",
@@ -35,7 +36,7 @@ export const REVIEW_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         ],
       },
       {
-        heading: "Top picks for 2026",
+        heading: `Top picks for ${SEO_YEAR}`,
         paragraphs: [
           "BoonBuy leads for buyers using BoonBuy Finds catalogs and coupon hubs. Kakobuy and MuleBuy remain strong for sneaker communities with existing spreadsheets. OopBuy suits buyers already funded there.",
         ],
@@ -63,7 +64,7 @@ export const REVIEW_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "best-agent-for-reps": page({
     slug: "best-agent-for-reps",
     category: "review",
-    title: "Best Shopping Agent for Reps 2026",
+    title: `Best Shopping Agent for Reps ${SEO_YEAR}`,
     metaDescription:
       "Best agent for reps — QC workflow, sneaker shipping, spreadsheet discovery, and why BoonBuy + BoonBuy Finds ranks high for rep buyers.",
     badge: "Rep buyers",
@@ -105,14 +106,14 @@ export const REVIEW_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "best-agent-for-taobao": page({
     slug: "best-agent-for-taobao",
     category: "review",
-    title: "Best Agent for Taobao 2026 | Buying Guide",
+    title: `Best Agent for Taobao ${SEO_YEAR} | Buying Guide`,
     metaDescription:
       "Best shopping agent for Taobao purchases — paste-link workflow, fees, and BoonBuy Finds for Taobao discovery.",
     badge: "Taobao",
     h1: "Best agent for Taobao",
     intro:
       "Every major agent supports Taobao paste links. The best Taobao agent is the one with accurate item resolution, fair fees, and shipping lines that fit your country — plus discovery tools if you do not already have URLs.",
-    keywords: ["best agent for taobao", "taobao shopping agent", "taobao agent 2026"],
+    keywords: ["best agent for taobao", "taobao shopping agent", `taobao agent ${SEO_YEAR}`],
     sections: [
       {
         heading: "Paste-link accuracy",

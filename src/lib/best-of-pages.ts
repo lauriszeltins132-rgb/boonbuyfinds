@@ -6,6 +6,7 @@ import { filterFeaturedEligible } from "./product-media";
 import { hasExactPrice } from "./pricing";
 import { getAllProducts, getDealProducts, getTrendingProducts } from "./products";
 import type { Product } from "./types";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 export type BestOfPageConfig = {
   slug: string;
@@ -365,7 +366,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
   "best-jerseys": {
     slug: "best-jerseys",
     path: "/best-jerseys",
-    title: "Best BoonBuy Jerseys 2026 | Football & Sports Finds",
+    title: `Best BoonBuy Jerseys ${SEO_YEAR} | Football & Sports Finds`,
     metaDescription:
       "Best BoonBuy jerseys — football, soccer and sports jersey finds with QC tips, price filters, and direct BoonBuy checkout links.",
     badge: "Jerseys",
@@ -403,7 +404,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
   "best-boonbuy-tech": {
     slug: "best-boonbuy-tech",
     path: "/best-boonbuy-tech",
-    title: "Best BoonBuy Tech 2026 | Electronics Finds",
+    title: `Best BoonBuy Tech ${SEO_YEAR} | Electronics Finds`,
     metaDescription:
       "Best BoonBuy tech and electronics finds — earbuds, gadgets and accessories with direct links, QC tips, and shipping advice.",
     badge: "Tech",

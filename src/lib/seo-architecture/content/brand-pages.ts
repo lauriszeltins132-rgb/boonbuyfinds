@@ -2,6 +2,7 @@ import { BOONBUY_COUPON_URL, BOONBUY_INVITE_CODE } from "@/lib/boonbuy-affiliate
 import { TELEGRAM_HANDLE } from "@/lib/constants";
 import { buildGuideFaqs } from "@/lib/seo-architecture/content-builders";
 import type { SeoArchitecturePage } from "@/lib/seo-architecture/types";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 function page(
   config: Omit<SeoArchitecturePage, "path"> & { slug: string }
@@ -108,7 +109,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "boonbuy-telegram": page({
     slug: "boonbuy-telegram",
     category: "brand",
-    title: "BoonBuy Telegram | Join BoonBuy Finds Channel 2026",
+    title: `BoonBuy Telegram | Join BoonBuy Finds Channel ${SEO_YEAR}`,
     metaDescription:
       "Join BoonBuy Telegram for daily finds, spreadsheet alerts, QC posts, and coupon updates. Fast drops from the BoonBuy Finds channel.",
     badge: "Telegram",
@@ -125,7 +126,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
     keywords: ["boonbuy telegram", "boonbuy finds telegram", "spreadsheet telegram"],
     sections: [
       {
-        heading: "Why Telegram still matters in 2026",
+        heading: `Why Telegram still matters in ${SEO_YEAR}`,
         paragraphs: [
           "Algorithms do not gatekeep a channel you subscribed to. When a curator posts ten strong rows at midnight your time, you see them. That speed keeps Telegram central next to searchable catalogs.",
           "Posts often link straight to product pages here — one tap from notification to photos, price, and BoonBuy agent link. Save the message if you are not ready to buy; come back when your parcel budget opens.",
@@ -178,9 +179,9 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "boonbuy-discount-code": page({
     slug: "boonbuy-discount-code",
     category: "brand",
-    title: "BoonBuy Discount Code 2026 | Shipping Coupon",
+    title: `BoonBuy Discount Code ${SEO_YEAR} | Shipping Coupon`,
     metaDescription:
-      "Active BoonBuy discount code for 2026 — invite registration, shipping coupon, and how to apply codes at checkout on BoonBuy.",
+      `Active BoonBuy discount code for ${SEO_YEAR} — invite registration, shipping coupon, and how to apply codes at checkout on BoonBuy.`,
     badge: "Discount code",
     h1: "BoonBuy discount code",
     intro:
@@ -248,7 +249,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "boonbuy-shipping": page({
     slug: "boonbuy-shipping",
     category: "brand",
-    title: "BoonBuy Shipping Guide 2026 | Coupons & Lines",
+    title: `BoonBuy Shipping Guide ${SEO_YEAR} | Coupons & Lines`,
     metaDescription:
       "BoonBuy shipping explained — international lines, coupons, consolidation, dimensional weight, and how to quote freight before you ship your haul.",
     badge: "Shipping",
@@ -368,9 +369,9 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "boonbuy-review": page({
     slug: "boonbuy-review",
     category: "brand",
-    title: "BoonBuy Review 2026 | Agent Pros, Cons & Verdict",
+    title: `BoonBuy Review ${SEO_YEAR} | Agent Pros, Cons & Verdict`,
     metaDescription:
-      "Honest BoonBuy review for 2026 — fees, QC, shipping, spreadsheet workflow, and who should use BoonBuy Finds with the agent.",
+      `Honest BoonBuy review for ${SEO_YEAR} — fees, QC, shipping, spreadsheet workflow, and who should use BoonBuy Finds with the agent.`,
     badge: "Review",
     h1: "BoonBuy review",
     intro:
@@ -444,9 +445,9 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "how-to-use-boonbuy": page({
     slug: "how-to-use-boonbuy",
     category: "guide",
-    title: "How to Use BoonBuy (2026) | Step-by-Step Guide",
+    title: `How to Use BoonBuy (${SEO_YEAR}) | Step-by-Step Guide`,
     metaDescription:
-      "How to use BoonBuy — register, paste links, pay, review QC photos, build parcels, and ship internationally. Beginner-friendly 2026 walkthrough.",
+      `How to use BoonBuy — register, paste links, pay, review QC photos, build parcels, and ship internationally. Beginner-friendly ${SEO_YEAR} walkthrough.`,
     badge: "How to",
     h1: "How to use BoonBuy",
     intro:
@@ -583,9 +584,9 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "is-boonbuy-legit": page({
     slug: "is-boonbuy-legit",
     category: "brand",
-    title: "Is BoonBuy Legit? (2026) Safety & Trust Guide",
+    title: `Is BoonBuy Legit? (${SEO_YEAR}) Safety & Trust Guide`,
     metaDescription:
-      "Is BoonBuy legit? How to verify the real site, avoid scams, use QC photos, and shop safely through BoonBuy in 2026.",
+      `Is BoonBuy legit? How to verify the real site, avoid scams, use QC photos, and shop safely through BoonBuy in ${SEO_YEAR}.`,
     badge: "Trust",
     h1: "Is BoonBuy legit?",
     intro:

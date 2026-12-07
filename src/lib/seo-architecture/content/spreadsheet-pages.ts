@@ -1,5 +1,6 @@
 import { buildGuideFaqs, buildSpreadsheetIntro } from "@/lib/seo-architecture/content-builders";
 import type { SeoArchitecturePage } from "@/lib/seo-architecture/types";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 function page(
   config: Omit<SeoArchitecturePage, "path"> & { slug: string }
@@ -19,7 +20,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
   spreadsheet: page({
     slug: "spreadsheet",
     category: "spreadsheet",
-    title: "Shopping Agent Spreadsheet Hub 2026 | BoonBuy Finds",
+    title: `Shopping Agent Spreadsheet Hub ${SEO_YEAR} | BoonBuy Finds`,
     metaDescription:
       "Spreadsheet hub for shopping agent finds — China spreadsheets, designer rows, shoes, clothing, budget and luxury picks with live BoonBuy links.",
     badge: "Spreadsheet hub",
@@ -77,13 +78,13 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
   "best-spreadsheet": page({
     slug: "best-spreadsheet",
     category: "spreadsheet",
-    title: "Best Spreadsheet for Agent Finds 2026",
+    title: `Best Spreadsheet for Agent Finds ${SEO_YEAR}`,
     metaDescription:
-      "Best spreadsheet options for agent finds in 2026 — searchable BoonBuy Finds catalog vs raw Google Sheets, plus category-specific hubs.",
+      `Best spreadsheet options for agent finds in ${SEO_YEAR} — searchable BoonBuy Finds catalog vs raw Google Sheets, plus category-specific hubs.`,
     badge: "Best spreadsheet",
     h1: "Best spreadsheet for agent finds",
     intro:
-      "The best spreadsheet in 2026 is the one you actually use on mobile — searchable, image-stable, and linked to a checkout agent you trust. For BoonBuy buyers, that means BoonBuy Finds plus category hubs, not a 4,000-row frozen sheet.",
+      `The best spreadsheet in ${SEO_YEAR} is the one you actually use on mobile — searchable, image-stable, and linked to a checkout agent you trust. For BoonBuy buyers, that means BoonBuy Finds plus category hubs, not a 4,000-row frozen sheet.`,
     keywords: ["best spreadsheet", "best rep spreadsheet", "best boonbuy spreadsheet"],
     sections: [
       {
@@ -119,7 +120,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
   "china-spreadsheet": page({
     slug: "china-spreadsheet",
     category: "spreadsheet",
-    title: "China Spreadsheet | Taobao & Weidian Finds 2026",
+    title: `China Spreadsheet | Taobao & Weidian Finds ${SEO_YEAR}`,
     metaDescription:
       "China spreadsheet hub — Taobao, Weidian, and 1688 finds indexed for international buyers with BoonBuy agent links.",
     badge: "China spreadsheet",
@@ -161,7 +162,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
   "designer-spreadsheet": page({
     slug: "designer-spreadsheet",
     category: "spreadsheet",
-    title: "Designer Spreadsheet | Luxury Finds & Bags 2026",
+    title: `Designer Spreadsheet | Luxury Finds & Bags ${SEO_YEAR}`,
     metaDescription:
       "Designer spreadsheet for luxury bags, belts, and apparel finds — QC-focused rows with BoonBuy links.",
     badge: "Designer spreadsheet",
@@ -199,7 +200,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
   "clothing-spreadsheet": page({
     slug: "clothing-spreadsheet",
     category: "spreadsheet",
-    title: "Clothing Spreadsheet | Apparel Finds 2026",
+    title: `Clothing Spreadsheet | Apparel Finds ${SEO_YEAR}`,
     metaDescription:
       "Clothing spreadsheet — hoodies, jackets, pants, tees, and streetwear rows with searchable BoonBuy catalog links.",
     badge: "Clothing spreadsheet",
@@ -275,7 +276,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
   "luxury-spreadsheet": page({
     slug: "luxury-spreadsheet",
     category: "spreadsheet",
-    title: "Luxury Spreadsheet | High-End Finds 2026",
+    title: `Luxury Spreadsheet | High-End Finds ${SEO_YEAR}`,
     metaDescription:
       "Luxury spreadsheet for high-end bags, watches, and designer apparel — QC-heavy rows for serious haulers.",
     badge: "Luxury spreadsheet",
@@ -312,9 +313,9 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
   "best-boonbuy-spreadsheet": page({
     slug: "best-boonbuy-spreadsheet",
     category: "spreadsheet",
-    title: "Best BoonBuy Spreadsheet 2026 | Top Catalog Picks",
+    title: `Best BoonBuy Spreadsheet ${SEO_YEAR} | Top Catalog Picks`,
     metaDescription:
-      "Best BoonBuy spreadsheet for 2026 — curated catalog slices, QC finds, and direct agent links on BoonBuy Finds.",
+      `Best BoonBuy spreadsheet for ${SEO_YEAR} — curated catalog slices, QC finds, and direct agent links on BoonBuy Finds.`,
     badge: "Best BoonBuy spreadsheet",
     h1: "Best BoonBuy spreadsheet",
     intro:

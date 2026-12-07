@@ -2,6 +2,7 @@ import type { StaticPageSection } from "@/lib/static-pages";
 import { BOONBUY_COUPON_URL, BOONBUY_INVITE_CODE } from "@/lib/boonbuy-affiliate";
 import { SOCIAL_LINKS } from "@/lib/constants";
 import type { SeoArchitecturePage } from "@/lib/seo-architecture/types";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 export type ComparisonOpponent = {
   name: string;
@@ -55,8 +56,8 @@ export function buildComparisonPage(
   opponent: ComparisonOpponent,
   relatedSlugs: string[]
 ): SeoArchitecturePage {
-  const title = `BoonBuy vs ${opponent.name} (2026) — Fees, Shipping & Spreadsheet`;
-  const metaDescription = `BoonBuy vs ${opponent.name} compared for 2026 — pricing, shipping lines, spreadsheet workflow, QC, and which agent fits your haul style.`;
+  const title = `BoonBuy vs ${opponent.name} (${SEO_YEAR}) — Fees, Shipping & Spreadsheet`;
+  const metaDescription = `BoonBuy vs ${opponent.name} compared for ${SEO_YEAR} — pricing, shipping lines, spreadsheet workflow, QC, and which agent fits your haul style.`;
   const h1 = `BoonBuy vs ${opponent.name}`;
 
   const sections: StaticPageSection[] = [
@@ -174,7 +175,7 @@ export function buildComparisonPage(
     metaDescription,
     badge: "Agent comparison",
     h1,
-    intro: `Choosing between BoonBuy and ${opponent.name} in 2026 comes down to shipping quotes to your country, how you discover links, and whether you want BoonBuy Finds' curated catalog on the BoonBuy checkout path. Below is a practical breakdown — not affiliate hype.`,
+    intro: `Choosing between BoonBuy and ${opponent.name} in ${SEO_YEAR} comes down to shipping quotes to your country, how you discover links, and whether you want BoonBuy Finds' curated catalog on the BoonBuy checkout path. Below is a practical breakdown — not affiliate hype.`,
     directAnswer: `BoonBuy and ${opponent.name} both paste marketplace links, warehouse QC, and ship internationally — compare live fees, shipping quotes to your country, and discovery workflow before funding a haul.`,
     keyFacts: [
       "Both agents buy from Taobao, Weidian, and 1688; checkout loops are similar.",

@@ -1,6 +1,7 @@
 import { BOONBUY_COUPON_URL, BOONBUY_INVITE_CODE } from "@/lib/boonbuy-affiliate";
 import { buildGuideFaqs } from "@/lib/seo-architecture/content-builders";
 import type { SeoArchitecturePage } from "@/lib/seo-architecture/types";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 function page(
   config: Omit<SeoArchitecturePage, "path"> & { slug: string }
@@ -13,7 +14,7 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
   "boonbuy-warehouse": page({
     slug: "boonbuy-warehouse",
     category: "guide",
-    title: "BoonBuy Warehouse Guide 2026 | Storage, QC & Parcels",
+    title: `BoonBuy Warehouse Guide ${SEO_YEAR} | Storage, QC & Parcels`,
     metaDescription:
       "BoonBuy warehouse explained — how storage works, when to request QC, how long items stay, and how to build international parcels safely.",
     badge: "Warehouse guide",
@@ -103,7 +104,7 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
   "boonbuy-returns": page({
     slug: "boonbuy-returns",
     category: "guide",
-    title: "BoonBuy Returns & Exchanges 2026 | What Buyers Should Know",
+    title: `BoonBuy Returns & Exchanges ${SEO_YEAR} | What Buyers Should Know`,
     metaDescription:
       "BoonBuy returns and exchanges explained — when you can reject warehouse QC, seller return windows, and what is not refundable after international shipping.",
     badge: "Returns guide",
@@ -187,7 +188,7 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
   "boonbuy-payment": page({
     slug: "boonbuy-payment",
     category: "guide",
-    title: "BoonBuy Payment Guide 2026 | Top-Ups, Fees & Checkout",
+    title: `BoonBuy Payment Guide ${SEO_YEAR} | Top-Ups, Fees & Checkout`,
     metaDescription:
       "How BoonBuy payment works — wallet top-ups, item payment vs shipping payment, common fees, and how to avoid checkout mistakes.",
     badge: "Payment guide",
@@ -277,8 +278,8 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
   "boonbuy-referral-code": page({
     slug: "boonbuy-referral-code",
     category: "brand",
-    title: `BoonBuy Referral Code 2026 | Invite ${BOONBUY_INVITE_CODE}`,
-    metaDescription: `BoonBuy referral code and invite link for 2026 — unlock shipping coupon savings via BoonBuy Finds, then shop QC-backed spreadsheet finds.`,
+    title: `BoonBuy Referral Code ${SEO_YEAR} | Invite ${BOONBUY_INVITE_CODE}`,
+    metaDescription: `BoonBuy referral code and invite link for ${SEO_YEAR} — unlock shipping coupon savings via BoonBuy Finds, then shop QC-backed spreadsheet finds.`,
     badge: "Referral code",
     h1: "BoonBuy referral code",
     intro: `A BoonBuy referral code is an invite used at registration to unlock new-user benefits — most often shipping discounts. On BoonBuy Finds, use our verified invite path instead of random expired codes from old Reddit threads.`,

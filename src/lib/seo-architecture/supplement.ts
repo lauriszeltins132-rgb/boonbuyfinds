@@ -1,6 +1,7 @@
 import type { StaticPageSection } from "@/lib/static-pages";
 import type { SeoArchitectureCategory } from "@/lib/seo-architecture/types";
 import { countArticleWords } from "@/lib/seo-architecture/utils";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 const SUPPLEMENT_BLOCKS: Record<
   SeoArchitectureCategory,
@@ -29,7 +30,7 @@ const SUPPLEMENT_BLOCKS: Record<
       links: [{ href: "/how-to-use-boonbuy", label: "How to use BoonBuy" }],
     },
     {
-      heading: "2026 checklist",
+      heading: `${SEO_YEAR} checklist`,
       paragraphs: [
         `Verify invite and shipping promos on our coupon hub before you register or pay freight. Promotions rotate; screenshots expire.`,
         `Cross-check size charts in centimeters. Chinese apparel sizing is inconsistent across factories even within the same brand-inspired batch.`,
@@ -146,7 +147,7 @@ const SUPPLEMENT_BLOCKS: Record<
     {
       heading: "How we rank agents",
       paragraphs: [
-        `${h1} reflects overseas buyer priorities in 2026: shipping value, QC clarity, paste-link accuracy, and discovery ecosystem — not brand marketing slides.`,
+        `${h1} reflects overseas buyer priorities in ${SEO_YEAR}: shipping value, QC clarity, paste-link accuracy, and discovery ecosystem — not brand marketing slides.`,
       ],
     },
     {

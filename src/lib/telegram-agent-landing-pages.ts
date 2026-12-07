@@ -1,5 +1,6 @@
 import { buildTelegramFooterLinks } from "./agent-seo-shared";
 import { SOCIAL_LINKS } from "./constants";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 export type TelegramAgentLandingConfig = {
   slug: string;
@@ -71,9 +72,9 @@ export function getTelegramAgentLandingPage(
 /** BoonBuy primary Telegram SEO landing — keyword-optimized override */
 TELEGRAM_AGENT_LANDING_PAGES["telegram-boonbuy"] = {
   ...TELEGRAM_AGENT_LANDING_PAGES["telegram-boonbuy"],
-  title: "BoonBuy Telegram | Join BoonBuy Finds Channel 2026",
+  title: `BoonBuy Telegram | Join BoonBuy Finds Channel ${SEO_YEAR}`,
   metaDescription:
-    "Join BoonBuy Telegram for daily BoonBuy finds, QC photos, spreadsheet updates, and direct links. Official BoonBuy Finds community channel for 2026.",
+    `Join BoonBuy Telegram for daily BoonBuy finds, QC photos, spreadsheet updates, and direct links. Official BoonBuy Finds community channel for ${SEO_YEAR}.`,
   h1: "BoonBuy Telegram",
   intro:
     "Looking for BoonBuy Telegram? Join the BoonBuy Finds community channel for daily curated finds, QC photo drops, coupon alerts, and spreadsheet-style product links. This page is the official gateway from BoonBuy Finds — tap the button below to open Telegram.",
@@ -82,7 +83,7 @@ TELEGRAM_AGENT_LANDING_PAGES["telegram-boonbuy"] = {
     "boonbuy telegram",
     "telegram boonbuy",
     "boonbuy finds telegram",
-    "boonbuy telegram 2026",
+    `boonbuy telegram ${SEO_YEAR}`,
     "boonbuy qc telegram",
   ],
 };

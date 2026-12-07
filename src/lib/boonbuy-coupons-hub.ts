@@ -7,6 +7,7 @@ import {
   BOONBUY_SHIPPING_DISCOUNT_PERCENT,
 } from "@/lib/constants";
 import { formatContentDate } from "@/lib/content-dates";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 export const BOONBUY_COUPONS_PATH = "/boonbuy-coupons";
 
@@ -16,10 +17,10 @@ export const BOONBUY_COUPON_INTENT_CLUSTER = [
   "boonbuy coupons",
   "best boonbuy coupon",
   "best boonbuy coupons",
-  "boonbuy coupon 2026",
-  "boonbuy coupons 2026",
-  "best boonbuy coupon 2026",
-  "best boonbuy coupons 2026",
+  `boonbuy coupon ${SEO_YEAR}`,
+  `boonbuy coupons ${SEO_YEAR}`,
+  `best boonbuy coupon ${SEO_YEAR}`,
+  `best boonbuy coupons ${SEO_YEAR}`,
   "boonbuy coupon code",
   "boonbuy coupon codes",
   "boonbuy promo code",
@@ -51,9 +52,9 @@ export function getBoonBuyCouponsLastVerifiedLabel(): string {
 }
 
 export const BOONBUY_COUPONS_META = {
-  title: `Best BoonBuy Coupons 2026 | ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% Shipping + ${BOONBUY_INVITE_CODE}`,
-  description: `Current BoonBuy coupons for 2026: up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping for eligible new accounts, how shipping coupons apply, and why a coupon may not work. Invite code ${BOONBUY_INVITE_CODE} is explained on the invite-code page.`,
-  h1: `Best BoonBuy Coupons 2026`,
+  title: `Best BoonBuy Coupons ${SEO_YEAR} | ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% Shipping + ${BOONBUY_INVITE_CODE}`,
+  description: `Current BoonBuy coupons for ${SEO_YEAR}: up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping for eligible new accounts, how shipping coupons apply, and why a coupon may not work. Invite code ${BOONBUY_INVITE_CODE} is explained on the invite-code page.`,
+  h1: `Best BoonBuy Coupons ${SEO_YEAR}`,
   intro: `The current BoonBuy coupon on BoonBuy Finds is up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping for eligible new accounts. The signup code is ${BOONBUY_INVITE_CODE}. Shipping coupons are chosen when you pay freight, not as a markdown on every product.`,
 } as const;
 
@@ -80,7 +81,7 @@ export function getBoonBuyCouponOfferRows(): CouponOfferRow[] {
   const updated = getBoonBuyCouponsLastVerifiedLabel();
   return [
     {
-      offer: "Best / current BoonBuy coupon (2026)",
+      offer: `Best / current BoonBuy coupon (${SEO_YEAR})`,
       benefit: `Up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping for eligible new accounts`,
       status: "Active",
       notes: `Invite ${BOONBUY_INVITE_CODE} · Updated ${updated}`,
@@ -182,11 +183,11 @@ export const BOONBUY_COUPONS_FAQS: { question: string; answer: string }[] = [
   },
   {
     question: "What is the best BoonBuy coupon right now?",
-    answer: `The best current BoonBuy coupon we promote for 2026 is the new-user shipping discount: up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping when you register through the BoonBuy Finds invite (${BOONBUY_INVITE_CODE}) and the promotion is available.`,
+    answer: `The best current BoonBuy coupon we promote for ${SEO_YEAR} is the new-user shipping discount: up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping when you register through the BoonBuy Finds invite (${BOONBUY_INVITE_CODE}) and the promotion is available.`,
   },
   {
-    question: "What are the best BoonBuy coupons 2026?",
-    answer: `For 2026, the best BoonBuy coupons on BoonBuy Finds still center on shipping — not invented product markdown lists. Claim the verified invite for up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping, then confirm live freight terms on BoonBuy.`,
+    question: `What are the best BoonBuy coupons ${SEO_YEAR}?`,
+    answer: `For ${SEO_YEAR}, the best BoonBuy coupons on BoonBuy Finds still center on shipping — not invented product markdown lists. Claim the verified invite for up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping, then confirm live freight terms on BoonBuy.`,
   },
   {
     question: "What is the latest / current / working BoonBuy coupon?",

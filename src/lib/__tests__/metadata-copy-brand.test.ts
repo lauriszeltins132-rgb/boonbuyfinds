@@ -36,3 +36,17 @@ describe("buildProductMetaTitleDetailed", () => {
     assert.equal(title, "Nike Slippers Find — QC Photos & BoonBuy Link");
   });
 });
+
+describe("SEO year", () => {
+  it("year-in-URL pages keep their year; yearless pages use SEO_YEAR", async () => {
+    const { SEO_LANDING_PAGES } = await import("../seo-landing-pages");
+    const { BRAND_ARCHITECTURE_PAGES } = await import("../seo-architecture/content/brand-pages");
+    const { SEO_YEAR } = await import("../seo-year");
+    const pages = [...Object.entries(SEO_LANDING_PAGES), ...Object.entries(BRAND_ARCHITECTURE_PAGES)];
+    for (const [slug, page] of pages) {
+      const year = slug.match(/-(20\d\d)$/)?.[1];
+      if (year) assert.ok(page.title.includes(year), slug);
+    }
+    assert.ok(SEO_LANDING_PAGES["boonbuy-spreadsheet"]?.title.includes(String(SEO_YEAR)));
+  });
+});

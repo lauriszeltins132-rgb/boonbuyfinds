@@ -1,5 +1,6 @@
 import { buildGuideFaqs } from "@/lib/seo-architecture/content-builders";
 import type { SeoArchitecturePage } from "@/lib/seo-architecture/types";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 function page(
   config: Omit<SeoArchitecturePage, "path"> & { slug: string }
@@ -72,7 +73,7 @@ function buildCategoryPage(c: CategoryConfig): SeoArchitecturePage {
 export const CATEGORY_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "best-t-shirts": buildCategoryPage({
     slug: "best-t-shirts",
-    title: "Best T-Shirts on BoonBuy Finds 2026",
+    title: `Best T-Shirts on BoonBuy Finds ${SEO_YEAR}`,
     h1: "Best t-shirts",
     metaDescription:
       "Best t-shirt finds on BoonBuy — graphic tees, basics, and streetwear tops with QC references and agent links.",
@@ -84,7 +85,7 @@ export const CATEGORY_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = 
 
   "best-pants": buildCategoryPage({
     slug: "best-pants",
-    title: "Best Pants & Trousers Finds 2026",
+    title: `Best Pants & Trousers Finds ${SEO_YEAR}`,
     h1: "Best pants",
     metaDescription:
       "Best pants finds — cargos, joggers, and trousers on BoonBuy Finds with sizing notes and QC photos.",
@@ -96,7 +97,7 @@ export const CATEGORY_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = 
 
   "best-shorts": buildCategoryPage({
     slug: "best-shorts",
-    title: "Best Shorts Finds 2026 | Summer Haul Picks",
+    title: `Best Shorts Finds ${SEO_YEAR} | Summer Haul Picks`,
     h1: "Best shorts",
     metaDescription:
       "Best shorts for agent hauls — mesh, cargo, and branded summer picks with BoonBuy links.",
@@ -108,7 +109,7 @@ export const CATEGORY_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = 
 
   "best-watches": buildCategoryPage({
     slug: "best-watches",
-    title: "Best Watches on Agent Finds 2026",
+    title: `Best Watches on Agent Finds ${SEO_YEAR}`,
     h1: "Best watches",
     metaDescription:
       "Best watch finds — fashion watches and homage pieces with QC references. Research weight and dial details before buying.",
@@ -130,7 +131,7 @@ export const CATEGORY_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = 
   "trending-finds": page({
     slug: "trending-finds",
     category: "category",
-    title: "Trending Finds 2026 | Hot BoonBuy Catalog Picks",
+    title: `Trending Finds ${SEO_YEAR} | Hot BoonBuy Catalog Picks`,
     metaDescription:
       "Trending finds on BoonBuy Finds — what is hot in the catalog now with QC photos and direct BoonBuy links.",
     badge: "Trending",

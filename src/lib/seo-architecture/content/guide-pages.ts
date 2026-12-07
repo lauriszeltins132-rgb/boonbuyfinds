@@ -1,5 +1,6 @@
 import { buildGuideFaqs } from "@/lib/seo-architecture/content-builders";
 import type { SeoArchitecturePage } from "@/lib/seo-architecture/types";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 function page(
   config: Omit<SeoArchitecturePage, "path"> & { slug: string }
@@ -18,7 +19,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "how-to-buy-from-taobao": page({
     slug: "how-to-buy-from-taobao",
     category: "guide",
-    title: "How to Buy from Taobao (2026) | Agent Guide",
+    title: `How to Buy from Taobao (${SEO_YEAR}) | Agent Guide`,
     metaDescription:
       "How to buy from Taobao through BoonBuy — find listings, open agent links, sizing, QC, and shipping for international buyers.",
     badge: "Marketplace guide",
@@ -85,7 +86,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "how-to-buy-from-weidian": page({
     slug: "how-to-buy-from-weidian",
     category: "guide",
-    title: "How to Buy from Weidian (2026) | Agent Guide",
+    title: `How to Buy from Weidian (${SEO_YEAR}) | Agent Guide`,
     metaDescription:
       "How to buy from Weidian through BoonBuy — mobile marketplace finds, agent links, QC, and tips for international streetwear buyers.",
     badge: "Marketplace guide",
@@ -134,7 +135,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "how-to-use-agents": page({
     slug: "how-to-use-agents",
     category: "guide",
-    title: "How to Use Shopping Agents (2026) | Beginner Guide",
+    title: `How to Use Shopping Agents (${SEO_YEAR}) | Beginner Guide`,
     metaDescription:
       "How to use Chinese shopping agents — paste links, pay, QC, consolidate, and ship internationally. Agent workflow explained for beginners.",
     badge: "Agent guide",
@@ -179,7 +180,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "how-shipping-works": page({
     slug: "how-shipping-works",
     category: "guide",
-    title: "How Agent Shipping Works (2026) | Haul Guide",
+    title: `How Agent Shipping Works (${SEO_YEAR}) | Haul Guide`,
     metaDescription:
       "How shopping agent shipping works — warehouse storage, lines, weight, customs, and consolidation explained.",
     badge: "Shipping guide",
@@ -234,7 +235,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "how-to-save-on-shipping": page({
     slug: "how-to-save-on-shipping",
     category: "guide",
-    title: "How to Save on Agent Shipping | 2026 Tips",
+    title: `How to Save on Agent Shipping | ${SEO_YEAR} Tips`,
     metaDescription:
       "Save on shopping agent shipping — consolidation, packaging, line selection, coupons, and timing strategies.",
     badge: "Save money",
@@ -353,7 +354,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
   "how-to-find-best-reps": page({
     slug: "how-to-find-best-reps",
     category: "guide",
-    title: "How to Find the Best Reps (2026) | QC Guide",
+    title: `How to Find the Best Reps (${SEO_YEAR}) | QC Guide`,
     metaDescription:
       "How to find better reps — QC references, batch research, price realism, and using BoonBuy Finds before you buy.",
     badge: "QC guide",

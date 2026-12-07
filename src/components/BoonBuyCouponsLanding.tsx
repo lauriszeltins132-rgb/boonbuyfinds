@@ -23,6 +23,7 @@ import {
   buildFaqSchema,
   buildHowToSchema,
 } from "@/lib/schema";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 function ClaimButton({
   location,
@@ -179,18 +180,18 @@ export default function BoonBuyCouponsLanding() {
 
           <ProseSection
             id="best-boonbuy-coupons-2026"
-            title="Best BoonBuy coupons 2026"
+            title={`Best BoonBuy coupons ${SEO_YEAR}`}
           >
             <p>
-              The best BoonBuy coupon and best BoonBuy coupons searches for 2026 still
+              The best BoonBuy coupon and best BoonBuy coupons searches for {SEO_YEAR} still
               resolve to one practical offer on BoonBuy Finds: the new-user shipping
               discount (up to {BOONBUY_COUPONS_OFFER.discountPercent}% off shipping) via
               invite code {BOONBUY_COUPONS_OFFER.inviteCode}.
             </p>
             <p>
               We do not publish thin “best coupon” doorways. If you landed here from best
-              BoonBuy coupon, best BoonBuy coupons, BoonBuy coupons 2026, or best BoonBuy
-              coupons 2026, this is the page that owns that intent.
+              BoonBuy coupon, best BoonBuy coupons, BoonBuy coupons {SEO_YEAR}, or best BoonBuy
+              coupons {SEO_YEAR}, this is the page that owns that intent.
             </p>
           </ProseSection>
 

@@ -8,6 +8,7 @@ import {
   getTrendingProducts,
 } from "./products";
 import type { Product } from "./types";
+import { SEO_YEAR } from "@/lib/seo-year";
 
 export type FindsHubConfig = {
   slug: string;
@@ -166,7 +167,7 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
   "sneaker-finds": {
     slug: "sneaker-finds",
     path: "/sneaker-finds",
-    title: "Sneaker Finds 2026 | Nike, Jordan, Adidas & QC Photos",
+    title: `Sneaker Finds ${SEO_YEAR} | Nike, Jordan, Adidas & QC Photos`,
     metaDescription:
       "BoonBuy sneaker finds — Nike, Jordan, Adidas and more with QC photo references, spreadsheet discovery, and direct BoonBuy checkout links.",
     badge: "Sneakers",
@@ -209,7 +210,7 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
   "clothing-finds": {
     slug: "clothing-finds",
     path: "/clothing-finds",
-    title: "Clothing Finds 2026 | Streetwear, Tees & Layers",
+    title: `Clothing Finds ${SEO_YEAR} | Streetwear, Tees & Layers`,
     metaDescription:
       "BoonBuy clothing finds — tees, layers, and apparel picks with QC context, spreadsheet-style discovery, and direct BoonBuy links.",
     badge: "Clothing",
@@ -246,7 +247,7 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
   "streetwear-finds": {
     slug: "streetwear-finds",
     path: "/streetwear-finds",
-    title: "Streetwear Finds 2026 | Hoodies, Tees & Culture Brands",
+    title: `Streetwear Finds ${SEO_YEAR} | Hoodies, Tees & Culture Brands`,
     metaDescription:
       "BoonBuy streetwear finds — Stussy, Corteiz, Bape and more with QC photos, spreadsheet discovery, and direct BoonBuy links.",
     badge: "Streetwear",
@@ -296,7 +297,7 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
   "hoodie-finds": {
     slug: "hoodie-finds",
     path: "/hoodie-finds",
-    title: "Hoodie Finds 2026 | Streetwear Fleece & QC Photos",
+    title: `Hoodie Finds ${SEO_YEAR} | Streetwear Fleece & QC Photos`,
     metaDescription:
       "BoonBuy hoodie finds — streetwear fleece with QC photo tips, spreadsheet discovery, and direct BoonBuy checkout links.",
     badge: "Hoodies",
@@ -333,7 +334,7 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
   "jacket-finds": {
     slug: "jacket-finds",
     path: "/jacket-finds",
-    title: "Jacket Finds 2026 | Outerwear, Puffers & QC Photos",
+    title: `Jacket Finds ${SEO_YEAR} | Outerwear, Puffers & QC Photos`,
     metaDescription:
       "BoonBuy jacket finds — puffers, shells, and outerwear with QC tips, spreadsheet discovery, and direct BoonBuy links.",
     badge: "Jackets",
@@ -371,7 +372,7 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
   "bag-finds": {
     slug: "bag-finds",
     path: "/bag-finds",
-    title: "Bag Finds 2026 | Designer Bags, Crossbody & QC Photos",
+    title: `Bag Finds ${SEO_YEAR} | Designer Bags, Crossbody & QC Photos`,
     metaDescription:
       "BoonBuy bag finds — designer and everyday bags with QC photo tips, spreadsheet discovery, and direct BoonBuy links.",
     badge: "Bags",
@@ -408,7 +409,7 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
   "rep-finds": {
     slug: "rep-finds",
     path: "/rep-finds",
-    title: "Rep Finds | BoonBuy Catalog Discovery 2026",
+    title: `Rep Finds | BoonBuy Catalog Discovery ${SEO_YEAR}`,
     metaDescription:
       "Browse rep finds on BoonBuy Finds — sneakers, streetwear, and accessories with photos, QC signals, and direct BoonBuy checkout links.",
     badge: "Rep finds",
@@ -455,7 +456,7 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
   "best-rep-finds": {
     slug: "best-rep-finds",
     path: "/best-rep-finds",
-    title: "Best Rep Finds 2026 | QC-Backed BoonBuy Picks",
+    title: `Best Rep Finds ${SEO_YEAR} | QC-Backed BoonBuy Picks`,
     metaDescription:
       "Best rep finds on BoonBuy Finds — editor and engagement-ranked products with QC signals, spreadsheet discovery, and direct BoonBuy links.",
     badge: "Best finds",
