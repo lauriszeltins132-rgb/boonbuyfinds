@@ -64,7 +64,7 @@ export function buildComparisonPage(
       heading: "Overview",
       paragraphs: [
         `BoonBuy and ${opponent.name} both sit in the Chinese shopping-agent lane: you paste a Taobao, Weidian, or 1688 link, pay in your currency, wait for domestic delivery to a warehouse, review QC photos, then ship internationally. The checkout loop is similar; the differences show up in fees, promotions, UI habits, and how you discover products before you buy.`,
-        `BoonBuy Finds is built around BoonBuy discovery — searchable spreadsheet-style catalog, QC references where available, and verified buy links. ${opponent.name} ${opponent.positioning}. Many buyers compare the two when switching agents or splitting hauls across platforms.`,
+        `BoonBuy Finds is built around BoonBuy discovery — searchable spreadsheet-style catalog, QC references where available, and direct buy links. ${opponent.name} ${opponent.positioning}. Many buyers compare the two when switching agents or splitting hauls across platforms.`,
         `This page is an independent comparison for overseas shoppers. Promotions change; always confirm live fees and shipping lines inside each agent before you pay. Use it to match an agent to your budget, category focus, and how much you rely on community spreadsheets versus in-app browse tools.`,
       ],
       links: [
@@ -273,7 +273,7 @@ function buildComparisonFaqs(opponent: ComparisonOpponent) {
 }
 
 export function buildSpreadsheetIntro(focus: string): string {
-  return `${focus} On BoonBuy Finds the live catalog replaces scrolling frozen spreadsheet rows — search, filter by brand, and open verified BoonBuy links when you are ready to buy.`;
+  return `${focus} On BoonBuy Finds the live catalog replaces scrolling frozen spreadsheet rows — search, filter by brand, and open direct BoonBuy links when you are ready to buy.`;
 }
 
 export function buildGuideFaqs(topic: string, extra: { question: string; answer: string }[] = []) {

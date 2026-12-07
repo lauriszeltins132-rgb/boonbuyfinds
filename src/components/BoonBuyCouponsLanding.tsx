@@ -271,7 +271,7 @@ export default function BoonBuyCouponsLanding() {
             <p>
               Most “BoonBuy coupon” searches resolve to an{" "}
               <strong className="font-semibold text-foreground">invite / referral signup</strong>
-              . You register through the verified link, the invite attaches to the new
+              . You register through the direct link, the invite attaches to the new
               account, and shipping savings — when active — show up around freight checkout
               rather than as a product price slash on every listing.
             </p>
@@ -594,7 +594,7 @@ export default function BoonBuyCouponsLanding() {
               Why create a BoonBuy account
             </p>
             <h2 className="mt-2 text-xl font-black tracking-tight sm:text-2xl">
-              Buy with verified links, QC access, and order tracking
+              Buy with direct links, QC access, and order tracking
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-muted">
               Coupons get you started. A free BoonBuy account is where you buy, review

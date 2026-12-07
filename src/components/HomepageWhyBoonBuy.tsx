@@ -45,7 +45,7 @@ export default function HomepageWhyBoonBuy({
               {REGISTER_MODAL_CTA_LABEL}
             </RegisterLink>
             <p className="text-center text-xs text-muted lg:text-right">
-              Free to join · Verified links · QC access
+              Free to join · Direct links · QC access
             </p>
           </div>
         </div>

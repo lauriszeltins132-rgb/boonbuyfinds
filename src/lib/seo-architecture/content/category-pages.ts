@@ -132,7 +132,7 @@ export const CATEGORY_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = 
     category: "category",
     title: "Trending Finds 2026 | Hot BoonBuy Catalog Picks",
     metaDescription:
-      "Trending finds on BoonBuy Finds — what is hot in the catalog now with QC photos and verified BoonBuy links.",
+      "Trending finds on BoonBuy Finds — what is hot in the catalog now with QC photos and direct BoonBuy links.",
     badge: "Trending",
     h1: "Trending finds",
     intro:

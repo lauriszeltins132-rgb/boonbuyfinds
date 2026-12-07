@@ -127,7 +127,7 @@ export const BOONBUY_COUPON_CLAIM_STEPS = [
   },
   {
     name: "Browse finds on BoonBuy Finds",
-    text: "Return to BoonBuy Finds to search brands, categories, QC references, and spreadsheet-style listings with verified BoonBuy buy links.",
+    text: "Return to BoonBuy Finds to search brands, categories, QC references, and spreadsheet-style listings with direct BoonBuy buy links.",
   },
   {
     name: "Add items and request warehouse QC",
@@ -157,7 +157,7 @@ export const BOONBUY_COUPON_BENEFITS = [
     body: "Track purchases from seller to warehouse to your door inside the BoonBuy dashboard.",
   },
   {
-    title: "Verified product links",
+    title: "Direct product links",
     body: "BoonBuy Finds buy buttons open BoonBuy product URLs with the invite attached when applicable.",
   },
 ] as const;

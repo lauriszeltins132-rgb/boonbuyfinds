@@ -71,7 +71,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
         heading: "How products are selected",
         paragraphs: [
           "Listings come from public BoonBuy spreadsheets and catalog imports — product names, prices, images, categories, and agent links. Our dataset syncs regularly as source sheets update.",
-          "We prioritize rows with usable photos, verified agent URLs, and plausible pricing. Promo rows, broken images, and obvious placeholder prices are filtered during import.",
+          "We prioritize rows with usable photos, direct agent URLs, and plausible pricing. Promo rows, broken images, and obvious placeholder prices are filtered during import.",
           "Featured rails and top lists rank items by category placement, QC availability, image quality, and engagement signals when available.",
         ],
         links: [
@@ -332,7 +332,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
     badge: "Buying guide",
     h1: "How to buy through BoonBuy",
     intro:
-      "To buy through BoonBuy: claim a coupon if eligible, open a find on BoonBuy Finds, follow the verified BoonBuy link, confirm size and price, pay, review warehouse QC photos, then ship. Exact screens can change on BoonBuy — use the live dashboard for payment and freight quotes.",
+      "To buy through BoonBuy: claim a coupon if eligible, open a find on BoonBuy Finds, follow the direct BoonBuy link, confirm size and price, pay, review warehouse QC photos, then ship. Exact screens can change on BoonBuy — use the live dashboard for payment and freight quotes.",
     sections: [
       {
         heading: "1. Claim your 40% shipping coupon",
@@ -454,7 +454,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
     path: "/best-rep-sneakers",
     title: "Best Rep Sneakers on BoonBuy",
     metaDescription:
-      "Popular sneaker finds on BoonBuy — Nike Dunks, Jordan 1s, New Balance, and trending runners with verified buy links and QC.",
+      "Popular sneaker finds on BoonBuy — Nike Dunks, Jordan 1s, New Balance, and trending runners with direct buy links and QC.",
     badge: "Sneaker guide",
     h1: "Best rep sneakers right now",
     intro:
@@ -499,7 +499,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
     path: "/best-budget-finds",
     title: "Best Budget Finds Under $30",
     metaDescription:
-      "Best budget finds on BoonBuy under $30 — tees, accessories, and entry-level pickups with verified links.",
+      "Best budget finds on BoonBuy under $30 — tees, accessories, and entry-level pickups with direct links.",
     badge: "Budget picks",
     h1: "Best budget finds",
     intro:
@@ -638,7 +638,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
       {
         question: "Do you sell products?",
         answer:
-          "No. Checkout happens on BoonBuy. BoonBuy Finds organizes discovery, guides, and verified outbound links.",
+          "No. Checkout happens on BoonBuy. BoonBuy Finds organizes discovery, guides, and direct outbound links.",
       },
       {
         question: "Can brands pay for rankings?",
@@ -658,17 +658,17 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
     path: "/boonbuy",
     title: "BoonBuy | Shopping Agent, Finds, Coupons & Spreadsheet",
     metaDescription:
-      "What BoonBuy is, how ordering works, and how BoonBuy Finds helps with QC photos, coupons, spreadsheet finds, shipping, and verified checkout.",
+      "What BoonBuy is, how ordering works, and how BoonBuy Finds helps with QC photos, coupons, spreadsheet finds, shipping, and direct checkout.",
     badge: "BoonBuy agent",
     h1: "BoonBuy — shopping agent & finds hub",
     intro:
-      "BoonBuy (boonbuy.com) is a China shopping agent for Weidian, Taobao, and 1688. BoonBuy Finds (boonbuyfinds.net) is the independent catalog for BoonBuy finds, coupons, QC photos, and verified checkout links.",
+      "BoonBuy (boonbuy.com) is a China shopping agent for Weidian, Taobao, and 1688. BoonBuy Finds (boonbuyfinds.net) is the independent catalog for BoonBuy finds, coupons, QC photos, and direct checkout links.",
     sections: [
       {
         heading: "What is BoonBuy?",
         paragraphs: [
           "BoonBuy is a shopping agent: you paste marketplace links, pay for items into a warehouse, review QC photos, then consolidate and ship internationally.",
-          "Use boonbuy.com to register and ship. Use boonbuyfinds.net to browse curated finds, claim coupons, and open verified product links before you buy.",
+          "Use boonbuy.com to register and ship. Use boonbuyfinds.net to browse curated finds, claim coupons, and open direct product links before you buy.",
         ],
         links: [
           {
@@ -707,7 +707,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
       {
         heading: "BoonBuy Finds — discovery layer",
         paragraphs: [
-          "BoonBuy Finds turns spreadsheet-style catalogs into searchable pages with brands, categories, QC references, and verified BoonBuy buy links.",
+          "BoonBuy Finds turns spreadsheet-style catalogs into searchable pages with brands, categories, QC references, and direct BoonBuy buy links.",
         ],
         links: [
           { href: "/", label: "BoonBuy Finds homepage" },

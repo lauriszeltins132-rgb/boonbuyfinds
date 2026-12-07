@@ -221,7 +221,7 @@ export default function ProductDetailView({
           </div>
           {product.affiliate_link ? (
             <p className="mt-2 text-xs text-muted">
-              Verified BoonBuy link · Confirm live price before checkout
+              Direct BoonBuy link · Confirm live price before checkout
             </p>
           ) : null}
 

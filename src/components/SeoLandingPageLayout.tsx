@@ -298,7 +298,7 @@ export default function SeoLandingPageLayout({ entry }: SeoLandingPageLayoutProp
               {entry.productSectionTitle ?? "Featured finds"}
             </h2>
             <p className="mt-1 text-sm text-muted">
-              Curated picks with verified agent buy links.
+              Curated picks with direct agent buy links.
             </p>
             <div className="mt-6">
               <ServerProductGrid products={products.slice(0, entry.productLimit ?? 48)} />

@@ -65,7 +65,7 @@ export const COMPARISON_GUIDES: Record<string, GuidePage> = {
       {
         heading: "Discovery vs checkout",
         paragraphs: [
-          "BoonBuy Finds is a discovery catalog with verified BoonBuy agent links. AllChinaBuy has its own browse tools — compare which workflow you prefer.",
+          "BoonBuy Finds is a discovery catalog with direct BoonBuy agent links. AllChinaBuy has its own browse tools — compare which workflow you prefer.",
         ],
         links: [{ href: "/boonbuy-guide", label: "BoonBuy guide" }],
       },
@@ -110,7 +110,7 @@ export const COMPARISON_GUIDES: Record<string, GuidePage> = {
     badge: "Agent comparison",
     h1: "BoonBuy vs Pandabuy alternatives",
     intro:
-      "Pandabuy paused operations — many buyers switched to BoonBuy and other agents. BoonBuy Finds surfaces curated listings with verified BoonBuy links.",
+      "Pandabuy paused operations — many buyers switched to BoonBuy and other agents. BoonBuy Finds surfaces curated listings with direct BoonBuy links.",
     cardDescription: "Agent alternatives after Pandabuy.",
     sections: [
       {

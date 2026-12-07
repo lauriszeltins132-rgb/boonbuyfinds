@@ -224,7 +224,7 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
       {
         heading: "Paying for items",
         paragraphs: [
-          "Open a verified product link from BoonBuy Finds, confirm the SKU, then pay. The agent purchases from Weidian/Taobao and routes the goods to the warehouse.",
+          "Open a direct product link from BoonBuy Finds, confirm the SKU, then pay. The agent purchases from Weidian/Taobao and routes the goods to the warehouse.",
           "Domestic seller shipping is often billed with the item. International freight is not — that comes later.",
         ],
         links: [
@@ -282,7 +282,7 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
     badge: "Referral code",
     h1: "BoonBuy referral code",
     intro: `A BoonBuy referral code is an invite used at registration to unlock new-user benefits — most often shipping discounts. On BoonBuy Finds, use our verified invite path instead of random expired codes from old Reddit threads.`,
-    directAnswer: `Use the BoonBuy Finds invite/referral signup to claim current new-user shipping savings, then browse verified finds. The invite code associated with this site is ${BOONBUY_INVITE_CODE}.`,
+    directAnswer: `Use the BoonBuy Finds invite/referral signup to claim current new-user shipping savings, then browse curated finds. The invite code associated with this site is ${BOONBUY_INVITE_CODE}.`,
     keyFacts: [
       `Primary invite code published on BoonBuy Finds: ${BOONBUY_INVITE_CODE}.`,
       "Referral benefits usually target shipping, not item markdowns.",
@@ -324,7 +324,7 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
       {
         heading: "After you register",
         paragraphs: [
-          "Browse the spreadsheet-style catalog, shortlist QC finds, and open verified product links. Payment and warehouse QC happen on BoonBuy.",
+          "Browse the spreadsheet-style catalog, shortlist QC finds, and open direct product links. Payment and warehouse QC happen on BoonBuy.",
         ],
         links: [
           { href: "/boonbuy-spreadsheet", label: "Spreadsheet" },
@@ -337,7 +337,7 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
     faqs: [
       {
         question: "What is the BoonBuy referral code on BoonBuy Finds?",
-        answer: `The invite/referral code published with our signup links is ${BOONBUY_INVITE_CODE}. Always prefer the full verified URL from our coupon pages.`,
+        answer: `The invite/referral code published with our signup links is ${BOONBUY_INVITE_CODE}. Always prefer the full direct URL from our coupon pages.`,
       },
       {
         question: "Is this an official BoonBuy page?",

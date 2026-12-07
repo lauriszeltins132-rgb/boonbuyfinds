@@ -55,17 +55,17 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/boonbuy-spreadsheet",
     title: "BoonBuy Spreadsheet 2026 | Searchable Finds Catalog",
     metaDescription:
-      "Browse the BoonBuy spreadsheet alternative — searchable QC finds, verified BoonBuy links, 40% shipping coupons, brands, and daily updates for 2026.",
+      "Browse the BoonBuy spreadsheet alternative — searchable QC finds, direct BoonBuy links, 40% shipping coupons, brands, and daily updates for 2026.",
     badge: "BoonBuy spreadsheet",
     h1: "BoonBuy Spreadsheet",
     intro:
-      "Looking for a BoonBuy spreadsheet? BoonBuy Finds is the searchable spreadsheet alternative for Weidian and Taobao finds — photos, QC references, filters, verified BoonBuy checkout links, and a 40% shipping coupon invite so you spend less time hunting rows and more time buying.",
+      "Looking for a BoonBuy spreadsheet? BoonBuy Finds is the searchable spreadsheet alternative for Weidian and Taobao finds — photos, QC references, filters, direct BoonBuy checkout links, and a 40% shipping coupon invite so you spend less time hunting rows and more time buying.",
     directAnswer:
-      "A BoonBuy spreadsheet is a community product list (links, prices, QC notes); BoonBuy Finds is the searchable catalog alternative with photos, filters, and verified BoonBuy checkout links.",
+      "A BoonBuy spreadsheet is a community product list (links, prices, QC notes); BoonBuy Finds is the searchable catalog alternative with photos, filters, and direct BoonBuy checkout links.",
     keyFacts: [
       "Same product universe as popular community sheets — structured into product pages",
       "QC references and category/brand filters beat raw mobile spreadsheet scrolling",
-      "Verified BoonBuy buy links — discovery here, checkout and warehouse on BoonBuy",
+      "Direct BoonBuy buy links — discovery here, checkout and warehouse on BoonBuy",
       "Pair with a shipping coupon before funding a haul",
       "Keep your sheet for personal notes; use this catalog for daily search and sharing",
     ],
@@ -88,7 +88,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       {
         heading: "Claim 40% off BoonBuy shipping before you haul",
         paragraphs: [
-          "Shipping is usually the biggest cost after products. New BoonBuy accounts can unlock up to 40% off shipping with our invite coupon — a strong new-user shipping discount when available. Register once, then open finds from this spreadsheet catalog with verified checkout links.",
+          "Shipping is usually the biggest cost after products. New BoonBuy accounts can unlock up to 40% off shipping with our invite coupon — a strong new-user shipping discount when available. Register once, then open finds from this spreadsheet catalog with direct checkout links.",
           "Pair the coupon with QC photos and filters on BoonBuy Finds so you only ship items you have already checked.",
         ],
         links: [
@@ -189,11 +189,11 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/best-boonbuy-spreadsheet",
     title: "Best BoonBuy Spreadsheet 2026 | QC Finds & 40% Shipping Coupon",
     metaDescription:
-      "Best BoonBuy spreadsheet alternative for 2026 — searchable QC finds, verified links, and up to 40% off BoonBuy shipping with our invite coupon.",
+      "Best BoonBuy spreadsheet alternative for 2026 — searchable QC finds, direct links, and up to 40% off BoonBuy shipping with our invite coupon.",
     badge: "Best spreadsheet",
     h1: "Best BoonBuy Spreadsheet",
     intro:
-      "Looking for the best BoonBuy spreadsheet? BoonBuy Finds is the searchable alternative buyers use instead of raw Google Sheets — QC photos, filters, verified BoonBuy links, and a 40% shipping coupon for new accounts.",
+      "Looking for the best BoonBuy spreadsheet? BoonBuy Finds is the searchable alternative buyers use instead of raw Google Sheets — QC photos, filters, direct BoonBuy links, and a 40% shipping coupon for new accounts.",
     sections: [
       {
         heading: "Why this beats a raw BoonBuy spreadsheet",
@@ -210,7 +210,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       {
         heading: "How to shop the best spreadsheet finds",
         paragraphs: [
-          "Start with Popular Today and Editor's Picks, then narrow by Nike, Jordan, Moncler, bags, or jackets. Open QC when available, claim your shipping coupon, and checkout on BoonBuy with a verified link.",
+          "Start with Popular Today and Editor's Picks, then narrow by Nike, Jordan, Moncler, bags, or jackets. Open QC when available, claim your shipping coupon, and checkout on BoonBuy with a direct link.",
         ],
         links: [
           { href: "/most-popular-finds-now", label: "Popular today" },
@@ -344,15 +344,15 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
   "boonbuy-finds": {
     slug: "boonbuy-finds",
     path: "/boonbuy-finds",
-    title: "BoonBuy Finds 2026 | QC Catalog & Verified Links",
+    title: "BoonBuy Finds 2026 | QC Catalog & Direct Links",
     metaDescription:
-      "Browse BoonBuy finds — sneakers, fashion and streetwear with QC photos, spreadsheet-style discovery, 40% shipping coupon, and verified checkout links.",
+      "Browse BoonBuy finds — sneakers, fashion and streetwear with QC photos, spreadsheet-style discovery, 40% shipping coupon, and direct checkout links.",
     badge: "BoonBuy Finds",
     h1: "BoonBuy finds",
     intro:
-      "BoonBuy Finds is a curated discovery catalog for fashion and sneaker products. Search by brand or category, save favorites, and open verified BoonBuy links when you are ready to order.",
+      "BoonBuy Finds is a curated discovery catalog for fashion and sneaker products. Search by brand or category, save favorites, and open direct BoonBuy links when you are ready to order.",
     directAnswer:
-      "BoonBuy Finds is a curated Weidian/Taobao discovery catalog with QC context and verified BoonBuy checkout links — not a marketplace checkout itself.",
+      "BoonBuy Finds is a curated Weidian/Taobao discovery catalog with QC context and direct BoonBuy checkout links — not a marketplace checkout itself.",
     keyFacts: [
       "Browse by brand, category, collections, and trending rails",
       "Product pages include images, pricing context, and QC signals where available",
@@ -386,7 +386,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       {
         heading: "From discovery to delivery",
         paragraphs: [
-          "BoonBuy Finds helps you discover. BoonBuy handles purchase, warehouse storage, QC, and international shipping. Register on BoonBuy before your first order to unlock verified links and tracking.",
+          "BoonBuy Finds helps you discover. BoonBuy handles purchase, warehouse storage, QC, and international shipping. Register on BoonBuy before your first order to unlock direct links and tracking.",
           "Save products to your wishlist on BoonBuy Finds, then open BoonBuy when you are ready to build a haul.",
         ],
         links: [
@@ -449,7 +449,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     badge: "Boonbuyfinds",
     h1: "Boonbuyfinds — BoonBuy Finds catalog",
     intro:
-      "Boonbuyfinds is BoonBuy Finds: the searchable catalog people mean when they search boonbuyfinds, boonbuy finds, or boonbuy spreadsheet. Browse QC photos, claim the shipping coupon, and open verified BoonBuy checkout links.",
+      "Boonbuyfinds is BoonBuy Finds: the searchable catalog people mean when they search boonbuyfinds, boonbuy finds, or boonbuy spreadsheet. Browse QC photos, claim the shipping coupon, and open direct BoonBuy checkout links.",
     sections: [
       {
         heading: "What is boonbuyfinds?",
@@ -478,7 +478,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       {
         heading: "How boonbuyfinds relates to BoonBuy",
         paragraphs: [
-          "BoonBuy (boonbuy.com) is the shopping agent for checkout, warehouse QC, and international shipping. Boonbuyfinds is the discovery layer — browse first, then buy on BoonBuy with verified links.",
+          "BoonBuy (boonbuy.com) is the shopping agent for checkout, warehouse QC, and international shipping. Boonbuyfinds is the discovery layer — browse first, then buy on BoonBuy with direct links.",
         ],
         links: [
           { href: "/boonbuy", label: "BoonBuy agent hub" },
@@ -589,7 +589,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/boonbuy-jackets",
     title: "BoonBuy Jackets Hub 2026 | Outerwear Finds",
     metaDescription:
-      "BoonBuy jackets and outerwear hub — Moncler, Arc'teryx, Stone Island, puffers and shells with verified links.",
+      "BoonBuy jackets and outerwear hub — Moncler, Arc'teryx, Stone Island, puffers and shells with direct links.",
     badge: "BoonBuy jackets",
     h1: "BoonBuy jackets",
     intro:
@@ -657,7 +657,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/boonbuy-weidian",
     title: "BoonBuy Weidian Finds Guide",
     metaDescription:
-      "How to find and buy Weidian products through BoonBuy — curated finds, verified links, and marketplace tips.",
+      "How to find and buy Weidian products through BoonBuy — curated finds, direct links, and marketplace tips.",
     badge: "Weidian",
     h1: "BoonBuy Weidian finds",
     intro:
@@ -705,7 +705,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/boonbuy-taobao",
     title: "BoonBuy Taobao Finds Guide",
     metaDescription:
-      "Discover Taobao fashion and sneaker finds on BoonBuy — searchable catalog, QC references, and verified agent links.",
+      "Discover Taobao fashion and sneaker finds on BoonBuy — searchable catalog, QC references, and direct agent links.",
     badge: "Taobao",
     h1: "BoonBuy Taobao finds",
     intro:
@@ -752,7 +752,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       {
         heading: "Start here",
         paragraphs: [
-          "If you have never used a shopping agent, read how BoonBuy works, then browse the catalog by brand or category. Register on BoonBuy before your first purchase to unlock verified links and order tracking.",
+          "If you have never used a shopping agent, read how BoonBuy works, then browse the catalog by brand or category. Register on BoonBuy before your first purchase to unlock direct links and order tracking.",
         ],
         links: [
           { href: "/guides/beginner-guide-to-boonbuy", label: "Beginner guide" },
@@ -795,11 +795,11 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/best-boonbuy-finds",
     title: "Best BoonBuy Finds 2026",
     metaDescription:
-      "Best BoonBuy finds in 2026 — editor picks, QC-approved products, trending sneakers and streetwear with verified links.",
+      "Best BoonBuy finds in 2026 — editor picks, QC-approved products, trending sneakers and streetwear with direct links.",
     badge: "Best finds",
     h1: "Best BoonBuy finds",
     intro:
-      "The strongest picks from the BoonBuy Finds catalog — combining photos, QC availability, verified buy links, and community engagement. Updated with daily catalog sync.",
+      "The strongest picks from the BoonBuy Finds catalog — combining photos, QC availability, direct buy links, and community engagement. Updated with daily catalog sync.",
     sections: [
       {
         heading: "How we pick best finds",
@@ -831,11 +831,11 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/boonbuy-products",
     title: "BoonBuy Products Catalog",
     metaDescription:
-      "Browse all BoonBuy products — sneakers, jackets, bags, hoodies and accessories with verified agent links and QC references.",
+      "Browse all BoonBuy products — sneakers, jackets, bags, hoodies and accessories with direct agent links and QC references.",
     badge: "Products",
     h1: "BoonBuy products",
     intro:
-      "Every product on BoonBuy Finds links to a verified BoonBuy listing. Browse sneakers, outerwear, streetwear, bags, and accessories — filter by brand, category, and price in the full catalog below.",
+      "Every product on BoonBuy Finds links to a direct BoonBuy listing. Browse sneakers, outerwear, streetwear, bags, and accessories — filter by brand, category, and price in the full catalog below.",
     sections: [
       {
         heading: "Product categories",
@@ -868,7 +868,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/best-boonbuy-sneakers-2026",
     title: "Best BoonBuy Sneakers 2026",
     metaDescription:
-      "Best BoonBuy sneakers for 2026 — Nike, Jordan, Adidas heat with QC links and verified buy buttons.",
+      "Best BoonBuy sneakers for 2026 — Nike, Jordan, Adidas heat with QC links and direct buy buttons.",
     badge: "2026",
     h1: "Best BoonBuy sneakers 2026",
     intro:
@@ -905,7 +905,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     badge: "2026",
     h1: "Best BoonBuy jackets 2026",
     intro:
-      "Outerwear picks for 2026 from the BoonBuy Finds catalog — puffers, shells, and designer jackets with verified BoonBuy links.",
+      "Outerwear picks for 2026 from the BoonBuy Finds catalog — puffers, shells, and designer jackets with direct BoonBuy links.",
     sections: [
       {
         heading: "Winter and seasonal picks",
@@ -935,7 +935,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/best-boonbuy-bags-2026",
     title: "Best BoonBuy Bags 2026",
     metaDescription:
-      "Best BoonBuy bags 2026 — designer handbags, crossbody, and backpacks with verified links.",
+      "Best BoonBuy bags 2026 — designer handbags, crossbody, and backpacks with direct links.",
     badge: "2026",
     h1: "Best BoonBuy bags 2026",
     intro:
@@ -1034,11 +1034,11 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/best-boonbuy-hoodies",
     title: "Best BoonBuy Hoodies",
     metaDescription:
-      "Best BoonBuy hoodies — Stussy, Corteiz, Nike tech fleece, Supreme, and streetwear layers with verified links and QC references.",
+      "Best BoonBuy hoodies — Stussy, Corteiz, Nike tech fleece, Supreme, and streetwear layers with direct links and QC references.",
     badge: "Hoodies",
     h1: "Best BoonBuy hoodies",
     intro:
-      "The strongest hoodie picks from the BoonBuy Finds catalog — graphic streetwear, designer layers, and everyday rotation pieces with verified buy links.",
+      "The strongest hoodie picks from the BoonBuy Finds catalog — graphic streetwear, designer layers, and everyday rotation pieces with direct buy links.",
     sections: [
       {
         heading: "Popular hoodie brands on BoonBuy",
@@ -1082,11 +1082,11 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/best-weidian-finds",
     title: "Best Weidian Finds on BoonBuy",
     metaDescription:
-      "Best Weidian finds on BoonBuy — curated sneakers, streetwear, and accessories from Weidian sellers with verified agent links.",
+      "Best Weidian finds on BoonBuy — curated sneakers, streetwear, and accessories from Weidian sellers with direct agent links.",
     badge: "Weidian",
     h1: "Best Weidian finds",
     intro:
-      "Weidian is a major source for streetwear and sneaker finds. BoonBuy Finds indexes Weidian-linked products with photos, pricing, and verified BoonBuy buy links.",
+      "Weidian is a major source for streetwear and sneaker finds. BoonBuy Finds indexes Weidian-linked products with photos, pricing, and direct BoonBuy buy links.",
     sections: [
       {
         heading: "How to buy Weidian finds",
@@ -1123,7 +1123,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/best-boonbuy-under-20",
     title: "Best BoonBuy Finds Under $20",
     metaDescription:
-      "Best BoonBuy finds under $20 — budget tees, accessories, and low-risk haul fillers with verified links.",
+      "Best BoonBuy finds under $20 — budget tees, accessories, and low-risk haul fillers with direct links.",
     badge: "Under $20",
     h1: "Best BoonBuy finds under $20",
     intro:
@@ -1157,11 +1157,11 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/best-boonbuy-under-100",
     title: "Best BoonBuy Finds Under $100",
     metaDescription:
-      "Best BoonBuy finds under $100 — sneakers, jackets, bags, and streetwear with verified links and QC references.",
+      "Best BoonBuy finds under $100 — sneakers, jackets, bags, and streetwear with direct links and QC references.",
     badge: "Under $100",
     h1: "Best BoonBuy finds under $100",
     intro:
-      "Mid-range picks under $100 — sneakers, outerwear, and designer accessories with strong QC availability and verified BoonBuy links.",
+      "Mid-range picks under $100 — sneakers, outerwear, and designer accessories with strong QC availability and direct BoonBuy links.",
     sections: [
       {
         heading: "Mid-range haul strategy",
@@ -1222,7 +1222,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/trending-boonbuy-finds",
     title: "Trending BoonBuy Finds",
     metaDescription:
-      "Trending BoonBuy finds today — hottest sneakers, jackets, hoodies, and streetwear with verified links, updated daily.",
+      "Trending BoonBuy finds today — hottest sneakers, jackets, hoodies, and streetwear with direct links, updated daily.",
     badge: "Trending",
     h1: "Trending BoonBuy finds",
     intro:
@@ -1258,11 +1258,11 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/best-boonbuy-finds-2026",
     title: "Best BoonBuy Finds 2026",
     metaDescription:
-      "Best BoonBuy finds in 2026 — editor picks, QC-approved sneakers, jackets, and streetwear with verified links.",
+      "Best BoonBuy finds in 2026 — editor picks, QC-approved sneakers, jackets, and streetwear with direct links.",
     badge: "2026",
     h1: "Best BoonBuy finds 2026",
     intro:
-      "The definitive 2026 collection of top BoonBuy finds — combining QC availability, engagement, premium brands, and verified buy links.",
+      "The definitive 2026 collection of top BoonBuy finds — combining QC availability, engagement, premium brands, and direct buy links.",
     sections: [
       {
         heading: "2026 editor picks",

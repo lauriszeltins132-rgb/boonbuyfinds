@@ -32,7 +32,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       badge: "BoonBuy spreadsheet",
       breadcrumbLabel: "BoonBuy Spreadsheet",
       title: `BoonBuy Spreadsheet 2026 | Updated Finds & QC Photos`,
-      metaDescription: `Updated BoonBuy spreadsheet alternative — ${stats.findCountLabel} searchable finds, ${stats.qcCountLabel} QC references, brands, categories, and verified BoonBuy checkout links. Last sync ${stats.lastUpdatedLabel}.`,
+      metaDescription: `Updated BoonBuy spreadsheet alternative — ${stats.findCountLabel} searchable finds, ${stats.qcCountLabel} QC references, brands, categories, and direct BoonBuy checkout links. Last sync ${stats.lastUpdatedLabel}.`,
       h1: "BoonBuy Spreadsheet 2026",
       intro: "Search updated BoonBuy finds with product links, prices, brands and QC references.",
       keywords: [
@@ -57,7 +57,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "boonbuy clothing spreadsheet",
         "boonbuy shoes spreadsheet",
       ],
-      directAnswer: `The BoonBuy spreadsheet on BoonBuy Finds is a live searchable catalog of ${stats.findCountLabel} indexed finds with photos, QC references (${stats.qcCountLabel}), brand/category filters, and verified BoonBuy buy links — updated ${stats.lastUpdatedLabel}.`,
+      directAnswer: `The BoonBuy spreadsheet on BoonBuy Finds is a live searchable catalog of ${stats.findCountLabel} indexed finds with photos, QC references (${stats.qcCountLabel}), brand/category filters, and direct BoonBuy buy links — updated ${stats.lastUpdatedLabel}.`,
       keyFacts: [
         `${stats.findCountLabel} active indexed finds (not a marketing estimate)`,
         `${stats.qcCountLabel} finds with QC reference links`,
@@ -68,6 +68,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       heroStatsKind: "spreadsheet",
       catalogSearch: true,
       primaryCtas: [
+        { href: "/boonbuy-spreadsheet.csv", label: "Download Spreadsheet (CSV)", primary: true },
         { href: "/browse", label: "Browse BoonBuy Spreadsheet", primary: true },
         { href: "/latest-finds", label: "Latest Finds" },
       ],
@@ -97,7 +98,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
           title: "What is the BoonBuy spreadsheet?",
           paragraphs: [
             "Community BoonBuy spreadsheets are product lists — names, seller URLs, prices, and sometimes QC notes. They are powerful for power users but hard to search on mobile and awkward to share one product at a time.",
-            "BoonBuy Finds is the spreadsheet alternative: the same Weidian/Taobao product universe structured as product pages with photos, filters, QC references, and verified BoonBuy checkout links.",
+            "BoonBuy Finds is the spreadsheet alternative: the same Weidian/Taobao product universe structured as product pages with photos, filters, QC references, and direct BoonBuy checkout links.",
           ],
         },
         {
@@ -117,7 +118,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
           id: "how-to-use",
           title: "How to use the BoonBuy spreadsheet",
           paragraphs: [
-            "Search by brand or keyword, open a product page, check QC when available, then use the verified BoonBuy buy link. Keep any personal Google Sheet for notes — use this catalog for daily discovery and sharing.",
+            "Search by brand or keyword, open a product page, check QC when available, then use the direct BoonBuy buy link. Keep any personal Google Sheet for notes — use this catalog for daily discovery and sharing.",
           ],
         },
         {
@@ -130,7 +131,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
             "Photos and product titles",
             "Brand and category context",
             "QC reference links when present",
-            "Verified BoonBuy buy links",
+            "Direct BoonBuy buy links",
             "Filters for discovery (not raw row scrolling)",
           ],
         },
@@ -211,7 +212,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
           text: "Prefer finds with QC links for high-value items, then still request warehouse QC on BoonBuy.",
         },
         {
-          name: "Open the verified buy link",
+          name: "Open the direct buy link",
           text: "Checkout on BoonBuy with the catalog link — confirm live price and size before paying.",
         },
       ],
@@ -242,7 +243,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         {
           question: "Is BoonBuy Finds the same as a BoonBuy spreadsheet?",
           answer:
-            "Same product universe. BoonBuy Finds is the searchable spreadsheet alternative with product pages, filters, and verified buy links — not a replacement for your BoonBuy account.",
+            "Same product universe. BoonBuy Finds is the searchable spreadsheet alternative with product pages, filters, and direct buy links — not a replacement for your BoonBuy account.",
         },
         {
           question: "What is the best BoonBuy spreadsheet in 2026?",
@@ -602,7 +603,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       badge: "BoonBuy Finds",
       breadcrumbLabel: "BoonBuy Finds",
       title: `BoonBuy Finds 2026 | Products, Links & QC Photos`,
-      metaDescription: `Browse BoonBuy finds — ${stats.findCountLabel} indexed products, ${stats.qcCountLabel} QC references, brands, categories, trending/latest rails, and verified BoonBuy checkout links. Updated ${stats.lastUpdatedLabel}.`,
+      metaDescription: `Browse BoonBuy finds — ${stats.findCountLabel} indexed products, ${stats.qcCountLabel} QC references, brands, categories, trending/latest rails, and direct BoonBuy checkout links. Updated ${stats.lastUpdatedLabel}.`,
       h1: "BoonBuy Finds 2026",
       intro: `Live BoonBuy product discovery — ${stats.findCountLabel} indexed finds, ${stats.qcCountLabel} QC references, updated ${stats.lastUpdatedLabel}. Search first; the guide content is below.`,
       keywords: [
@@ -622,7 +623,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "boonbuy reps",
         "boonbuy finds 2026",
       ],
-      directAnswer: `BoonBuy Finds is the searchable discovery catalog for BoonBuy shoppers — ${stats.findCountLabel} indexed finds, ${stats.qcCountLabel} QC-linked rows, brand/category directories, and verified checkout links. Updated ${stats.lastUpdatedLabel}.`,
+      directAnswer: `BoonBuy Finds is the searchable discovery catalog for BoonBuy shoppers — ${stats.findCountLabel} indexed finds, ${stats.qcCountLabel} QC-linked rows, brand/category directories, and direct checkout links. Updated ${stats.lastUpdatedLabel}.`,
       keyFacts: [
         `${stats.findCountLabel} active finds`,
         `${stats.brandCountLabel} indexable brands · ${stats.categoryCountLabel} categories`,
@@ -695,7 +696,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         {
           question: "What is BoonBuy Finds?",
           answer:
-            "An independent searchable catalog for BoonBuy shoppers — products, QC references, spreadsheet-style discovery, coupons, and verified checkout links.",
+            "An independent searchable catalog for BoonBuy shoppers — products, QC references, spreadsheet-style discovery, coupons, and direct checkout links.",
         },
         {
           question: "Are BoonBuy finds the same as a spreadsheet?",
@@ -1049,7 +1050,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "boonbuy spreadsheet telegram",
       ],
       directAnswer:
-        "Join the official BoonBuy Finds Telegram (@RNFinds) for daily finds, QC alerts, spreadsheet-style updates, and price-drop discussion — then use this site to search and open verified checkout links.",
+        "Join the official BoonBuy Finds Telegram (@RNFinds) for daily finds, QC alerts, spreadsheet-style updates, and price-drop discussion — then use this site to search and open direct checkout links.",
       keyFacts: [
         "Official handle: @RNFinds",
         "Use the Join Telegram button — avoid impersonators",
@@ -1074,7 +1075,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
           id: "finds-qc-sheet",
           title: "Finds, QC updates & spreadsheet updates",
           paragraphs: [
-            "Think of Telegram as the alert layer. When a post links a product, open it on BoonBuy Finds for photos, filters, and the verified buy button.",
+            "Think of Telegram as the alert layer. When a post links a product, open it on BoonBuy Finds for photos, filters, and the direct buy button.",
           ],
           links: [
             { href: "/boonbuy-finds", label: "Finds" },

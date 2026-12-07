@@ -25,7 +25,7 @@ export const SITE_OG_DESCRIPTION = SITE_DESCRIPTION;
 
 export const HERO_HEADLINE = "BoonBuy Finds";
 
-export const HERO_SUBHEADLINE = `Search BoonBuy product finds, QC references, spreadsheet listings, coupons and buying guides — open verified checkout links with up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping.`;
+export const HERO_SUBHEADLINE = `Search BoonBuy product finds, QC references, spreadsheet listings, coupons and buying guides — open direct checkout links with up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping.`;
 
 export const HERO_TAGLINE = HERO_SUBHEADLINE;
 
@@ -65,18 +65,18 @@ export {
 export const REGISTER_CTA_LABEL = "Register & Get Shipping Discount";
 export const REGISTER_HEADER_CTA_LABEL = BOONBUY_SHIPPING_DISCOUNT_LABEL;
 export const REGISTER_MODAL_CTA_LABEL = "Start Your BoonBuy Haul";
-export const REGISTER_STICKY_CTA_LABEL = "Unlock Verified Links";
+export const REGISTER_STICKY_CTA_LABEL = "Unlock Direct Links";
 export const MOBILE_POPUP_CTA_A = `Register & Save ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}%`;
-export const MOBILE_POPUP_CTA_B = "Unlock Verified Links";
+export const MOBILE_POPUP_CTA_B = "Unlock Direct Links";
 export const MOBILE_POPUP_BADGE = BOONBUY_SHIPPING_DISCOUNT_SAVE_LABEL;
 export const MOBILE_POPUP_HEADLINE = "Unlock Your BoonBuy Account";
 export const MOBILE_POPUP_SUBTEXT =
-  "Get cheaper shipping, QC photos, verified links and order tracking.";
+  "Get cheaper shipping, QC photos, direct links and order tracking.";
 
 export const MOBILE_POPUP_BENEFITS = [
   BOONBUY_SHIPPING_DISCOUNT_SAVE_LABEL,
   "Unlock QC photos",
-  "Open verified product links",
+  "Open direct product links",
   "Track all orders",
   "Save favorite finds",
 ] as const;
@@ -99,7 +99,7 @@ export const BOONBUY_ACCOUNT_BENEFITS = [
 
 export const BOONBUY_STICKY_BENEFITS = [
   "QC Photos",
-  "Verified Links",
+  "Direct Links",
   "Order Tracking",
   `${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% Shipping Off`,
   "Save Favorites",

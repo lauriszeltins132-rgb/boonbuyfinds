@@ -20,7 +20,7 @@ export const GUEST_VS_MEMBER_ROWS = [
     member: true,
   },
   {
-    feature: "Verified buy links",
+    feature: "Direct buy links",
     guest: "Limited",
     member: true,
   },
@@ -48,7 +48,7 @@ export const GUEST_VS_MEMBER_ROWS = [
 
 export const BOONBUY_MEMBER_BENEFITS = [
   {
-    title: "Verified links you can trust",
+    title: "Direct links you can trust",
     body: "Every buy button opens a tested BoonBuy product page — no broken spreadsheets or mystery sellers.",
   },
   {

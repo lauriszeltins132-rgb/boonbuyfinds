@@ -1,12 +1,12 @@
 import { PUBLIC_CATALOG_COUNT, PUBLIC_QC_COUNT } from "@/lib/catalog-count-public";
-import siteNavigation from "@/data/site-navigation.json";
+import { getDatasetSyncedAt } from "@/lib/catalog-meta";
 
 const SIGNALS = [
   { key: "finds", label: "indexed finds" },
   { key: "qc", label: "with QC references" },
-  { key: "updates", label: "Regular catalog sync" },
+  { key: "updates", label: "Last catalog sync" },
   { key: "community", label: "Active Telegram community" },
-  { key: "boonbuy", label: "Verified BoonBuy links" },
+  { key: "boonbuy", label: "Direct BoonBuy links" },
 ] as const;
 
 type TrustStripProps = {
@@ -14,16 +14,16 @@ type TrustStripProps = {
 };
 
 export default function TrustStrip({ compact = false }: TrustStripProps) {
-  const withQc = siteNavigation.catalogStats?.withQc ?? 0;
-  const qcLabel =
-    withQc > 0 ? withQc.toLocaleString("en-US") : PUBLIC_QC_COUNT;
-
   const values: Record<string, string> = {
     finds: PUBLIC_CATALOG_COUNT,
-    qc: qcLabel,
-    updates: "Regular",
+    qc: PUBLIC_QC_COUNT,
+    updates: getDatasetSyncedAt().toLocaleDateString("en-US", {
+      month: "short",
+      day: "numeric",
+      timeZone: "UTC",
+    }),
     community: "Active",
-    boonbuy: "Verified",
+    boonbuy: "Direct",
   };
 
   return (
@@ -35,7 +35,7 @@ export default function TrustStrip({ compact = false }: TrustStripProps) {
               Why trust BoonBuy Finds
             </p>
             <h2 className="mt-2 text-xl font-black sm:text-2xl">
-              Verified links, QC-approved products, daily updates
+              Direct links, QC references, a dated catalog
             </h2>
           </div>
         ) : null}

@@ -78,7 +78,7 @@ function baseFaqs(agentName?: string): { question: string; answer: string }[] {
     {
       question: "Is RN Finds only for BoonBuy?",
       answer:
-        "No. BoonBuy may be recommended on the BoonBuy Finds website for verified checkout links, but the Telegram community is multi-agent. Members share finds for BoonBuy, MuleBuy, OopBuy, ACBuy, and Kakobuy depending on the listing.",
+        "No. BoonBuy may be recommended on the BoonBuy Finds website for direct checkout links, but the Telegram community is multi-agent. Members share finds for BoonBuy, MuleBuy, OopBuy, ACBuy, and Kakobuy depending on the listing.",
     },
     {
       question: "What kind of finds are posted on Telegram?",
@@ -213,7 +213,7 @@ const HUB_PAGE: TelegramSeoPageConfig = {
     {
       heading: "A separate Telegram funnel — not the whole website",
       paragraphs: [
-        "BoonBuy Finds is built for browsing products, comparing QC status, and opening verified buy links. Telegram is an optional community layer for buyers who want push-style updates, haul discussion, and fresh spreadsheet rows.",
+        "BoonBuy Finds is built for browsing products, comparing QC status, and opening direct buy links. Telegram is an optional community layer for buyers who want push-style updates, haul discussion, and fresh spreadsheet rows.",
         "We keep Telegram promotion subtle on the homepage and product pages. These SEO pages exist so people searching Google for agent + Telegram keywords can land on a clear, trustworthy explanation before joining RN Finds.",
       ],
     },

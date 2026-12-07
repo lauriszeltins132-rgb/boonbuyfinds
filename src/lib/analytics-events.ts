@@ -31,6 +31,7 @@ export type ConversionEvent =
   | "brand_product_click"
   | "telegram_join_click"
   | "spreadsheet_browse_click"
+  | "spreadsheet_download"
   | "search_used"
   | "brand_open"
   | "qc_open";
@@ -215,6 +216,10 @@ export function trackTelegramClick(location: string) {
   const page = getPagePath();
   trackConversion("telegram_click", { location, cta_location: location, page });
   trackConversion("telegram_join_click", { location, cta_location: location, page });
+}
+
+export function trackSpreadsheetDownload(location: string) {
+  trackConversion("spreadsheet_download", { location, cta_location: location });
 }
 
 export function trackSpreadsheetBrowseClick(location: string, href = "/browse") {

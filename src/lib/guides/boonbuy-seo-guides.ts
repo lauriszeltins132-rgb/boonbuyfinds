@@ -10,7 +10,7 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
     badge: "BoonBuy guide",
     h1: "BoonBuy spreadsheet guide",
     intro:
-      "Spreadsheets are how many buyers first discover BoonBuy finds — rows of links, prices, and QC notes. BoonBuy Finds turns that same data into searchable pages with photos, categories, and verified agent links.",
+      "Spreadsheets are how many buyers first discover BoonBuy finds — rows of links, prices, and QC notes. BoonBuy Finds turns that same data into searchable pages with photos, categories, and direct agent links.",
     cardDescription:
       "Understand BoonBuy spreadsheets and browse finds the easier way.",
     sections: [
@@ -64,11 +64,11 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
   "boonbuy-finds": buildGuide("boonbuy-finds", "beginner", {
     title: "BoonBuy Finds – Curated Catalog for QC-Approved Products",
     metaDescription:
-      "What BoonBuy Finds is, how to search the indexed curated finds, and how to open verified BoonBuy links for sneakers, jackets, bags, and streetwear.",
+      "What BoonBuy Finds is, how to search the indexed curated finds, and how to open direct BoonBuy links for sneakers, jackets, bags, and streetwear.",
     badge: "BoonBuy guide",
     h1: "BoonBuy finds",
     intro:
-      "BoonBuy Finds is a discovery catalog for fashion and sneaker finds linked to BoonBuy. Browse by brand or category, check QC references, and open verified buy links when you are ready to order.",
+      "BoonBuy Finds is a discovery catalog for fashion and sneaker finds linked to BoonBuy. Browse by brand or category, check QC references, and open direct buy links when you are ready to order.",
     cardDescription: "How to use the BoonBuy Finds catalog.",
     sections: [
       {
@@ -219,7 +219,7 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
   "boonbuy-taobao-finds": buildGuide("boonbuy-taobao-finds", "buying", {
     title: "BoonBuy Taobao Finds – Curated Taobao Products",
     metaDescription:
-      "Discover Taobao fashion and sneaker finds on BoonBuy Finds with verified agent links and QC references.",
+      "Discover Taobao fashion and sneaker finds on BoonBuy Finds with direct agent links and QC references.",
     badge: "Marketplace guide",
     h1: "BoonBuy Taobao finds",
     intro:

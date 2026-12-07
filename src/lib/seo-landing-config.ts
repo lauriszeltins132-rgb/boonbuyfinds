@@ -77,10 +77,10 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     type: "collection",
     title: "Best Nike BoonBuy Finds",
     description:
-      "Best Nike finds on BoonBuy Finds — Dunks, Air Max, Travis Scott and more with QC references, verified agent links, and daily catalog updates.",
+      "Best Nike finds on BoonBuy Finds — Dunks, Air Max, Travis Scott and more with QC references, direct agent links, and daily catalog updates.",
     h1: "Best Nike finds",
     intro:
-      "Nike leads search volume on BoonBuy Finds. This page surfaces the strongest Nike listings in the catalog — ranked for photos, QC availability, and verified buy links — not a random dump of every row in a spreadsheet.",
+      "Nike leads search volume on BoonBuy Finds. This page surfaces the strongest Nike listings in the catalog — ranked for photos, QC availability, and direct buy links — not a random dump of every row in a spreadsheet.",
     badge: "Best finds",
     keywords: ["best nike finds", "nike boonbuy", "nike reps"],
     updateFrequency: "weekly",
@@ -143,7 +143,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     type: "collection",
     title: "Best Shoe Finds on BoonBuy",
     description:
-      "Best shoe finds on BoonBuy Finds — sneakers, runners, and casual footwear with QC photos, coupons context, and verified agent links.",
+      "Best shoe finds on BoonBuy Finds — sneakers, runners, and casual footwear with QC photos, coupons context, and direct agent links.",
     h1: "Best shoe finds",
     intro:
       "Shoes are the core of most hauls. This collection pulls the strongest footwear listings across Nike, Jordan, Adidas, New Balance, and more — filtered for photos and buy-ready links.",
@@ -172,7 +172,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     type: "collection",
     title: "Best Stussy BoonBuy Finds",
     description:
-      "Best Stussy streetwear finds on BoonBuy — hoodies, tees, and cargos with verified links and QC references where available.",
+      "Best Stussy streetwear finds on BoonBuy — hoodies, tees, and cargos with direct links and QC references where available.",
     h1: "Best Stussy finds",
     intro:
       "Stussy sits at the center of UK and US streetwear searches. These picks focus on listings with strong photos and clear pricing — a faster starting point than scrolling a raw spreadsheet column.",
@@ -201,7 +201,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     type: "spreadsheet",
     title: "Nike Spreadsheet Finds on BoonBuy",
     description:
-      "Browse Nike spreadsheet-style finds as searchable BoonBuy pages — Dunks, Air Force, Travis collabs with QC photos and verified agent links.",
+      "Browse Nike spreadsheet-style finds as searchable BoonBuy pages — Dunks, Air Force, Travis collabs with QC photos and direct agent links.",
     h1: "Nike spreadsheet finds",
     intro:
       "Community Nike spreadsheets are rows of links and prices. BoonBuy Finds turns that same Nike inventory into filterable product pages — better on mobile and easier to share one listing at a time.",
@@ -331,7 +331,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
       "LitBuy spreadsheet alternative on BoonBuy Finds — searchable QC-curated finds with photos, filters, and BoonBuy checkout links.",
     h1: "LitBuy spreadsheet finds alternative",
     intro:
-      "LitBuy communities lean on shared Google Sheets and Telegram QC. Use this page as a LitBuy spreadsheet alternative: curated product rows become searchable cards with photos, pricing, and verified links.",
+      "LitBuy communities lean on shared Google Sheets and Telegram QC. Use this page as a LitBuy spreadsheet alternative: curated product rows become searchable cards with photos, pricing, and direct links.",
     badge: "Agent spreadsheet",
     keywords: ["litbuy spreadsheet", "litbuy finds", "litbuy finds spreadsheet"],
     updateFrequency: "weekly",
@@ -362,10 +362,10 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     type: "spreadsheet",
     title: "MuleBuy Spreadsheet Finds",
     description:
-      "Browse spreadsheet-style finds and open them on MuleBuy or BoonBuy — QC photos, verified links, and daily catalog updates.",
+      "Browse spreadsheet-style finds and open them on MuleBuy or BoonBuy — QC photos, direct links, and daily catalog updates.",
     h1: "MuleBuy spreadsheet finds",
     intro:
-      "MuleBuy shoppers often start from community spreadsheets. BoonBuy Finds indexes the same product universe with photos, QC references, and verified BoonBuy checkout links.",
+      "MuleBuy shoppers often start from community spreadsheets. BoonBuy Finds indexes the same product universe with photos, QC references, and direct BoonBuy checkout links.",
     badge: "Agent spreadsheet",
     keywords: ["mulebuy spreadsheet", "mulebuy finds"],
     updateFrequency: "weekly",
@@ -406,7 +406,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
       {
         question: "Can I import links to Kakobuy?",
         answer:
-          "Open any product and use Buy on BoonBuy for a verified checkout link. External agent workflows are not offered on this site.",
+          "Open any product and use Buy on BoonBuy for a direct checkout link. External agent workflows are not offered on this site.",
       },
     ],
     productSectionTitle: "Trending finds for Kakobuy shoppers",
@@ -443,7 +443,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     type: "spreadsheet",
     title: "ACBuy Spreadsheet Finds",
     description:
-      "ACBuy spreadsheet-style finds — searchable BoonBuy Finds catalog with verified links and optional ACBuy checkout.",
+      "ACBuy spreadsheet-style finds — searchable BoonBuy Finds catalog with direct links and optional ACBuy checkout.",
     h1: "ACBuy spreadsheet finds",
     intro:
       "ACBuy shoppers get the same indexed catalog as everyone else. Filter by brand, compare QC-linked listings, then route purchases through ACBuy if that is your preference.",
@@ -497,7 +497,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
         heading: "What may differ",
         paragraphs: [
           "Coupon campaigns, payment methods, shipping routes, and support response times change over time. Compare live fees in each dashboard before a large haul.",
-          "BoonBuy Finds links and QC workflow examples on this site are BoonBuy-only. Browse here, then checkout on BoonBuy with verified links.",
+          "BoonBuy Finds links and QC workflow examples on this site are BoonBuy-only. Browse here, then checkout on BoonBuy with direct links.",
         ],
         links: [
           { href: "/mulebuy-finds", label: "MuleBuy finds" },
@@ -530,7 +530,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
       {
         question: "Can I buy on another agent from this site?",
         answer:
-          "This catalog is BoonBuy-only. Every buy button opens a verified BoonBuy product link.",
+          "This catalog is BoonBuy-only. Every buy button opens a direct BoonBuy product link.",
       },
     ],
     productSectionTitle: "Compare finds",
@@ -549,7 +549,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
       "BoonBuy and OopBuy are both shopping agents for Chinese marketplaces; BoonBuy Finds is built around BoonBuy checkout links, while OopBuy remains a valid alternative when coupons or shipping fit better.",
     keyFacts: [
       "Same core loop: find link → agent buys → warehouse QC → ship",
-      "This site's verified buy buttons open BoonBuy listings",
+      "This site's direct buy buttons open BoonBuy listings",
       "Fee and shipping differences matter more than brand loyalty",
       "Re-check live quotes before large hauls",
       "Pair comparisons with coupon and shipping guides",
@@ -698,7 +698,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
       "Trending finds this week — sneakers, jackets, and streetwear rotated weekly from the BoonBuy Finds catalog.",
     h1: "Trending this week",
     intro:
-      "Weekly trending highlights the catalog's momentum picks — popular sneakers, outerwear, and streetwear with verified links. The grid updates each week, not on every page refresh.",
+      "Weekly trending highlights the catalog's momentum picks — popular sneakers, outerwear, and streetwear with direct links. The grid updates each week, not on every page refresh.",
     badge: "Trending",
     keywords: ["trending this week", "weekly boonbuy finds"],
     updateFrequency: "weekly",

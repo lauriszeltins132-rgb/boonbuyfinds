@@ -10,7 +10,7 @@ export const SITE_ALTERNATE_NAMES = [
 ] as const;
 
 export const SITE_ENTITY_DESCRIPTION =
-  "BoonBuy Finds (boonbuyfinds.net) is the searchable catalog for BoonBuy product finds, QC photo references, spreadsheet-style listings, coupons, and verified BoonBuy checkout links.";
+  "BoonBuy Finds (boonbuyfinds.net) is the searchable catalog for BoonBuy product finds, QC photo references, spreadsheet-style listings, coupons, and direct BoonBuy checkout links.";
 
 
 export const HERO_ENTITY_LINE =
@@ -22,7 +22,7 @@ export const HOMEPAGE_AKA_LINE = `Also known as ${TELEGRAM_CHANNEL_NAME} on Tele
 export const HOMEPAGE_ENTITY_FAQS = [
   {
     question: "What is BoonBuy Finds?",
-    answer: `${SITE_ENTITY_DESCRIPTION} It turns spreadsheet-style catalogs into searchable pages with QC references, filters, and verified agent buy links.`,
+    answer: `${SITE_ENTITY_DESCRIPTION} It turns spreadsheet-style catalogs into searchable pages with QC references, filters, and direct agent buy links.`,
   },
   {
     question: "What is the difference between BoonBuy Finds and a spreadsheet?",
@@ -32,7 +32,7 @@ export const HOMEPAGE_ENTITY_FAQS = [
   {
     question: "Is BoonBuy safe to use?",
     answer:
-      "BoonBuy is a widely used shopping agent for Weidian and Taobao orders. BoonBuy Finds only links to marketplace listings through verified agent URLs — we do not sell products directly. Always review QC photos, compare batches, and use common sense before shipping a haul.",
+      "BoonBuy is a widely used shopping agent for Weidian and Taobao orders. BoonBuy Finds only links to marketplace listings through direct agent URLs — we do not sell products directly. Always review QC photos, compare batches, and use common sense before shipping a haul.",
   },
   {
     question: "How do I order from BoonBuy?",
@@ -52,7 +52,7 @@ export const HOMEPAGE_ENTITY_FAQS = [
   {
     question: "Is BoonBuy Finds only for BoonBuy?",
     answer:
-      "Yes. BoonBuy Finds is a BoonBuy-only catalog — every buy button opens a verified BoonBuy product link with QC workflow support and shipping coupons.",
+      "Yes. BoonBuy Finds is a BoonBuy-only catalog — every buy button opens a direct BoonBuy product link with QC workflow support and shipping coupons.",
   },
   {
     question: "How often are new finds added?",
@@ -67,7 +67,7 @@ export const HOMEPAGE_ENTITY_FAQS = [
   {
     question: "Where do I find BoonBuy Telegram, coupons, and spreadsheet pages?",
     answer:
-      "Use the homepage CTAs or these hub pages: /boonbuy-telegram, /boonbuy-coupons, /boonbuy-shipping-coupon, and /boonbuy-spreadsheet. Claim the current shipping discount when available, then shop verified finds.",
+      "Use the homepage CTAs or these hub pages: /boonbuy-telegram, /boonbuy-coupons, /boonbuy-shipping-coupon, and /boonbuy-spreadsheet. Claim the current shipping discount when available, then shop curated finds.",
   },
 ] as const;
 
@@ -96,7 +96,7 @@ export function getOrganizationKnowsAbout(): string[] {
     "Taobao finds",
     "sneaker finds",
     "fashion finds",
-    "verified BoonBuy shopping links",
+    "direct BoonBuy shopping links",
     TELEGRAM_CHANNEL_NAME,
   ];
 }

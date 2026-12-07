@@ -34,11 +34,11 @@ function buildAgentConfig(
     slug,
     path: `/${slug}`,
     agentName,
-    title: `${agentName} Telegram | Join ${agentName} Channel`,
-    metaDescription: `Join the official ${agentName} Telegram to get verified finds, QC photos, and spreadsheet updates instantly.`,
-    h1: `Join ${agentName} Telegram`,
-    intro: `Stay updated with ${agentName} verified finds, QC photos, and spreadsheet links. Click below to join the official Telegram.`,
-    ctaLabel: `Join ${agentName} Telegram`,
+    title: `${agentName} Telegram Finds | BoonBuy Finds Channel`,
+    metaDescription: `Looking for ${agentName} Telegram finds? This is not the official ${agentName} channel — join the independent BoonBuy Finds Telegram for finds, QC photos and spreadsheet updates.`,
+    h1: `${agentName} Telegram Finds`,
+    intro: `This page is not run by ${agentName}. For finds, QC photos and spreadsheet links, join the independent BoonBuy Finds Telegram below.`,
+    ctaLabel: "Join BoonBuy Finds Telegram",
     telegramUrl: SOCIAL_LINKS.telegram,
     keywords: [
       `telegram ${agentLower}`,
@@ -73,10 +73,10 @@ TELEGRAM_AGENT_LANDING_PAGES["telegram-boonbuy"] = {
   ...TELEGRAM_AGENT_LANDING_PAGES["telegram-boonbuy"],
   title: "BoonBuy Telegram | Join BoonBuy Finds Channel 2026",
   metaDescription:
-    "Join BoonBuy Telegram for daily BoonBuy finds, QC photos, spreadsheet updates, and verified links. Official BoonBuy Finds community channel for 2026.",
+    "Join BoonBuy Telegram for daily BoonBuy finds, QC photos, spreadsheet updates, and direct links. Official BoonBuy Finds community channel for 2026.",
   h1: "BoonBuy Telegram",
   intro:
-    "Looking for BoonBuy Telegram? Join the BoonBuy Finds community channel for daily verified finds, QC photo drops, coupon alerts, and spreadsheet-style product links. This page is the official gateway from BoonBuy Finds — tap the button below to open Telegram.",
+    "Looking for BoonBuy Telegram? Join the BoonBuy Finds community channel for daily curated finds, QC photo drops, coupon alerts, and spreadsheet-style product links. This page is the official gateway from BoonBuy Finds — tap the button below to open Telegram.",
   ctaLabel: "Join BoonBuy Telegram",
   keywords: [
     "boonbuy telegram",

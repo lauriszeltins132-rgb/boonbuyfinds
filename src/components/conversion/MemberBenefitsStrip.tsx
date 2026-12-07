@@ -4,7 +4,7 @@ import { REGISTER_MODAL_CTA_LABEL } from "@/lib/constants";
 
 const BENEFITS = [
   { title: "Unlock QC Photos", body: "Review warehouse photos before you ship." },
-  { title: "Unlock Verified Links", body: "Buy through tested BoonBuy product pages." },
+  { title: "Unlock Direct Links", body: "Buy through tested BoonBuy product pages." },
   { title: "Track Orders", body: "Follow your haul from buy to delivery." },
   { title: "Save Hauls", body: "Keep finds and orders in one account." },
 ] as const;
@@ -28,7 +28,7 @@ export default function MemberBenefitsStrip({
             BoonBuy member benefits
           </p>
           <h3 className="mt-1 text-lg font-black text-foreground sm:text-xl">
-            Unlock QC photos, verified links &amp; order tracking
+            Unlock QC photos, direct links &amp; order tracking
           </h3>
         </div>
         <RegisterLink

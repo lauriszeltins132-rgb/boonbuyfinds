@@ -6,7 +6,7 @@ export const META_AGENTS = "BoonBuy";
 
 /** Value stack used across descriptions — no weak openers (browse/explore/discover). */
 export const META_VALUE_STACK =
-  "verified shopping links, QC photos, shipping coupons, shipping discounts and daily updates";
+  "direct BoonBuy links, QC photos where available, shipping coupons and agent discounts";
 
 const DESCRIPTION_MAX = 158;
 const TITLE_MAX = 58;
@@ -127,8 +127,8 @@ const CATEGORY_TITLE_SUFFIX: Record<string, string> = {
 
 export function buildCategoryMetaTitle(name: string, slug: string): string {
   const suffix =
-    CATEGORY_TITLE_SUFFIX[slug] ?? "QC Photos & Verified Links";
-  return truncateMetaTitle(`QC-Approved ${name} Finds | ${suffix}`);
+    CATEGORY_TITLE_SUFFIX[slug] ?? "QC Photos & BoonBuy Links";
+  return truncateMetaTitle(`${name} QC Finds | ${suffix}`);
 }
 
 export function buildCategoryMetaDescription(
@@ -136,7 +136,7 @@ export function buildCategoryMetaDescription(
   count: number
 ): string {
   return truncateMetaDescription(
-    `${count.toLocaleString()} QC-approved ${name.toLowerCase()} finds with ${META_VALUE_STACK}. ${META_AGENTS}.`
+    `${count.toLocaleString()} ${name.toLowerCase()} finds with ${META_VALUE_STACK}. ${META_AGENTS}.`
   );
 }
 
@@ -157,7 +157,7 @@ const PREMIUM_BRAND_SLUGS = new Set([
 export function buildBrandMetaTitle(name: string, slug: string): string {
   if (PREMIUM_BRAND_SLUGS.has(slug)) {
     return truncateMetaTitle(
-      `${name} QC Finds | QC Photos, Coupons & Verified Links`
+      `${name} QC Finds | QC Photos, Coupons & BoonBuy Links`
     );
   }
   return truncateMetaTitle(`${name} BoonBuy Finds | QC Photos & Agent Discounts`);
@@ -169,7 +169,7 @@ export function buildBrandMetaDescription(
   categoryLine: string
 ): string {
   return truncateMetaDescription(
-    `${count.toLocaleString()} QC-approved ${name} finds — ${categoryLine}. ${META_VALUE_STACK}. ${META_AGENTS}.`
+    `${count.toLocaleString()} ${name} finds — ${categoryLine}. ${META_VALUE_STACK}. ${META_AGENTS}.`
   );
 }
 
@@ -207,7 +207,7 @@ export function buildProductMetaDescription(options: {
   const qcBit = hasQc ? "QC photos, " : "";
 
   return truncateMetaDescription(
-    `${lead}${priceBit} — ${qcBit}streetwear find with verified BoonBuy checkout, shipping coupons and agent discounts.`
+    `${lead}${priceBit} — ${qcBit}streetwear find with direct BoonBuy checkout, shipping coupons and agent discounts.`
   );
 }
 

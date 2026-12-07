@@ -64,7 +64,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     badge: "Best of",
     h1: "Best BoonBuy finds",
     intro:
-      "Editor-ranked picks from the BoonBuy Finds catalog — combining QC availability, photos, engagement, and verified buy links. Refreshed daily.",
+      "Editor-ranked picks from the BoonBuy Finds catalog — combining QC availability, photos, engagement, and direct buy links. Refreshed daily.",
     getProducts: () => getEditorsPicks(96),
     relatedBrandSlugs: ["nike", "jordan", "moncler", "adidas"],
     relatedCategorySlugs: ["shoes", "coats-and-jackets", "hoodies-and-pants"],
@@ -94,7 +94,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-finds-this-week",
     title: "Best BoonBuy Finds This Week",
     metaDescription:
-      "Best BoonBuy finds this week — trending sneakers, jackets, hoodies and streetwear with verified links.",
+      "Best BoonBuy finds this week — trending sneakers, jackets, hoodies and streetwear with direct links.",
     badge: "This week",
     h1: "Best finds this week",
     intro:
@@ -146,7 +146,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     badge: "Under $20",
     h1: "Best finds under $20",
     intro:
-      "Low-cost picks under $20 for first hauls or filling shipping weight — all with verified BoonBuy links.",
+      "Low-cost picks under $20 for first hauls or filling shipping weight — all with direct BoonBuy links.",
     getProducts: () => byMaxPrice(20),
     relatedBrandSlugs: ["nike", "adidas", "supreme"],
     relatedCategorySlugs: ["accessories", "tshirts-and-shorts"],
@@ -216,7 +216,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-under-100",
     title: "Best BoonBuy Finds Under $100",
     metaDescription:
-      "Best BoonBuy finds under $100 — sneakers, jackets, bags and designer picks with verified links.",
+      "Best BoonBuy finds under $100 — sneakers, jackets, bags and designer picks with direct links.",
     badge: "Under $100",
     h1: "Best finds under $100",
     intro:
@@ -237,7 +237,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-sneakers",
     title: "Best BoonBuy Sneakers",
     metaDescription:
-      "Best BoonBuy sneakers — Nike, Jordan, Adidas, New Balance and more with QC links and verified buy buttons.",
+      "Best BoonBuy sneakers — Nike, Jordan, Adidas, New Balance and more with QC links and direct buy buttons.",
     badge: "Sneakers",
     h1: "Best sneakers",
     intro:
@@ -290,7 +290,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-hoodies",
     title: "Best BoonBuy Hoodies",
     metaDescription:
-      "Best BoonBuy hoodies and streetwear layers — Supreme, Nike tech, and graphic hoodies with verified links.",
+      "Best BoonBuy hoodies and streetwear layers — Supreme, Nike tech, and graphic hoodies with direct links.",
     badge: "Hoodies",
     h1: "Best hoodies",
     intro:
@@ -311,7 +311,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-bags",
     title: "Best BoonBuy Bags",
     metaDescription:
-      "Best BoonBuy bags — designer handbags, crossbody, travel bags and backpacks with verified agent links.",
+      "Best BoonBuy bags — designer handbags, crossbody, travel bags and backpacks with direct agent links.",
     badge: "Bags",
     h1: "Best bags",
     intro:
@@ -346,7 +346,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-accessories",
     title: "Best BoonBuy Accessories",
     metaDescription:
-      "Best BoonBuy accessories — hats, belts, glasses, jewelry and streetwear add-ons with verified links.",
+      "Best BoonBuy accessories — hats, belts, glasses, jewelry and streetwear add-ons with direct links.",
     badge: "Accessories",
     h1: "Best accessories",
     intro:
@@ -367,11 +367,11 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-jerseys",
     title: "Best BoonBuy Jerseys 2026 | Football & Sports Finds",
     metaDescription:
-      "Best BoonBuy jerseys — football, soccer and sports jersey finds with QC tips, price filters, and verified BoonBuy checkout links.",
+      "Best BoonBuy jerseys — football, soccer and sports jersey finds with QC tips, price filters, and direct BoonBuy checkout links.",
     badge: "Jerseys",
     h1: "Best BoonBuy jerseys",
     intro:
-      "Football and sports jersey finds for international buyers — compare prices, check name/number printing quality in QC references, then open verified BoonBuy links.",
+      "Football and sports jersey finds for international buyers — compare prices, check name/number printing quality in QC references, then open direct BoonBuy links.",
     getProducts: () =>
       filterFeaturedEligible(
         priced(
@@ -405,7 +405,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-boonbuy-tech",
     title: "Best BoonBuy Tech 2026 | Electronics Finds",
     metaDescription:
-      "Best BoonBuy tech and electronics finds — earbuds, gadgets and accessories with verified links, QC tips, and shipping advice.",
+      "Best BoonBuy tech and electronics finds — earbuds, gadgets and accessories with direct links, QC tips, and shipping advice.",
     badge: "Tech",
     h1: "Best BoonBuy tech",
     intro:
@@ -507,7 +507,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     badge: "Most viewed",
     h1: "Most viewed finds",
     intro:
-      "What shoppers are opening most on BoonBuy Finds — engagement-ranked products with photos, pricing context, and verified BoonBuy links.",
+      "What shoppers are opening most on BoonBuy Finds — engagement-ranked products with photos, pricing context, and direct BoonBuy links.",
     directAnswer:
       "Most viewed finds surface the catalog items with the strongest recent browse and engagement signals on BoonBuy Finds.",
     keyFacts: [
@@ -539,7 +539,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/summer-finds",
     title: "Best Summer BoonBuy Finds",
     metaDescription:
-      "Best summer BoonBuy finds — tees, shorts, sneakers, and light accessories with QC references and verified checkout links.",
+      "Best summer BoonBuy finds — tees, shorts, sneakers, and light accessories with QC references and direct checkout links.",
     badge: "Seasonal",
     h1: "Summer finds",
     intro:
@@ -587,7 +587,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/winter-finds",
     title: "Best Winter BoonBuy Finds",
     metaDescription:
-      "Best winter BoonBuy finds — jackets, hoodies, sneakers, and cold-weather accessories with QC tips and verified links.",
+      "Best winter BoonBuy finds — jackets, hoodies, sneakers, and cold-weather accessories with QC tips and direct links.",
     badge: "Seasonal",
     h1: "Winter finds",
     intro:

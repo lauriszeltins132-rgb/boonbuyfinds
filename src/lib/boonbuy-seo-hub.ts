@@ -69,7 +69,7 @@ export const BOONBUY_SEO_HUB = {
 
 export const HERO_LANDING_TITLE = "BoonBuy Finds";
 
-export const HERO_LANDING_SUBTITLE = `Search BoonBuy product finds, QC references, spreadsheet listings, coupons and buying guides — open verified checkout links with up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping.`;
+export const HERO_LANDING_SUBTITLE = `Search BoonBuy product finds, QC references, spreadsheet listings, coupons and buying guides — open direct checkout links with up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping.`;
 
 export const HERO_LANDING_CTAS = [
   {
@@ -104,4 +104,4 @@ export const SEO_HUB_FOOTER_LINKS = [
   BOONBUY_SEO_HUB.guides,
 ] as const;
 
-export const HOMEPAGE_SEO_INDEX_BLURB = `BoonBuy Finds is a product discovery platform and searchable database for BoonBuy spreadsheet finds, QC photos, coupons, and community updates. Use it to browse verified BoonBuy checkout links, claim up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping, join Telegram for daily drops, and explore category finds hubs — without copying rows from a raw Google Sheet.`;
+export const HOMEPAGE_SEO_INDEX_BLURB = `BoonBuy Finds is a product discovery platform and searchable database for BoonBuy spreadsheet finds, QC photos, coupons, and community updates. Use it to browse direct BoonBuy checkout links, claim up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping, join Telegram for daily drops, and explore category finds hubs — without copying rows from a raw Google Sheet.`;

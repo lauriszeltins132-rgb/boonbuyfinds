@@ -47,7 +47,7 @@ export async function generateMetadata({
   return {
     title: { absolute: "Browse BoonBuy Finds" },
     description:
-      "Search and filter the BoonBuy Finds catalog — brands, prices, QC links, and verified checkout.",
+      "Search and filter the BoonBuy Finds catalog — brands, prices, QC links, and direct checkout.",
     robots: {
       index: false,
       follow: true,

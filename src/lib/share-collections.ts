@@ -52,7 +52,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
   "best-nike-finds": wrap("best-nike-finds", {
     title: "Best Nike BoonBuy Finds 2026",
     metaDescription:
-      "Shareable collection of the best Nike BoonBuy finds — Dunks, Air Max, Travis Scott and more with QC references and verified links.",
+      "Shareable collection of the best Nike BoonBuy finds — Dunks, Air Max, Travis Scott and more with QC references and direct links.",
     badge: "Collection",
     h1: "Best Nike BoonBuy finds",
     intro:
@@ -89,7 +89,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
   "best-moncler-finds": wrap("best-moncler-finds", {
     title: "Best Moncler BoonBuy Finds",
     metaDescription:
-      "Moncler jackets and outerwear finds on BoonBuy with verified links and QC references.",
+      "Moncler jackets and outerwear finds on BoonBuy with direct links and QC references.",
     badge: "Collection",
     h1: "Best Moncler BoonBuy finds",
     intro:
@@ -165,7 +165,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
     badge: "Collection",
     h1: "Best bag finds",
     intro:
-      "Handbags, crossbody, and backpack picks with photos and verified BoonBuy links.",
+      "Handbags, crossbody, and backpack picks with photos and direct BoonBuy links.",
     getProducts: TOP_LISTS["top-designer-bags"].getProducts,
     relatedLinks: [
       { href: "/top-designer-bags", label: "Designer bags list" },
@@ -178,7 +178,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
   "best-sneakers": wrap("best-sneakers", {
     title: "Best Sneaker Finds on BoonBuy 2026",
     metaDescription:
-      "Best sneaker finds on BoonBuy — Nike, Jordan, Adidas, New Balance with QC and verified links.",
+      "Best sneaker finds on BoonBuy — Nike, Jordan, Adidas, New Balance with QC and direct links.",
     badge: "Collection",
     h1: "Best sneaker finds",
     intro:
@@ -232,7 +232,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
   "best-stussy-finds": wrap("best-stussy-finds", {
     title: "Best Stussy BoonBuy Finds",
     metaDescription:
-      "Best Stussy finds on BoonBuy — hoodies, tees, and streetwear staples with verified links and QC references.",
+      "Best Stussy finds on BoonBuy — hoodies, tees, and streetwear staples with direct links and QC references.",
     badge: "Collection",
     h1: "Best Stussy BoonBuy finds",
     intro:
@@ -250,7 +250,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
   "best-corteiz-finds": wrap("best-corteiz-finds", {
     title: "Best Corteiz BoonBuy Finds",
     metaDescription:
-      "Best Corteiz finds on BoonBuy — Alcatraz hoodies, cargos, and UK streetwear with verified agent links.",
+      "Best Corteiz finds on BoonBuy — Alcatraz hoodies, cargos, and UK streetwear with direct agent links.",
     badge: "Collection",
     h1: "Best Corteiz BoonBuy finds",
     intro:
@@ -296,7 +296,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
     badge: "Collection",
     h1: "Best accessory finds",
     intro:
-      "Small details that complete a fit — accessories ranked for photos, QC, and verified buy links.",
+      "Small details that complete a fit — accessories ranked for photos, QC, and direct buy links.",
     getProducts: () => filterFeaturedEligible(byCategory("accessories")).slice(0, 72),
     relatedLinks: [
       { href: "/categories/accessories", label: "Accessories category" },
@@ -326,7 +326,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
       "Best BoonBuy finds under $30 — affordable sneakers, tees, and accessories worth sharing.",
     badge: "Collection",
     h1: "Best finds under $30",
-    intro: "Budget-friendly rotation pieces under $30 with verified BoonBuy links.",
+    intro: "Budget-friendly rotation pieces under $30 with direct BoonBuy links.",
     getProducts: TOP_LISTS["top-budget-finds"].getProducts,
     relatedLinks: [
       { href: "/best-under-30", label: "Under $30 list" },
@@ -387,7 +387,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
   "trending-this-week": wrap("trending-this-week", {
     title: "Trending BoonBuy Finds This Week",
     metaDescription:
-      "Trending BoonBuy finds this week — hottest sneakers, jackets, and streetwear with verified links.",
+      "Trending BoonBuy finds this week — hottest sneakers, jackets, and streetwear with direct links.",
     badge: "Collection",
     h1: "Trending this week",
     intro:
@@ -405,7 +405,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
   "most-saved-finds": wrap("most-saved-finds", {
     title: "Most Saved BoonBuy Finds",
     metaDescription:
-      "Most saved and clicked BoonBuy finds — community favorites with verified buy links.",
+      "Most saved and clicked BoonBuy finds — community favorites with direct buy links.",
     badge: "Collection",
     h1: "Most saved finds",
     intro:

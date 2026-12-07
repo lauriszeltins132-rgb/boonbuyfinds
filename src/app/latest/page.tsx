@@ -11,7 +11,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: "New Finds",
   description:
-    "Fresh BoonBuy finds added recently — sneakers, streetwear, accessories, and more with verified buy links.",
+    "Fresh BoonBuy finds added recently — sneakers, streetwear, accessories, and more with direct buy links.",
   path: "/latest",
 });
 
@@ -35,7 +35,7 @@ export default function LatestPage() {
           <h1 className="mt-3 text-3xl font-black sm:text-4xl">New Finds</h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-muted">
             The newest additions from the BoonBuy Finds catalog — updated from the
-            latest spreadsheet drops with photos, pricing, and verified purchase links.
+            latest spreadsheet drops with photos, pricing, and direct purchase links.
           </p>
           <p className="mt-3 text-sm text-muted">
             Manually curated catalog sync · See{" "}

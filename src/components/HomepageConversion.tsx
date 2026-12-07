@@ -50,7 +50,7 @@ export default function HomepageConversion() {
 
         <div className="rounded-2xl border border-border bg-surface/30 p-5">
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-accent">
-            Verified links
+            Direct links
           </p>
           <p className="mt-2 text-sm leading-relaxed text-muted">
             Every buy button uses the stored Weidian or Taobao URL — no mystery

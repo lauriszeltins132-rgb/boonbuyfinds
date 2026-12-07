@@ -73,7 +73,7 @@ function buildAgentLandingConfig(seed: AgentLandingSeed): SeoLandingConfig {
       {
         question: "Is BoonBuy still the recommended agent?",
         answer:
-          "Yes. BoonBuy is our recommended agent for verified links, QC workflow, and the catalog this site is built around. Other agents are optional alternatives.",
+          "Yes. BoonBuy is our recommended agent for direct links, QC workflow, and the catalog this site is built around. Other agents are optional alternatives.",
       },
       {
         question: `Is this an official ${seed.agentName} spreadsheet?`,
@@ -99,7 +99,7 @@ export const AGENT_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     badge: "LitBuy finds",
     h1: "LitBuy Finds & Spreadsheet Alternative",
     intro:
-      "Search LitBuy-style finds without digging through static spreadsheets. BoonBuy Finds indexes verified Weidian and Taobao products with photos, QC references where available, and agent choice at checkout. BoonBuy is recommended — LitBuy shoppers can still browse the same catalog.",
+      "Search LitBuy-style finds without digging through static spreadsheets. BoonBuy Finds indexes direct Weidian and Taobao products with photos, QC references where available, and agent choice at checkout. BoonBuy is recommended — LitBuy shoppers can still browse the same catalog.",
     extraParagraph:
       "LitBuy shoppers often start from community spreadsheets and Telegram QC threads. This LitBuy finds hub gives you a searchable catalog alternative: filter by brand or category, open product pages, then buy with BoonBuy or keep exploring before you switch agents.",
   }),
@@ -125,7 +125,7 @@ export const AGENT_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     badge: "OopBuy finds",
     h1: "OopBuy Finds & Spreadsheet",
     intro:
-      "Explore verified finds from the BoonBuy Finds catalog and open them on OopBuy when that is your preferred agent. BoonBuy remains the recommended default for verified links and QC.",
+      "Explore curated finds from the BoonBuy Finds catalog and open them on OopBuy when that is your preferred agent. BoonBuy remains the recommended default for direct links and QC.",
     extraParagraph:
       "OopBuy users can browse the same searchable catalog as BoonBuy shoppers, with product photos, pricing, and QC references where available.",
   }),
@@ -164,7 +164,7 @@ export const AGENT_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     badge: "MuleBuy finds",
     h1: "MuleBuy Finds & Spreadsheet",
     intro:
-      "Discover verified finds and choose MuleBuy as your preferred agent, or stay with BoonBuy — our recommended option for QC and verified links.",
+      "Discover curated finds and choose MuleBuy as your preferred agent, or stay with BoonBuy — our recommended option for QC and direct links.",
     extraParagraph:
       "MuleBuy users get the same searchable BoonBuy Finds experience, with agent choice saved while you browse the catalog.",
   }),

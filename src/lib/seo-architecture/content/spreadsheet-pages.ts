@@ -314,7 +314,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
     category: "spreadsheet",
     title: "Best BoonBuy Spreadsheet 2026 | Top Catalog Picks",
     metaDescription:
-      "Best BoonBuy spreadsheet for 2026 — curated catalog slices, QC finds, and verified agent links on BoonBuy Finds.",
+      "Best BoonBuy spreadsheet for 2026 — curated catalog slices, QC finds, and direct agent links on BoonBuy Finds.",
     badge: "Best BoonBuy spreadsheet",
     h1: "Best BoonBuy spreadsheet",
     intro:

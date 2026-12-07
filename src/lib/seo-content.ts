@@ -15,42 +15,42 @@ const CATEGORY_COPY: Record<string, LandingCopy> = {
   hoodies: {
     title: "BoonBuy Hoodie Finds",
     description:
-      "Curated hoodie finds on BoonBuy — Stussy, Corteiz, Nike tech fleece, and streetwear layers with verified buy links and QC where available.",
+      "Curated hoodie finds on BoonBuy — Stussy, Corteiz, Nike tech fleece, and streetwear layers with direct buy links and QC where available.",
     intro:
-      "Hoodies, crewnecks, and sweatshirt layers from across the catalog — from budget graphic tees to designer streetwear. Filter by brand and price, compare QC references on product pages, and buy through verified BoonBuy links.",
+      "Hoodies, crewnecks, and sweatshirt layers from across the catalog — from budget graphic tees to designer streetwear. Filter by brand and price, compare QC references on product pages, and buy through direct BoonBuy links.",
   },
   jackets: {
     title: "BoonBuy Jacket Finds",
     description:
-      "Jacket and outerwear finds on BoonBuy — Moncler, Stone Island, puffers, shells, and seasonal layers with verified links.",
+      "Jacket and outerwear finds on BoonBuy — Moncler, Stone Island, puffers, shells, and seasonal layers with direct links.",
     intro:
       "Outerwear picks for every season, from lightweight shells to heavy puffers. Moncler, Canada Goose, and Stone Island lead winter searches — every listing links to BoonBuy for warehouse QC and international shipping.",
   },
   tshirts: {
     title: "T-Shirt Finds",
     description:
-      "T-shirt finds on BoonBuy — graphic tees, staples, and daily rotation pieces with verified purchase links.",
+      "T-shirt finds on BoonBuy — graphic tees, staples, and daily rotation pieces with direct purchase links.",
     intro:
       "A focused lane for tees and tops. Browse by brand, compare prices, and open product pages for QC references.",
   },
   bags: {
     title: "BoonBuy Bag Finds",
     description:
-      "Bag and backpack finds on BoonBuy — Louis Vuitton, Gucci, Goyard, totes, crossbody bags, and travel pieces with verified agent links.",
+      "Bag and backpack finds on BoonBuy — Louis Vuitton, Gucci, Goyard, totes, crossbody bags, and travel pieces with direct agent links.",
     intro:
       "Backpacks, totes, and designer carry pieces pulled from the accessories catalog. Louis Vuitton, Gucci, and Prada styles are the most searched — request warehouse QC on high-value bags before international shipping.",
   },
   shoes: {
     title: "BoonBuy Sneakers & Shoe Finds",
     description:
-      "Discover curated sneaker and footwear finds on BoonBuy — verified links, QC photos, and daily drops across Nike, Jordan, Adidas, and more.",
+      "Discover curated sneaker and footwear finds on BoonBuy — direct links, QC photos, and daily drops across Nike, Jordan, Adidas, and more.",
     intro:
-      "From everyday runners to statement collabs, this collection tracks the strongest shoe finds across the catalog. Nike Dunks, Jordan retros, Adidas Campus, and New Balance runners dominate searches — every listing includes a verified BoonBuy agent link. Filter by brand and price, open QC references on product pages, and compare batches before warehouse shipping.",
+      "From everyday runners to statement collabs, this collection tracks the strongest shoe finds across the catalog. Nike Dunks, Jordan retros, Adidas Campus, and New Balance runners dominate searches — every listing includes a direct BoonBuy agent link. Filter by brand and price, open QC references on product pages, and compare batches before warehouse shipping.",
   },
   "hoodies-and-pants": {
     title: "Streetwear Finds",
     description:
-      "Browse hoodies, sweatpants, and streetwear picks with verified BoonBuy links and QC references.",
+      "Browse hoodies, sweatpants, and streetwear picks with direct BoonBuy links and QC references.",
     intro:
       "Layer-friendly hoodies, relaxed sweats, and streetwear staples — organized for fast browsing with real product photos and outbound buy links.",
   },
@@ -66,7 +66,7 @@ const CATEGORY_COPY: Record<string, LandingCopy> = {
     description:
       "Tees, shorts, and warm-weather essentials curated from the BoonBuy finds catalog.",
     intro:
-      "Graphic tees, minimal staples, and summer shorts — a focused lane for everyday rotation pieces with verified purchase links.",
+      "Graphic tees, minimal staples, and summer shorts — a focused lane for everyday rotation pieces with direct purchase links.",
   },
   accessories: {
     title: "BoonBuy Accessory Finds",
@@ -78,9 +78,9 @@ const CATEGORY_COPY: Record<string, LandingCopy> = {
   electronics: {
     title: "BoonBuy Electronics Finds",
     description:
-      "Tech and electronics picks from the BoonBuy finds spreadsheet — headphones, gadgets, and more with verified links.",
+      "Tech and electronics picks from the BoonBuy finds spreadsheet — headphones, gadgets, and more with direct links.",
     intro:
-      "A dedicated lane for tech and gadget finds from Weidian and Taobao sellers. Compare specs and model numbers carefully, check QC references when available, and buy through verified BoonBuy links.",
+      "A dedicated lane for tech and gadget finds from Weidian and Taobao sellers. Compare specs and model numbers carefully, check QC references when available, and buy through direct BoonBuy links.",
   },
 };
 
@@ -88,7 +88,7 @@ const BRAND_COPY: Record<string, LandingCopy> = {
   nike: {
     title: "Nike Finds",
     description:
-      "Curated Nike finds on BoonBuy — Dunks, Air Max, tech fleece, and more with verified buy links.",
+      "Curated Nike finds on BoonBuy — Dunks, Air Max, tech fleece, and more with direct buy links.",
     intro:
       "Nike remains one of the most searched lanes in the catalog. This page surfaces current Nike picks with photos, pricing, and direct BoonBuy purchase links.",
   },
@@ -123,21 +123,21 @@ const BRAND_COPY: Record<string, LandingCopy> = {
   moncler: {
     title: "Moncler Finds",
     description:
-      "Moncler puffers and outerwear finds on BoonBuy with verified buy links and QC references.",
+      "Moncler puffers and outerwear finds on BoonBuy with direct buy links and QC references.",
     intro:
       "Moncler outerwear from across the catalog — browse current listings with photos, pricing, and direct BoonBuy checkout links.",
   },
   supreme: {
     title: "Supreme Finds",
     description:
-      "Supreme streetwear finds curated on BoonBuy — hoodies, tees, and accessories with verified links.",
+      "Supreme streetwear finds curated on BoonBuy — hoodies, tees, and accessories with direct links.",
     intro:
-      "Supreme picks organized for quick discovery. Compare prices, check QC when available, and buy through verified BoonBuy links.",
+      "Supreme picks organized for quick discovery. Compare prices, check QC when available, and buy through direct BoonBuy links.",
   },
   "ralph-lauren": {
     title: "Ralph Lauren Finds",
     description:
-      "Ralph Lauren finds on BoonBuy — polos, knits, and classic pieces with verified purchase links.",
+      "Ralph Lauren finds on BoonBuy — polos, knits, and classic pieces with direct purchase links.",
     intro:
       "Classic Ralph Lauren styles from the catalog, with clear product photos and outbound agent links for easy buying.",
   },
@@ -151,7 +151,7 @@ const BRAND_COPY: Record<string, LandingCopy> = {
   gucci: {
     title: "Gucci Finds",
     description:
-      "Gucci finds on BoonBuy — bags, belts, and apparel listings with verified agent links.",
+      "Gucci finds on BoonBuy — bags, belts, and apparel listings with direct agent links.",
     intro:
       "Gucci-heavy picks organized for browsing. Filter by price, open product details, and use your own judgment before ordering.",
   },
@@ -172,7 +172,7 @@ const BRAND_COPY: Record<string, LandingCopy> = {
   dior: {
     title: "Dior Finds",
     description:
-      "Dior finds on BoonBuy — bags, sneakers, and apparel with verified purchase links.",
+      "Dior finds on BoonBuy — bags, sneakers, and apparel with direct purchase links.",
     intro:
       "Dior product listings from the catalog with photos and outbound BoonBuy links for checkout.",
   },
@@ -193,7 +193,7 @@ const BRAND_COPY: Record<string, LandingCopy> = {
   fendi: {
     title: "Fendi Finds",
     description:
-      "Fendi bag and apparel finds curated on BoonBuy with verified buy links.",
+      "Fendi bag and apparel finds curated on BoonBuy with direct buy links.",
     intro:
       "Fendi picks from the catalog — filter by category within the brand page and compare photos before buying.",
   },
@@ -214,21 +214,21 @@ const BRAND_COPY: Record<string, LandingCopy> = {
   stussy: {
     title: "Stussy Finds",
     description:
-      "Stussy streetwear finds on BoonBuy — hoodies, tees, and logo pieces with verified buy links.",
+      "Stussy streetwear finds on BoonBuy — hoodies, tees, and logo pieces with direct buy links.",
     intro:
       "Stüssy remains a core streetwear search on Weidian and Taobao. Browse hoodies, graphic tees, and logo staples with photos, pricing, and BoonBuy agent links.",
   },
   corteiz: {
     title: "Corteiz Finds",
     description:
-      "Corteiz streetwear finds on BoonBuy — hoodies, cargos, and Alcatraz pieces with verified links.",
+      "Corteiz streetwear finds on BoonBuy — hoodies, cargos, and Alcatraz pieces with direct links.",
     intro:
       "Corteiz has become one of the most searched UK streetwear lanes on BoonBuy Finds. Explore hoodies, cargos, and graphic pieces with QC references where available.",
   },
   ami: {
     title: "Ami Finds",
     description:
-      "Ami Paris finds on BoonBuy — heart-logo knits, tees, and sweaters with verified agent links.",
+      "Ami Paris finds on BoonBuy — heart-logo knits, tees, and sweaters with direct agent links.",
     intro:
       "Ami heart-logo knits and tees are popular designer-streetwear entry points. Compare embroidery and fit in QC before you ship.",
   },
@@ -466,7 +466,7 @@ export function buildDataBackedBrandIntro(
   if (specific) {
     return `${specific} ${liveLine}`;
   }
-  return `${name} finds on BoonBuy Finds — searchable photos, QC references where available, and verified checkout links. ${liveLine}`;
+  return `${name} finds on BoonBuy Finds — searchable photos, QC references where available, and direct checkout links. ${liveLine}`;
 }
 
 export function getBrandSeo(

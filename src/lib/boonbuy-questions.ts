@@ -182,7 +182,7 @@ export const BOONBUY_QUESTION_GROUPS: QuestionGroup[] = [
       {
         href: "/boonbuy-spreadsheet",
         label: "How to use the BoonBuy spreadsheet",
-        teaser: "Browse, filter, and open verified checkout links.",
+        teaser: "Browse, filter, and open direct checkout links.",
       },
       {
         href: "/boonbuy-finds",
@@ -324,7 +324,7 @@ export const BOONBUY_QUESTIONS_HUB_FAQS = [
   {
     question: "Is BoonBuy Finds the same company as BoonBuy?",
     answer:
-      "No. BoonBuy Finds (boonbuyfinds.net) is an independent discovery catalog. BoonBuy is the shopping agent where checkout, warehouse QC, and shipping happen. We link out to verified BoonBuy product URLs.",
+      "No. BoonBuy Finds (boonbuyfinds.net) is an independent discovery catalog. BoonBuy is the shopping agent where checkout, warehouse QC, and shipping happen. We link out to direct BoonBuy product URLs.",
   },
   {
     question: "Why don’t you list exact shipping prices or delivery days?",

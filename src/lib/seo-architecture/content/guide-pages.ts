@@ -29,7 +29,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       "International buyers cannot check out on Taobao directly — use a BoonBuy agent link from BoonBuy Finds, confirm SKU size and color on the agent screen, then pay and request warehouse QC before shipping.",
     keyFacts: [
       "Taobao targets domestic buyers with local payment and shipping.",
-      "BoonBuy Finds highlights Taobao-sourced rows with verified agent links.",
+      "BoonBuy Finds highlights Taobao-sourced rows with direct agent links.",
       "Size charts vary by factory — compare centimeter measurements to a garment you own.",
       "Domestic shipping to the BoonBuy warehouse is usually quick after payment.",
       "Warehouse QC before international freight is especially important on sneakers and jackets.",

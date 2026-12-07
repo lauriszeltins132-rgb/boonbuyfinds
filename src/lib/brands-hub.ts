@@ -81,7 +81,7 @@ export const BRANDS_HUB_FAQS = [
   {
     question: "How do I buy branded products through BoonBuy?",
     answer:
-      "Pick a brand on this page, open a product, and click the verified BoonBuy buy link. Register on BoonBuy to unlock warehouse QC, order tracking, and shipping discounts before your first haul.",
+      "Pick a brand on this page, open a product, and click the direct BoonBuy buy link. Register on BoonBuy to unlock warehouse QC, order tracking, and shipping discounts before your first haul.",
   },
 ] as const;
 
@@ -171,7 +171,7 @@ export const BRANDS_HUB_SEO_SECTIONS = [
   {
     heading: "The BoonBuy brand directory",
     paragraphs: [
-      "BoonBuy Finds (boonbuyfinds.net) is the main QC-approved discovery catalog for BoonBuy shoppers. The homepage search and filters cover the full indexed catalog — sneakers, streetwear, designer pieces, and accessories with photos, pricing, QC references where available, and verified agent buy links.",
+      "BoonBuy Finds (boonbuyfinds.net) is the main QC-approved discovery catalog for BoonBuy shoppers. The homepage search and filters cover the full indexed catalog — sneakers, streetwear, designer pieces, and accessories with photos, pricing, QC references where available, and direct agent buy links.",
       "This brand directory is a supporting view of the same catalog, organized by label. Open Nike, Moncler, Chrome Hearts, Stussy, Balenciaga, Stone Island, or hundreds of other brand pages — each updated when listings sync from Weidian, Taobao, and curated spreadsheet imports.",
     ],
   },
@@ -183,7 +183,7 @@ export const BRANDS_HUB_SEO_SECTIONS = [
     ],
   },
   {
-    heading: "QC photos and verified links",
+    heading: "QC photos and direct links",
     paragraphs: [
       "Many branded listings include QC (quality control) reference photos from previous buyers or warehouse batches. QC is especially common on sneakers, designer bags, and outerwear. On BoonBuy Finds, QC-linked products are marked on their cards — open the product page to compare reference photos before you order.",
       "After you purchase through BoonBuy, request warehouse QC photos of your exact item before approving international shipping. This is the safest workflow for branded products where batch quality varies.",

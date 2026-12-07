@@ -87,3 +87,12 @@ describe("search relevance", () => {
     assert.ok(search("bags").every((p) => /bag/i.test(p.product_name)));
   });
 });
+
+describe("spreadsheet CSV export", () => {
+  it("has one row per listing and every BoonBuy link keeps JOINUP", async () => {
+    const { GET } = await import("../../app/boonbuy-spreadsheet.csv/route");
+    const lines = (await GET().text()).trim().split("\n").slice(1);
+    assert.equal(lines.length, new Set(all.map(getListingKey)).size);
+    assert.ok(lines.every((line) => line.includes("inviteCode=JOINUP")));
+  });
+});

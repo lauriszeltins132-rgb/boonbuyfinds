@@ -23,7 +23,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
     category: "brand",
     title: "BoonBuy Spreadsheet 2026 | Searchable Finds Catalog",
     metaDescription:
-      "BoonBuy spreadsheet 2026 — searchable QC finds, verified agent links, and daily catalog updates. The mobile-friendly alternative to scrolling raw Google Sheets.",
+      "BoonBuy spreadsheet 2026 — searchable QC finds, direct agent links, and daily catalog updates. The mobile-friendly alternative to scrolling raw Google Sheets.",
     badge: "Spreadsheet 2026",
     h1: "BoonBuy spreadsheet 2026",
     intro:
@@ -119,7 +119,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
     keyFacts: [
       `Official channel handle: ${TELEGRAM_HANDLE}.`,
       "Posts cover daily finds, QC references, coupon reminders, and spreadsheet alerts.",
-      "Pair Telegram for speed with this site for search, filters, and verified checkout links.",
+      "Pair Telegram for speed with this site for search, filters, and direct checkout links.",
       "Turn on notifications for limited drops; mute anytime — the catalog stays here.",
     ],
     keywords: ["boonbuy telegram", "boonbuy finds telegram", "spreadsheet telegram"],
@@ -455,7 +455,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       "Register on BoonBuy, fund your wallet, open agent links from BoonBuy Finds, confirm variants, pay for items, review warehouse QC photos, then build and ship an international parcel.",
     keyFacts: [
       `Register with invite code ${BOONBUY_INVITE_CODE} for new-user shipping promos when available.`,
-      "Discover products on BoonBuy Finds — use verified agent links, not random marketplace search.",
+      "Discover products on BoonBuy Finds — use direct agent links, not random marketplace search.",
       "Match size and color on the BoonBuy screen before paying.",
       "Domestic seller shipping to the warehouse is the first wait after payment.",
       "Approve warehouse QC before international freight; bundle approved items into one parcel.",
@@ -717,17 +717,17 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
     category: "brand",
     title: "What Is BoonBuy Finds? Catalog Explained",
     metaDescription:
-      "What is BoonBuy Finds — independent searchable catalog for BoonBuy spreadsheet finds, QC photos, coupons, and verified BoonBuy checkout links.",
+      "What is BoonBuy Finds — independent searchable catalog for BoonBuy spreadsheet finds, QC photos, coupons, and direct BoonBuy checkout links.",
     badge: "Explainer",
     h1: "What is BoonBuy Finds?",
     intro:
       "BoonBuy Finds (boonbuyfinds.net) is an independent product discovery catalog for fashion and sneaker finds commonly shared in BoonBuy spreadsheets. It is not the BoonBuy agent company and does not process checkout — it organizes photos, filters, QC references, and verified outbound BoonBuy links.",
     directAnswer:
-      "BoonBuy Finds is an independent searchable catalog of BoonBuy-related finds — spreadsheet-style products with photos, QC context, coupons, and verified BoonBuy checkout links. It is not BoonBuy.com and does not sell inventory.",
+      "BoonBuy Finds is an independent searchable catalog of BoonBuy-related finds — spreadsheet-style products with photos, QC context, coupons, and direct BoonBuy checkout links. It is not BoonBuy.com and does not sell inventory.",
     keyFacts: [
       "Independent from the BoonBuy shopping agent company.",
       "Turns spreadsheet-style lists into searchable product and brand pages.",
-      "Outbound buy buttons open verified BoonBuy listings.",
+      "Outbound buy buttons open direct BoonBuy listings.",
       "Also covers coupons, Telegram community links, guides, and BoonBuy AI.",
       "Catalog prices and stock can change — confirm live totals on BoonBuy.",
     ],
@@ -763,7 +763,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       {
         heading: "How to browse finds on this site",
         paragraphs: [
-          "Start from trending, recently added, a category, or a brand page when you already know the lane. Each product page shows price, marketplace source when we have it, and a verified BoonBuy agent link. QC references on some listings are browsing aids — not a promise about your warehouse photos.",
+          "Start from trending, recently added, a category, or a brand page when you already know the lane. Each product page shows price, marketplace source when we have it, and a direct BoonBuy agent link. QC references on some listings are browsing aids — not a promise about your warehouse photos.",
           "Compare a few similar finds before you buy. Then open the BoonBuy link, confirm size and live price on BoonBuy, and pay there — checkout does not happen on BoonBuy Finds.",
         ],
         links: [
@@ -810,7 +810,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       {
         question: "Do you sell products directly?",
         answer:
-          "No. Checkout happens on BoonBuy via verified outbound links.",
+          "No. Checkout happens on BoonBuy via direct outbound links.",
       },
     ],
     relatedLinks: [

@@ -350,7 +350,7 @@ export default function SeoArticleLayout({ page }: SeoArticleLayoutProps) {
               <h2 className="text-lg font-black text-foreground">Open the spreadsheet</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted">
                 Browse the live searchable catalog on BoonBuy Finds — filter by brand,
-                category, and price, then open verified agent links.
+                category, and price, then open direct agent links.
               </p>
               <div className="mt-4 flex flex-wrap gap-3">
                 <Link

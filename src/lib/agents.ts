@@ -36,7 +36,7 @@ export const ALL_AGENTS: AgentDefinition[] = [
     recommended: true,
     affiliateEnabled: true,
     signupUrl: BOONBUY_SIGNUP_URL,
-    description: "Verified links, QC support, and exclusive shipping discounts.",
+    description: "Direct links, QC support, and exclusive shipping discounts.",
     shortLabel: "BoonBuy",
   },
   {

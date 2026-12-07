@@ -176,7 +176,7 @@ export default function SeoLandingLayout({ config }: SeoLandingLayoutProps) {
           <div className="mx-auto max-w-7xl">
             <h2 className="text-2xl font-black">{config.productSectionTitle}</h2>
             <p className="mt-1 text-sm text-muted">
-              {products.length.toLocaleString()} curated picks with verified BoonBuy links.
+              {products.length.toLocaleString()} curated picks with direct BoonBuy links.
             </p>
             <div className="mt-6">
               <ServerProductGrid products={products} />
