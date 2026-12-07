@@ -161,7 +161,7 @@ export default function ProductDetailView({
                     : "text-muted text-xl sm:text-2xl"
                 }`}
               >
-                {formatProductPrice(product.price, currency)}
+                {formatProductPrice(product.price, currency, product.price_conflict)}
               </span>
             </div>
             <p className="text-xs text-muted">

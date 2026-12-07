@@ -22,6 +22,8 @@ export type Product = {
   /** Optional catalog overrides — not required for display */
   manual_badges?: ProductBadgeKind[];
   rn_score_override?: number;
+  /** Duplicate rows of this listing disagree on price; `price` is null until resolved. */
+  price_conflict?: boolean;
 };
 
 export type CategoryInfo = {

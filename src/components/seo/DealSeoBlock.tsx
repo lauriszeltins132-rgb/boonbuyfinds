@@ -66,7 +66,7 @@ export default function DealSeoBlock({ products }: DealSeoBlockProps) {
                     {product.product_name}
                   </Link>
                   <span className="shrink-0 font-bold text-accent">
-                    {formatProductPrice(product.price, "USD")}
+                    {formatProductPrice(product.price, "USD", product.price_conflict)}
                   </span>
                 </li>
               ))}

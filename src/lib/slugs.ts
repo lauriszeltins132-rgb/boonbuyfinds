@@ -1,6 +1,6 @@
 import type { Product } from "./types";
 import { getEffectiveProductTitle } from "./product-title-quality";
-import { products } from "./products";
+import { getCanonicalProduct, products } from "./products";
 
 export function slugify(text: string): string {
   return text
@@ -9,9 +9,11 @@ export function slugify(text: string): string {
     .replace(/^-|-$/g, "");
 }
 
+/** Every row of a listing resolves to its canonical row's URL. */
 export function getProductSlug(product: Product): string {
-  const base = slugify(getEffectiveProductTitle(product)).slice(0, 55);
-  return `${base}-${product.id}`;
+  const canonical = getCanonicalProduct(product);
+  const base = slugify(getEffectiveProductTitle(canonical)).slice(0, 55);
+  return `${base}-${canonical.id}`;
 }
 
 export function getProductHref(product: Product): string {
@@ -29,5 +31,5 @@ export function getProductBySlug(slug: string): Product | undefined {
 }
 
 export function getAllProductSlugs(): string[] {
-  return products.map(getProductSlug);
+  return [...new Set(products.map(getProductSlug))];
 }
