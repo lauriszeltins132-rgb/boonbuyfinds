@@ -96,3 +96,12 @@ describe("spreadsheet CSV export", () => {
     assert.ok(lines.every((line) => line.includes("inviteCode=JOINUP")));
   });
 });
+
+describe("public counts", () => {
+  it("match the listed set used by sitemap and CSV", async () => {
+    const counts = (await import("../../data/catalog-counts.json")).default;
+    const listed = all.filter((p) => getCanonicalProduct(p).id === p.id);
+    assert.equal(counts.listed, listed.length);
+    assert.equal(counts.qc, listed.filter((p) => p.qc_link).length);
+  });
+});

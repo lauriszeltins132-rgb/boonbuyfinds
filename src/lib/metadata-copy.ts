@@ -1,6 +1,5 @@
 import { PUBLIC_CATALOG_COUNT } from "./catalog-count-public";
 
-export const META_SCALE = PUBLIC_CATALOG_COUNT;
 
 export const META_AGENTS = "BoonBuy";
 
@@ -47,7 +46,7 @@ export function getHomepageMetadataCopy() {
       72
     ),
     description: truncateMetaDescription(
-      `BoonBuy Finds (${META_SCALE} indexed finds) — search BoonBuy products, QC photo references, spreadsheet listings, coupons, and buying guides, with direct BoonBuy links.`
+      `BoonBuy Finds (${PUBLIC_CATALOG_COUNT} indexed finds) — search BoonBuy products, QC photo references, spreadsheet listings, coupons, and buying guides, with direct BoonBuy links.`
     ),
   };
 }
@@ -58,7 +57,7 @@ export function getBrandsHubMetadataCopy() {
       `Nike, Jordan, Adidas & More | BoonBuy Brand Directory`
     ),
     description: truncateMetaDescription(
-      `Browse the BoonBuy Finds catalog by brand — Nike, Jordan, Adidas, Louis Vuitton, Gucci and ${META_SCALE} indexed finds. ${META_VALUE_STACK}.`
+      `Browse the BoonBuy Finds catalog by brand — Nike, Jordan, Adidas, Louis Vuitton, Gucci and ${PUBLIC_CATALOG_COUNT} indexed finds. ${META_VALUE_STACK}.`
     ),
   };
 }
@@ -69,10 +68,10 @@ export const BRANDS_HUB_SCHEMA_NAME = "BoonBuy Brand Directory";
 export function getCategoriesHubMetadataCopy() {
   return {
     title: truncateMetaTitle(
-      `${META_SCALE} QC-Approved Finds | Shoes, Jackets, Bags & Streetwear`
+      `${PUBLIC_CATALOG_COUNT} QC Finds | Shoes, Jackets, Bags & Streetwear`
     ),
     description: truncateMetaDescription(
-      `${META_SCALE} categorized QC finds — sneakers, hoodies, jackets, bags and accessories. ${META_VALUE_STACK}. ${META_AGENTS}.`
+      `${PUBLIC_CATALOG_COUNT} categorized QC finds — sneakers, hoodies, jackets, bags and accessories. ${META_VALUE_STACK}. ${META_AGENTS}.`
     ),
   };
 }
@@ -91,7 +90,7 @@ export function getTrendingMetadataCopy() {
 export function getCollectionsHubMetadataCopy() {
   return {
     title: truncateMetaTitle(
-      `${META_SCALE} Curated Collections | QC Finds, Brands & Deals`
+      `${PUBLIC_CATALOG_COUNT} Curated Collections | QC Finds, Brands & Deals`
     ),
     description: truncateMetaDescription(
       `Hand-picked Nike, Jordan, Moncler and QC collections with ${META_VALUE_STACK}. ${META_AGENTS}.`
@@ -102,10 +101,10 @@ export function getCollectionsHubMetadataCopy() {
 export function getSpreadsheetMetadataCopy() {
   return {
     title: truncateMetaTitle(
-      `BoonBuy Spreadsheet | ${META_SCALE} QC Photos & Agent Links`
+      `BoonBuy Spreadsheet | ${PUBLIC_CATALOG_COUNT} QC Photos & Agent Links`
     ),
     description: truncateMetaDescription(
-      `Searchable BoonBuy spreadsheet with ${META_SCALE} curated finds, QC photos, 40% shipping coupons, ${META_VALUE_STACK}. ${META_AGENTS}.`
+      `Searchable BoonBuy spreadsheet with ${PUBLIC_CATALOG_COUNT} curated finds, QC photos, 40% shipping coupons, ${META_VALUE_STACK}. ${META_AGENTS}.`
     ),
   };
 }
