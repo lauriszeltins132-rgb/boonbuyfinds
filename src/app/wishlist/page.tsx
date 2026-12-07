@@ -6,6 +6,7 @@ import CatalogHero from "@/components/CatalogHero";
 import ProductGrid from "@/components/ProductGrid";
 import GuideSignupCallout from "@/components/conversion/GuideSignupCallout";
 import RegisterLink from "@/components/RegisterLink";
+import WishlistHaulSummary from "@/components/WishlistHaulSummary";
 import { useWishlist } from "@/context/WishlistContext";
 import { WISHLIST_UNLOCK_THRESHOLD } from "@/lib/conversion";
 import { REGISTER_MODAL_CTA_LABEL } from "@/lib/constants";
@@ -69,7 +70,10 @@ export default function WishlistPage() {
               </p>
             </div>
           ) : (
-            <ProductGrid products={savedProducts} />
+            <>
+              <WishlistHaulSummary products={savedProducts} />
+              <ProductGrid products={savedProducts} />
+            </>
           )}
         </div>
       </section>

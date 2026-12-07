@@ -32,6 +32,7 @@ export type ConversionEvent =
   | "telegram_join_click"
   | "spreadsheet_browse_click"
   | "spreadsheet_download"
+  | "haul_copy"
   | "search_used"
   | "brand_open"
   | "qc_open";

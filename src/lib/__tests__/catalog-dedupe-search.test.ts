@@ -155,3 +155,18 @@ describe("product import", () => {
     assert.deepEqual(plan.errors.map((e) => e.line), [5, 6]);
   });
 });
+
+describe("wishlist haul", () => {
+  it("sums exact prices once per listing and keeps JOINUP links", async () => {
+    const { summarizeHaul } = await import("../haul");
+    const priced = getAllProducts().filter((p) => typeof p.price === "number" && !p.price_conflict).slice(0, 3);
+    const dupRow = { ...priced[0], id: "dup" };
+    const unpriced = { ...priced[1], id: "x", price: null, affiliate_link: "https://boonbuy.com/product/weidian/1?inviteCode=JOINUP" };
+    const haul = summarizeHaul([...priced, dupRow, unpriced]);
+    const expected = Math.round(priced.reduce((s, p) => s + (p.price as number), 0) * 100) / 100;
+    assert.equal(haul.items.length, 4);
+    assert.equal(haul.subtotal, expected);
+    assert.equal(haul.unpriced, 1);
+    assert.equal(haul.text.match(/inviteCode=JOINUP/g)?.length, 4);
+  });
+});
