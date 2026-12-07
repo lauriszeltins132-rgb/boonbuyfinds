@@ -45,8 +45,10 @@ export function hasExactPrice(usd: number | null | undefined): boolean {
 
 export function formatProductPrice(
   usd: number | null,
-  currency: CurrencyCode
+  currency: CurrencyCode,
+  priceConflict = false
 ): string {
+  if (priceConflict) return "Check latest price";
   const status = getPriceStatus(usd);
 
   if (status === "unavailable") {

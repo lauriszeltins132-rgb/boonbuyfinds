@@ -133,7 +133,7 @@ export default function ProductModal({ product, onClose }: ProductModalProps) {
             </div>
 
             <p className="mt-5 text-3xl font-black text-accent">
-              {formatProductPrice(product.price, currency)}
+              {formatProductPrice(product.price, currency, product.price_conflict)}
             </p>
 
             <p className="mt-4 text-sm leading-relaxed text-muted">

@@ -73,7 +73,7 @@ export default function DailyDrop() {
                 {product.product_name}
               </h2>
               <p className="mt-3 text-3xl font-black text-accent">
-                {formatProductPrice(product.price, "USD")}
+                {formatProductPrice(product.price, "USD", product.price_conflict)}
               </p>
               <p className="mt-4 max-w-md text-sm leading-relaxed text-muted">
                 One standout pick from the full catalog — automatically selected by

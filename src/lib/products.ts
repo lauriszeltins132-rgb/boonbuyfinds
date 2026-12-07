@@ -9,6 +9,8 @@ import {
 import { auditCatalogPrices, hasExactPrice } from "./pricing";
 import { isDeadImageUrl } from "./dead-images";
 import { validateImageUrl } from "./image-url";
+import { getListingKey } from "./affiliate-source";
+import gscProductImpressions from "@/data/gsc-product-impressions.json";
 
 function normalizeProduct(product: Product): Product {
   const validation = validateImageUrl(product.image);
@@ -22,9 +24,49 @@ function normalizeProduct(product: Product): Product {
   };
 }
 
-const normalizedProducts = filterBrowsableProducts(
+const browsableRows = filterBrowsableProducts(
   (productsData as Product[]).map(normalizeProduct)
 );
+
+const gscImpressions = gscProductImpressions as Record<string, number>;
+const canonicalIdByListing = new Map<string, string>();
+const conflictingListings = new Set<string>();
+{
+  const groups = new Map<string, Product[]>();
+  for (const product of browsableRows) {
+    const key = getListingKey(product);
+    groups.set(key, [...(groups.get(key) ?? []), product]);
+  }
+  for (const [key, rows] of groups) {
+    // A servable page first, then the URL Google already shows, then the richest/oldest row.
+    const servable = (p: Product) => Boolean(p.image) && passesCardDisplayGate(p);
+    const [canonical] = [...rows].sort(
+      (a, b) =>
+        Number(servable(b)) - Number(servable(a)) ||
+        (gscImpressions[b.id] ?? 0) - (gscImpressions[a.id] ?? 0) ||
+        Number(Boolean(b.qc_link)) - Number(Boolean(a.qc_link)) ||
+        Number(a.id) - Number(b.id)
+    );
+    canonicalIdByListing.set(key, canonical.id);
+    const prices = new Set(rows.map((row) => row.price).filter((price) => price !== null));
+    if (prices.size > 1) conflictingListings.add(key);
+  }
+}
+
+// Conflicting duplicate prices are flagged, not guessed.
+const normalizedProducts = browsableRows.map((product) =>
+  conflictingListings.has(getListingKey(product))
+    ? { ...product, price: null, price_conflict: true }
+    : product
+);
+
+const productsById = new Map(normalizedProducts.map((product) => [product.id, product]));
+
+/** The one row whose URL represents this listing. */
+export function getCanonicalProduct(product: Product): Product {
+  const id = canonicalIdByListing.get(getListingKey(product));
+  return (id && productsById.get(id)) || product;
+}
 
 /** Catalog listings — excludes poor-quality or missing images. */
 const catalogProducts = normalizedProducts.filter((product) => {
@@ -50,7 +92,7 @@ export function getAllProducts(): Product[] {
 }
 
 export function getProductById(id: string): Product | undefined {
-  return normalizedProducts.find((product) => product.id === id);
+  return productsById.get(id);
 }
 
 export function getTrendingProducts(): Product[] {
