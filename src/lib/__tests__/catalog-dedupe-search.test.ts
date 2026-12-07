@@ -4,6 +4,7 @@ import { getListingKey } from "../affiliate-source";
 import { defaultFilters, filterProducts } from "../filters";
 import { getAllProducts, getCanonicalProduct, getProductById } from "../products";
 import { getAllProductSlugs, getProductBySlug, getProductSlug } from "../slugs";
+import productRedirects from "../../data/product-redirects.json";
 
 const all = getAllProducts();
 const search = (q: string) => filterProducts(all, { ...defaultFilters, search: q });
@@ -25,6 +26,15 @@ describe("canonical product per listing", () => {
       const product = getProductBySlug(slug);
       assert.ok(product, slug);
       assert.equal(getProductSlug(product), slug);
+    }
+  });
+
+  it("middleware redirect map matches canonical slugs (regenerate if this fails)", () => {
+    const map = productRedirects as Record<string, string>;
+    for (const p of all) {
+      const slug = getProductSlug(p);
+      if (slug.endsWith(`-${p.id}`)) assert.equal(map[p.id], undefined, p.id);
+      else assert.equal(map[p.id], slug, p.id);
     }
   });
 
