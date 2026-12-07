@@ -40,8 +40,9 @@ export default function SiteHeader() {
               height={28}
               className="sm:h-9 sm:w-9"
             />
-            <span className="hidden font-black tracking-tight text-foreground sm:inline">
-              {SITE_NAME}
+            <span className="font-display hidden text-[17px] font-extrabold tracking-tight text-foreground sm:inline">
+              {SITE_NAME.replace(/ Finds$/, "")}
+              <span className="text-accent"> Finds</span>
             </span>
           </Link>
 
@@ -75,7 +76,7 @@ export default function SiteHeader() {
             <GlobalSearch className="hidden sm:inline-flex" />
             <RegisterLink
               location="header"
-              className="inline-flex shrink-0 rounded-full bg-accent px-2 py-1.5 text-[10px] font-black leading-none text-white sm:px-4 sm:py-2 sm:text-sm"
+              className="inline-flex shrink-0 rounded-full bg-accent px-2 py-1.5 text-[10px] font-black leading-none text-white shadow-[0_6px_20px_rgba(255,106,26,0.35)] transition-colors hover:bg-accent-hover sm:px-4 sm:py-2 sm:text-sm"
             >
               {REGISTER_HEADER_CTA_LABEL}
             </RegisterLink>

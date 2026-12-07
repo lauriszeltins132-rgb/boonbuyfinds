@@ -39,9 +39,9 @@ const VARIANT_CLASS = {
   primary:
     "border-transparent bg-accent text-white shadow-[0_8px_20px_rgba(255,128,0,0.22)] hover:bg-accent-hover hover:shadow-[0_10px_24px_rgba(255,128,0,0.28)]",
   secondary:
-    "border-accent/30 bg-white text-accent hover:border-accent/50 hover:bg-accent/5",
+    "border-accent/30 bg-panel text-accent hover:border-accent/50 hover:bg-accent/5",
   ghost:
-    "border-border bg-white text-foreground hover:border-accent/35 hover:text-accent",
+    "border-border bg-panel text-foreground hover:border-accent/35 hover:text-accent",
 } as const;
 
 /** Two primary actions only — Coupons + Spreadsheet. */

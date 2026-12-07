@@ -23,8 +23,8 @@ export default function GlobalError({ error, reset }: GlobalErrorProps) {
           justifyContent: "center",
           fontFamily:
             "ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif",
-          background: "#fffcf8",
-          color: "#1a1410",
+          background: "#111113",
+          color: "#f6f4f1",
           padding: "24px",
           textAlign: "center",
         }}
@@ -36,7 +36,7 @@ export default function GlobalError({ error, reset }: GlobalErrorProps) {
               fontWeight: 700,
               letterSpacing: "0.2em",
               textTransform: "uppercase",
-              color: "#ff8000",
+              color: "#ff6a1a",
               margin: 0,
             }}
           >
@@ -45,7 +45,7 @@ export default function GlobalError({ error, reset }: GlobalErrorProps) {
           <h1 style={{ fontSize: 28, margin: "12px 0 8px" }}>
             Temporary loading error
           </h1>
-          <p style={{ color: "#7a6f66", maxWidth: 420, margin: "0 auto 24px" }}>
+          <p style={{ color: "#a3a3ad", maxWidth: 420, margin: "0 auto 24px" }}>
             Please refresh the page. If it keeps happening, try again in a
             moment.
           </p>
@@ -55,7 +55,7 @@ export default function GlobalError({ error, reset }: GlobalErrorProps) {
             style={{
               border: 0,
               borderRadius: 999,
-              background: "#ff8000",
+              background: "#ff6a1a",
               color: "#fff",
               fontWeight: 800,
               padding: "12px 20px",

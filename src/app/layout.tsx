@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Inter, Sora } from "next/font/google";
 import SiteHeader from "@/components/SiteHeader";
 import Footer from "@/components/Footer";
 import FooterSignupStrip from "@/components/conversion/FooterSignupStrip";
@@ -28,10 +28,17 @@ import {
 } from "@/lib/constants";
 import "./globals.css";
 
-const jakarta = Plus_Jakarta_Sans({
+const inter = Inter({
   subsets: ["latin"],
-  weight: ["400", "700", "800"],
-  variable: "--font-jakarta",
+  variable: "--font-inter",
+  display: "swap",
+  preload: true,
+});
+
+const sora = Sora({
+  subsets: ["latin"],
+  weight: ["600", "700", "800"],
+  variable: "--font-sora",
   display: "swap",
   preload: true,
 });
@@ -43,8 +50,8 @@ export const metadata: Metadata = {
   },
   description: SITE_DESCRIPTION,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#FF8000" },
-    { media: "(prefers-color-scheme: dark)", color: "#FF8000" },
+    { media: "(prefers-color-scheme: light)", color: "#111113" },
+    { media: "(prefers-color-scheme: dark)", color: "#111113" },
   ],
 
   keywords: [
@@ -115,7 +122,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={jakarta.variable}>
+    <html lang="en" className={`${inter.variable} ${sora.variable}`}>
       <body className="flex min-h-screen flex-col antialiased">
         <PreferencesProvider>
           <CouponProvider>

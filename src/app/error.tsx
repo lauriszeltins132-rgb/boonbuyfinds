@@ -41,7 +41,7 @@ export default function ErrorPage({ error, reset }: ErrorPageProps) {
         </button>
         <Link
           href="/"
-          className="inline-flex items-center justify-center rounded-full border border-border bg-white px-5 py-2.5 text-sm font-bold text-foreground hover:border-accent/40 hover:text-accent"
+          className="inline-flex items-center justify-center rounded-full border border-border bg-panel px-5 py-2.5 text-sm font-bold text-foreground hover:border-accent/40 hover:text-accent"
         >
           Back to homepage
         </Link>

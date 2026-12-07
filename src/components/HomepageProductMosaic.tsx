@@ -53,7 +53,7 @@ export default function HomepageProductMosaic({
                 href={getProductHref(product)}
                 className="group overflow-hidden rounded-xl border border-border bg-panel transition hover:border-accent/35 sm:rounded-2xl"
               >
-                <div className="relative aspect-square bg-[#fffcf8]">
+                <div className="relative aspect-square bg-tile">
                   {src ? (
                     <Image
                       src={src}
