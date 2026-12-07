@@ -10,6 +10,7 @@ import { auditCatalogPrices, hasExactPrice } from "./pricing";
 import { isDeadImageUrl } from "./dead-images";
 import { validateImageUrl } from "./image-url";
 import { getListingKey } from "./affiliate-source";
+import { inferCategorySlug } from "./category-inference";
 import gscProductImpressions from "@/data/gsc-product-impressions.json";
 
 function normalizeProduct(product: Product): Product {
@@ -53,11 +54,31 @@ const conflictingListings = new Set<string>();
   }
 }
 
+// Feed rows (Trending / Latest) carry no product type: take it from a category row of the
+// same listing, else infer it from the name. Category rows are never overridden.
+const categoryNames = new Map<string, string>();
+const listingType = new Map<string, string>();
+for (const product of browsableRows) {
+  if (product.group !== "category") continue;
+  categoryNames.set(product.category_slug, product.category);
+  listingType.set(getListingKey(product), product.category_slug);
+}
+function withType(product: Product): Product {
+  const slug =
+    product.group === "category"
+      ? product.category_slug
+      : listingType.get(getListingKey(product)) ?? inferCategorySlug(product.product_name);
+  const name = slug ? categoryNames.get(slug) : undefined;
+  return slug && name ? { ...product, type_slug: slug, type_name: name } : product;
+}
+
 // Conflicting duplicate prices are flagged, not guessed.
 const normalizedProducts = browsableRows.map((product) =>
-  conflictingListings.has(getListingKey(product))
-    ? { ...product, price: null, price_conflict: true }
-    : product
+  withType(
+    conflictingListings.has(getListingKey(product))
+      ? { ...product, price: null, price_conflict: true }
+      : product
+  )
 );
 
 const productsById = new Map(normalizedProducts.map((product) => [product.id, product]));
@@ -124,7 +145,15 @@ export function getQcProducts(): Product[] {
 
 export function getProductsByCategorySlug(slug: string): Product[] {
   return sortWithImagesFirst(
-    catalogProducts.filter((product) => product.category_slug === slug)
+    catalogProducts.filter(
+      (product) =>
+        product.category_slug === slug ||
+        // Feed-only listings join their type's category page (once, via the canonical row).
+        (product.group === "featured" &&
+          product.type_slug === slug &&
+          !listingType.has(getListingKey(product)) &&
+          getCanonicalProduct(product).id === product.id)
+    )
   );
 }
 
@@ -184,6 +213,10 @@ export function getCategories(): CategoryInfo[] {
     "accessories",
     "electronics",
   ];
+
+  for (const info of map.values()) {
+    if (info.group === "category") info.count = getProductsByCategorySlug(info.slug).length;
+  }
 
   return categoryOrder
     .filter((slug) => map.has(slug))

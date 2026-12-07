@@ -19,7 +19,7 @@ export function GET() {
     [
       getDisplayProductName(product),
       getDisplayBrand(product),
-      product.category,
+      product.type_name ?? product.category,
       product.price_conflict ? "" : product.price,
       getProductSource(product.affiliate_link),
       product.qc_link,

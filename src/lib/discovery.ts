@@ -179,7 +179,9 @@ export function getPopularInCategory(product: Product, limit = 6): Product[] {
 
   return getAllProducts()
     .filter((item) => !blocked.has(item.id))
-    .filter((item) => item.category_slug === product.category_slug)
+    .filter(
+      (item) => (item.type_slug ?? item.category_slug) === (product.type_slug ?? product.category_slug)
+    )
     .filter(isBrowsableRelated)
     .sort((a, b) => relatedScore(product, b, null) - relatedScore(product, a, null))
     .slice(0, limit);

@@ -103,12 +103,13 @@ export default async function ProductPage({ params }: ProductPageProps) {
   const similar = getSimilarFinds(product, 8);
   const moreFromBrand = brand ? getMoreFromBrand(product, brand) : [];
   const popularInCategory = getPopularInCategory(product);
-  const categoryHref =
-    product.group === "featured"
-      ? product.category_slug === "trending-now"
-        ? "/trending"
-        : "/latest-finds"
-      : `/categories/${product.category_slug}`;
+  const typeName = product.type_name ?? product.category;
+  const typeSlug = product.type_slug ?? product.category_slug;
+  const categoryHref = product.type_slug
+    ? `/categories/${product.type_slug}`
+    : product.category_slug === "trending-now"
+      ? "/trending"
+      : "/latest-finds";
   const facts = getProductFacts(product, categoryHref);
   const engagement = getProductEngagementStats(product.id);
   const showTrending = isProductTrending(product.id);
@@ -122,7 +123,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
-          { label: product.category, href: categoryHref },
+          { label: typeName, href: categoryHref },
           { label: facts.displayName },
         ]}
         currentPath={`/find/${slug}`}
@@ -147,7 +148,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
           <div className="mx-auto max-w-7xl">
             <h2 className="text-xl font-black">Similar finds</h2>
             <p className="mt-1 text-sm text-muted">
-              You might also like these picks in {product.category}
+              You might also like these picks in {typeName}
               {brand ? ` and ${brand}` : ""}.
             </p>
             <div className="mt-6">
@@ -174,7 +175,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
       {popularInCategory.length > 0 ? (
         <section className="px-4 pt-4 sm:px-6">
           <div className="mx-auto max-w-7xl">
-            <h2 className="text-xl font-black">Popular in {product.category}</h2>
+            <h2 className="text-xl font-black">Popular in {typeName}</h2>
             <p className="mt-1 text-sm text-muted">
               Trending picks from this category.
             </p>
@@ -188,7 +189,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
       <RelatedGuides links={getRelatedGuidesForProduct(product)} />
 
       <BestOfLinks
-        categorySlug={product.category_slug}
+        categorySlug={typeSlug}
         brandSlug={brand ? slugify(brand) : undefined}
         maxPrice={product.price ?? undefined}
       />
@@ -198,13 +199,13 @@ export default async function ProductPage({ params }: ProductPageProps) {
       <RelatedPages
         currentPath={`/find/${slug}`}
         brandSlug={brand ? slugify(brand) : undefined}
-        categorySlug={product.category_slug}
+        categorySlug={typeSlug}
       />
 
       <section className="px-4 pb-16 pt-4 sm:px-6">
         <div className="mx-auto flex max-w-7xl flex-wrap justify-center gap-4 text-center">
           <Link href={categoryHref} className="text-sm font-bold text-accent hover:underline">
-            Browse more in {product.category} →
+            Browse more in {typeName} →
           </Link>
           {brand ? (
             <Link

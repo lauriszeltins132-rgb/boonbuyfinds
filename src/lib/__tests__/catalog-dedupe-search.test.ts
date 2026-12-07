@@ -105,3 +105,25 @@ describe("public counts", () => {
     assert.equal(counts.qc, listed.filter((p) => p.qc_link).length);
   });
 });
+
+describe("product type for feed rows", () => {
+  it("infers garment and shoe types, garment nouns first", async () => {
+    const { inferCategorySlug } = await import("../category-inference");
+    assert.equal(inferCategorySlug("Nike Dunk Low"), "shoes");
+    assert.equal(inferCategorySlug("Jordan T-Shirt"), "tshirts-and-shorts");
+    assert.equal(inferCategorySlug("Moncler Puffer Jacket"), "coats-and-jackets");
+    assert.equal(inferCategorySlug("Amiri Polo Shirt"), "tshirts-and-shorts");
+    assert.equal(inferCategorySlug("Mystery Item"), null);
+  });
+
+  it("never overrides category rows and adds feed-only listings to category pages once", async () => {
+    const { getProductsByCategorySlug } = await import("../products");
+    for (const p of getAllProducts()) {
+      if (p.group === "category") assert.equal(p.type_slug, p.category_slug);
+    }
+    const shoes = getProductsByCategorySlug("shoes");
+    const keys = shoes.filter((p) => p.group === "featured").map(getListingKey);
+    assert.equal(new Set(keys).size, keys.length);
+    assert.ok(keys.length > 0);
+  });
+});

@@ -24,6 +24,9 @@ export type Product = {
   rn_score_override?: number;
   /** Duplicate rows of this listing disagree on price; `price` is null until resolved. */
   price_conflict?: boolean;
+  /** Product-type category (e.g. shoes) — the row's own category, or for feed-only rows the listing's category row / inferred from the name. */
+  type_slug?: string;
+  type_name?: string;
 };
 
 export type CategoryInfo = {
