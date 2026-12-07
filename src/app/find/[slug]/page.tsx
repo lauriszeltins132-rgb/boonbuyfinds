@@ -34,6 +34,7 @@ import TrackProductView from "@/components/TrackProductView";
 import RelatedPages from "@/components/RelatedPages";
 import TelegramDailyFindsCta from "@/components/TelegramDailyFindsCta";
 import { getRelatedGuidesForProduct } from "@/lib/related-guides";
+import { getListingHistory } from "@/lib/catalog-history";
 
 type ProductPageProps = {
   params: Promise<{ slug: string }>;
@@ -138,6 +139,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
         engagementViews={engagement.views}
         engagementSaves={engagement.saves}
         engagementTrending={showTrending}
+        history={getListingHistory(product)}
       />
 
       {similar.length > 0 ? (

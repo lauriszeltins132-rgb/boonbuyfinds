@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { Product } from "@/lib/types";
 import type { ProductFacts } from "@/lib/product-details";
+import type { ListingHistory } from "@/lib/catalog-history";
 import { getProductImageAlt } from "@/lib/product-details";
 import DataFreshness from "@/components/DataFreshness";
 import MemberBenefitsStrip from "@/components/conversion/MemberBenefitsStrip";
@@ -37,7 +38,16 @@ type ProductDetailViewProps = {
   engagementViews?: number;
   engagementSaves?: number;
   engagementTrending?: boolean;
+  history?: ListingHistory | null;
 };
+
+const formatHistoryDate = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
 
 export default function ProductDetailView({
   product,
@@ -49,6 +59,7 @@ export default function ProductDetailView({
   engagementViews = 0,
   engagementSaves = 0,
   engagementTrending = false,
+  history = null,
 }: ProductDetailViewProps) {
   const { currency } = usePreferences();
   const { isInWishlist, toggleWishlist } = useWishlist();
@@ -192,6 +203,14 @@ export default function ProductDetailView({
             <p className="text-xs text-muted">
               Confirm live price on your preferred agent before checkout.
             </p>
+            {history ? (
+              <p className="text-xs text-muted">
+                In BoonBuy Finds since {formatHistoryDate(history.firstSeen)}
+                {history.prices.length > 1
+                  ? ` · was ${formatProductPrice(history.prices.at(-2)![1], currency)} on ${formatHistoryDate(history.prices.at(-2)![0])}`
+                  : ""}
+              </p>
+            ) : null}
           </div>
 
           <div className="mt-4">
