@@ -2,6 +2,7 @@
  * Persistent catalog history: first-seen date and price changes per listing.
  *
  *   npx tsx scripts/catalog-history.mts --backfill   # rebuild from git history of products.json
+ *   npx tsx scripts/catalog-history.mts --record     # fold the current products.json in as of today (run by convert-data)
  *   (record() is also used by scripts/import-products.mts)
  *
  * Dates are when a listing first appeared in *this* catalog, never a guessed release date.
@@ -56,4 +57,12 @@ if (process.argv.includes("--backfill")) {
   saveHistory(history);
   const changed = Object.values(history).filter((h) => h.prices.length > 1).length;
   console.log(`History → ${Object.keys(history).length} listings from ${commits.length} snapshots, ${changed} with price changes`);
+}
+
+if (process.argv.includes("--record")) {
+  const history = loadHistory();
+  const before = Object.keys(history).length;
+  record(history, JSON.parse(fs.readFileSync(path.join(root, "src/data/products.json"), "utf8")), new Date().toISOString().slice(0, 10));
+  saveHistory(history);
+  console.log(`History → ${Object.keys(history).length - before} new listings recorded`);
 }

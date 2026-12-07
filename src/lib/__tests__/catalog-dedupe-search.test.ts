@@ -127,3 +127,31 @@ describe("product type for feed rows", () => {
     assert.ok(keys.length > 0);
   });
 });
+
+describe("product import", () => {
+  it("dedupes against the catalog and within the file, keeps JOINUP, infers category", async () => {
+    const { planImport, parseCsv } = await import("../catalog-import");
+    const catalog = (await import("../../data/products.json")).default as Parameters<typeof planImport>[0];
+    const existing = catalog.find((p) => /product\/weidian\/\d+/.test(p.affiliate_link))!;
+    const itemId = existing.affiliate_link.match(/weidian\/(\d+)/)![1];
+    const rows = parseCsv(
+      [
+        "name,link,price,qc_link,image,category",
+        `Dup via raw link,https://weidian.com/item.html?itemID=${itemId},10,,,`,
+        `"Nike Dunk Low, Panda",https://item.taobao.com/item.htm?id=999000111222,$45.5,,,`,
+        `Same again,https://boonbuy.com/product/taobao/999000111222?inviteCode=OTHER,,,,shoes`,
+        `No link,https://example.com/x,5,,,`,
+        `Mystery,https://weidian.com/item.html?itemID=999000111333,5,,,`,
+      ].join("\n")
+    );
+    const plan = planImport(catalog, rows);
+    assert.equal(plan.added.length, 1);
+    assert.equal(plan.added[0].product_name, "Nike Dunk Low, Panda");
+    assert.equal(plan.added[0].category_slug, "shoes");
+    assert.equal(plan.added[0].price, 45.5);
+    assert.equal(plan.added[0].affiliate_link, "https://boonbuy.com/product/taobao/999000111222?inviteCode=JOINUP");
+    assert.deepEqual(plan.duplicates.map((d) => d.line), [2, 4]);
+    assert.equal(plan.duplicates[0].existingId, existing.id);
+    assert.deepEqual(plan.errors.map((e) => e.line), [5, 6]);
+  });
+});
