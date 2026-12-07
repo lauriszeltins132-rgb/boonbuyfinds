@@ -21,11 +21,11 @@ export default function ProductStickyBuyBar({
   useEffect(() => {
     const target = document.getElementById(targetId);
     if (!target) return;
-    const observer = new IntersectionObserver(([entry]) =>
-      setVisible(!entry.isIntersecting && entry.boundingClientRect.top < 0)
-    );
-    observer.observe(target);
-    return () => observer.disconnect();
+    // Scroll check, not IntersectionObserver: jumps past the CTA (restored scroll, anchors) must count too.
+    const update = () => setVisible(target.getBoundingClientRect().bottom < 0);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
   }, [targetId]);
 
   useEffect(() => {
