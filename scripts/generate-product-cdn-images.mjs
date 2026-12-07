@@ -68,7 +68,7 @@ function refreshWarmUrls() {
   }
 }
 
-async function fetchBuffer(url) {
+async function fetchBuffer(url, withReferer = true) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
   try {
@@ -77,10 +77,12 @@ async function fetchBuffer(url) {
       headers: {
         "User-Agent": "BoonBuyFindsImageCDN/1.0",
         Accept: "image/avif,image/webp,image/*,*/*;q=0.8",
-        Referer: "https://boonbuyfinds.net/",
+        ...(withReferer ? { Referer: "https://boonbuyfinds.net/" } : {}),
       },
       redirect: "follow",
     });
+    // Hotlink-protected hosts (e.g. alicdn) 403 a foreign Referer but serve the same file without one.
+    if (res.status === 403 && withReferer) return fetchBuffer(url, false);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const buf = Buffer.from(await res.arrayBuffer());
     if (buf.length < 64) throw new Error("empty body");
