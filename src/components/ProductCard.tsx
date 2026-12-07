@@ -158,7 +158,7 @@ export default function ProductCard({
               product={product}
               location="product_card"
               compact
-              className="flex-1"
+              className="flex-1 whitespace-nowrap"
             />
           ) : (
             <button
@@ -186,7 +186,7 @@ export default function ProductCard({
             type="button"
             onClick={() => shareProduct(product, displayName).catch(() => {})}
             aria-label="Share product"
-            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-border text-muted transition-colors hover:border-accent/40 hover:text-accent"
+            className="hidden h-8 w-8 shrink-0 items-center justify-center rounded-full border border-border text-muted sm:flex transition-colors hover:border-accent/40 hover:text-accent"
           >
             ↗
           </button>

@@ -886,10 +886,10 @@ body::before {
 .floating-back-btn {
   position: fixed;
   z-index: 85;
-  /* Below the sticky mobile header (h-11) so it never covers the logo. */
-  top: calc(2.75rem + 0.6rem + env(safe-area-inset-top, 0px));
+  top: max(0.85rem, env(safe-area-inset-top, 0px));
   left: max(0.85rem, env(safe-area-inset-left, 0px));
-  display: flex;
+  /* Mobile has breadcrumbs, the dock and native back; the button only covered the header. */
+  display: none;
   align-items: center;
   justify-content: center;
   width: 2.75rem;
@@ -914,6 +914,7 @@ body::before {
 
 @media (min-width: 640px) {
   .floating-back-btn {
+    display: flex;
     top: max(1.15rem, env(safe-area-inset-top, 0px));
     left: max(1.15rem, env(safe-area-inset-left, 0px));
     width: 3rem;

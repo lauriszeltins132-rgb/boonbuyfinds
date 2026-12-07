@@ -38,7 +38,7 @@ export default function ProductStickyBuyBar({
   return (
     <div
       className={`pdp-sticky-bar fixed inset-x-0 z-[75] border-t border-border bg-panel/95 px-3 py-2 backdrop-blur-md transition-transform duration-300 sm:hidden ${
-        visible ? "translate-y-0" : "pointer-events-none translate-y-[140%]"
+        visible ? "translate-y-0" : "pointer-events-none translate-y-[calc(100%+5rem)]"
       }`}
       style={{ bottom: "calc(2.65rem + env(safe-area-inset-bottom, 0px))" }}
       inert={!visible}
