@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { resolveCleanCatalogPath } from "@/lib/seo-filter-routes";
+import productRedirects from "@/data/product-redirects.json";
 
 const FILTER_KEYS = [
   "q",
@@ -27,6 +28,16 @@ function hasCatalogFilters(searchParams: URLSearchParams): boolean {
 export function middleware(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl;
 
+  // Duplicate rows of one listing → its canonical product URL.
+  if (pathname.startsWith("/find/")) {
+    const id = pathname.split("-").pop() ?? "";
+    const canonical = (productRedirects as Record<string, string>)[id];
+    if (!canonical) return NextResponse.next();
+    const url = request.nextUrl.clone();
+    url.pathname = `/find/${canonical}`;
+    return NextResponse.redirect(url, 308);
+  }
+
   if (pathname === "/" || pathname === "/browse") {
     if (!hasCatalogFilters(searchParams)) {
       return NextResponse.next();
@@ -51,5 +62,5 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/", "/browse"],
+  matcher: ["/", "/browse", "/find/:slug"],
 };

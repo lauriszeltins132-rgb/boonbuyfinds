@@ -2,7 +2,7 @@ import popularRankData from "@/data/popular-rank.json";
 import type { Product } from "./types";
 import { productMatchesBrand } from "./brands";
 import { getDisplayBrand } from "./product-validation";
-import { getProductSource } from "./affiliate-source";
+import { getListingKey, getProductSource } from "./affiliate-source";
 
 export { getProductSource } from "./affiliate-source";
 
@@ -33,20 +33,70 @@ function normalizeSearchText(value: string): string {
   return value.toLowerCase().trim().replace(/\s+/g, " ");
 }
 
-function matchesSearch(product: Product, search: string): boolean {
-  const haystack = normalizeSearchText(
-    `${product.product_name} ${product.category} ${getDisplayBrand(product) ?? ""}`
-  );
-  const tokens = normalizeSearchText(search).split(" ").filter(Boolean);
-  if (tokens.length === 0) return true;
+/** Search-only synonyms. `cat:` matches a category slug instead of title words. */
+const SEARCH_ALIASES: Record<string, string[]> = {
+  sneaker: ["cat:shoes", "sneakers"],
+  sneakers: ["cat:shoes", "sneakers"],
+  trainers: ["cat:shoes", "trainer"],
+  kicks: ["cat:shoes"],
+  shoe: ["cat:shoes", "shoes"],
+  shoes: ["cat:shoes", "shoes"],
+  cap: ["cap", "hat"],
+  caps: ["cap", "hat"],
+  hats: ["hat"],
+  tshirt: ["tee", "t shirt"],
+  tshirts: ["tee", "t shirt"],
+  tees: ["tee"],
+  puffer: ["down jacket", "puffer"],
+  tnf: ["the north face"],
+  rl: ["ralph lauren"],
+  lv: ["louis vuitton", "lv"],
+  cg: ["canada goose"],
+  af1: ["air force 1"],
+};
 
-  return tokens.every((token) => {
-    if (haystack.includes(token)) return true;
-    if (token.length >= 4 && token.endsWith("s") && haystack.includes(token.slice(0, -1))) {
-      return true;
-    }
-    return false;
-  });
+function words(text: string): string[] {
+  return normalizeSearchText(text).split(/[^a-z0-9]+/).filter(Boolean);
+}
+
+/** Whole word, singular/plural, or a prefix once the user has typed 4+ letters. */
+function wordMatches(word: string, token: string): boolean {
+  return (
+    word === token ||
+    word === `${token}s` ||
+    token === `${word}s` ||
+    (token.length >= 4 && word.startsWith(token))
+  );
+}
+
+function termMatches(term: string, product: Product, titleWords: string[]): boolean {
+  if (term.startsWith("cat:")) return product.category_slug === term.slice(4);
+  return words(term).every((part) => titleWords.some((word) => wordMatches(word, part)));
+}
+
+/** 0 = no match. Brand/title hits outrank category-only hits; the full phrase outranks scattered words. */
+export function scoreSearch(product: Product, search: string): number {
+  const query = normalizeSearchText(search);
+  const tokens = words(query);
+  if (tokens.length === 0) return 1;
+
+  const brand = normalizeSearchText(getDisplayBrand(product) ?? "");
+  const titleWords = words(`${product.product_name} ${brand}`);
+  let score = 0;
+
+  for (const token of tokens) {
+    const terms = SEARCH_ALIASES[token] ?? [token];
+    const textHit = terms.some(
+      (term) => !term.startsWith("cat:") && termMatches(term, product, titleWords)
+    );
+    if (textHit) score += 10;
+    else if (terms.some((term) => termMatches(term, product, titleWords))) score += 3;
+    else return 0;
+  }
+
+  if (brand && words(brand).join(" ") === tokens.join(" ")) score += 100;
+  if (normalizeSearchText(product.product_name).includes(query)) score += 20;
+  return score;
 }
 
 let popularRankMap: Map<string, number> | null = null;
@@ -68,8 +118,19 @@ export function filterProducts(
   const min = filters.minPrice ? parseFloat(filters.minPrice) : null;
   const max = filters.maxPrice ? parseFloat(filters.maxPrice) : null;
 
+  const scores = new Map<string, number>();
+  const seenListings = new Set<string>();
+
   let result = products.filter((product) => {
-    if (search && !matchesSearch(product, search)) return false;
+    // One card per marketplace listing.
+    const listing = getListingKey(product);
+    if (seenListings.has(listing)) return false;
+
+    if (search) {
+      const score = scoreSearch(product, search);
+      if (score === 0) return false;
+      scores.set(product.id, score);
+    }
 
     if (filters.category && product.category_slug !== filters.category) {
       return false;
@@ -93,6 +154,7 @@ export function filterProducts(
       if (product.price === null || product.price > max) return false;
     }
 
+    seenListings.add(listing);
     return true;
   });
 
@@ -135,6 +197,11 @@ export function filterProducts(
       });
       break;
     default:
+      if (search) {
+        result = [...result].sort(
+          (a, b) => (scores.get(b.id) ?? 0) - (scores.get(a.id) ?? 0)
+        );
+      }
       break;
   }
 

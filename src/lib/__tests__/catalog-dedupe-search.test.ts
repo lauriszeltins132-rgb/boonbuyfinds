@@ -1,0 +1,89 @@
+import assert from "node:assert/strict";
+import { describe, it } from "node:test";
+import { getListingKey } from "../affiliate-source";
+import { defaultFilters, filterProducts } from "../filters";
+import { getAllProducts, getCanonicalProduct, getProductById } from "../products";
+import { getAllProductSlugs, getProductBySlug, getProductSlug } from "../slugs";
+import productRedirects from "../../data/product-redirects.json";
+
+const all = getAllProducts();
+const search = (q: string) => filterProducts(all, { ...defaultFilters, search: q });
+
+describe("canonical product per listing", () => {
+  it("every row of a listing resolves to one URL", () => {
+    const urls = new Map<string, Set<string>>();
+    for (const p of all) {
+      const key = getListingKey(p);
+      urls.set(key, (urls.get(key) ?? new Set()).add(getProductSlug(p)));
+    }
+    for (const set of urls.values()) assert.equal(set.size, 1);
+  });
+
+  it("sitemap slugs are unique and each one serves its own canonical row", () => {
+    const slugs = getAllProductSlugs();
+    assert.equal(new Set(slugs).size, slugs.length);
+    for (const slug of slugs) {
+      const product = getProductBySlug(slug);
+      assert.ok(product, slug);
+      assert.equal(getProductSlug(product), slug);
+    }
+  });
+
+  it("middleware redirect map matches canonical slugs (regenerate if this fails)", () => {
+    const map = productRedirects as Record<string, string>;
+    for (const p of all) {
+      const slug = getProductSlug(p);
+      if (slug.endsWith(`-${p.id}`)) assert.equal(map[p.id], undefined, p.id);
+      else assert.equal(map[p.id], slug, p.id);
+    }
+  });
+
+  it("keeps URLs Google already ranks (balenciaga-runner-108, prada-down-jacket-190)", () => {
+    for (const id of ["108", "190"]) {
+      const p = getProductById(id)!;
+      assert.equal(getCanonicalProduct(p).id, id);
+    }
+  });
+
+  it("flags conflicting duplicate prices instead of picking one", () => {
+    // Nike Slippers: rows 45 ($15.23) and 1052 ($38.31) share one Weidian listing.
+    for (const id of ["45", "1052"]) {
+      const p = getProductById(id)!;
+      assert.equal(p.price, null);
+      assert.equal(p.price_conflict, true);
+    }
+  });
+});
+
+describe("search relevance", () => {
+  it("returns no duplicate listings", () => {
+    const keys = search("nike").map(getListingKey);
+    assert.equal(new Set(keys).size, keys.length);
+  });
+
+  it("ranks exact brand matches first", () => {
+    for (const [q, brand] of [
+      ["nike", /nike/i],
+      ["moncler", /moncler/i],
+      ["ralph lauren", /ralph lauren/i],
+      ["asics", /asics/i],
+      ["jordan", /jordan/i],
+    ] as const) {
+      const top = search(q).slice(0, 10);
+      assert.ok(top.length > 0, q);
+      for (const p of top) assert.match(p.product_name, brand, `${q}: ${p.product_name}`);
+    }
+  });
+
+  it("aliases work", () => {
+    assert.ok(search("sneakers").length > 100, "sneakers → shoes category");
+    assert.ok(search("tnf").every((p) => /north face/i.test(p.product_name)));
+    assert.ok(search("tnf").length > 0);
+    assert.ok(search("rl").every((p) => /ralph lauren/i.test(p.product_name)));
+  });
+
+  it("category names no longer pollute word queries", () => {
+    assert.ok(search("hoodie").every((p) => /hoodie/i.test(p.product_name)));
+    assert.ok(search("bags").every((p) => /bag/i.test(p.product_name)));
+  });
+});

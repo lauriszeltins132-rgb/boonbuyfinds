@@ -148,7 +148,7 @@ export default function ProductCard({
               : "text-muted text-sm"
           } ${compact ? "text-sm" : "text-base sm:text-lg"}`}
         >
-          {formatProductPrice(product.price, currency)}
+          {formatProductPrice(product.price, currency, product.price_conflict)}
         </p>
 
         <div className="mt-auto flex flex-wrap items-center gap-1.5 pt-1.5">
