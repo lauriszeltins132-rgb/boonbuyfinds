@@ -547,7 +547,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
       {
         heading: "Why we focus on BoonBuy",
         paragraphs: [
-          "Our spreadsheet sources and affiliate links are optimized for BoonBuy. Every product page is tested to open the correct listing. That consistency is hard to replicate across multiple agents.",
+          "Our spreadsheet sources and affiliate links are optimized for BoonBuy. Every product page links straight to its BoonBuy listing. That consistency is hard to replicate across multiple agents.",
         ],
       },
       {

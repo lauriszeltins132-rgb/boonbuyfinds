@@ -49,7 +49,7 @@ export const GUEST_VS_MEMBER_ROWS = [
 export const BOONBUY_MEMBER_BENEFITS = [
   {
     title: "Direct links you can trust",
-    body: "Every buy button opens a tested BoonBuy product page — no broken spreadsheets or mystery sellers.",
+    body: "Every buy button opens the BoonBuy product page directly — no copying links out of spreadsheets.",
   },
   {
     title: "QC before you ship",

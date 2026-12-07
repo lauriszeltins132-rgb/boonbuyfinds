@@ -10,7 +10,7 @@ type CatalogHeroProps = {
 export default function CatalogHero({
   badge = "Curated catalog",
   title = SITE_NAME,
-  subtitle = "Every find verified. Every link tested. Built for people who actually buy.",
+  subtitle = "Every find searchable. Every link goes straight to BoonBuy. Built for people who actually buy.",
 }: CatalogHeroProps) {
   return (
     <section className="relative overflow-hidden px-4 pb-6 pt-10 sm:px-6 sm:pt-12">

@@ -4,7 +4,7 @@ import { REGISTER_MODAL_CTA_LABEL } from "@/lib/constants";
 
 const BENEFITS = [
   { title: "Unlock QC Photos", body: "Review warehouse photos before you ship." },
-  { title: "Unlock Direct Links", body: "Buy through tested BoonBuy product pages." },
+  { title: "Unlock Direct Links", body: "Open BoonBuy product pages directly." },
   { title: "Track Orders", body: "Follow your haul from buy to delivery." },
   { title: "Save Hauls", body: "Keep finds and orders in one account." },
 ] as const;

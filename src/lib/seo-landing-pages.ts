@@ -356,7 +356,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     keyFacts: [
       "Browse by brand, category, collections, and trending rails",
       "Product pages include images, pricing context, and QC signals where available",
-      "Outbound buy buttons open tested BoonBuy listings",
+      "Outbound buy buttons open the BoonBuy listing directly",
       "Updated as spreadsheet and catalog imports sync",
       "Use coupons and shipping guides before you consolidate a haul",
     ],
@@ -364,7 +364,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       {
         heading: "What makes BoonBuy Finds different",
         paragraphs: [
-          "Instead of scrolling a raw BoonBuy spreadsheet, you get product pages with images, categories, QC badges, and related picks. Every outbound buy button opens a tested BoonBuy listing.",
+          "Instead of scrolling a raw BoonBuy spreadsheet, you get product pages with images, categories, QC badges, and related picks. Every outbound buy button opens the BoonBuy listing directly — confirm stock and price there.",
           "The catalog covers sneakers, outerwear, hoodies, bags, accessories, and more — updated daily as new rows are added to the underlying dataset.",
         ],
         links: [
