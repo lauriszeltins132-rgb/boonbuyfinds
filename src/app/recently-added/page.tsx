@@ -15,7 +15,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: "Recently Added BoonBuy Finds",
   description:
-    "See the newest BoonBuy finds added today, this week, and this month. Fresh sneakers, streetwear, and accessories from the latest catalog sync.",
+    "See the newest BoonBuy finds from the latest catalog sync: sneakers, streetwear and accessories, newest first.",
   path: "/recently-added",
 });
 

@@ -1,18 +1,20 @@
 import productsData from "@/data/products.json";
+import { getListingKey } from "./affiliate-source";
 
 type CatalogRow = {
+  id: string;
+  affiliate_link: string;
   qc_link?: string | null;
 };
 
 const catalog = productsData as CatalogRow[];
+const hasQc = (row: CatalogRow) => typeof row.qc_link === "string" && row.qc_link.length > 0;
 
-/** Exact indexed row count from products.json (source of truth). */
-export const ACTUAL_CATALOG_COUNT = catalog.length;
+/** Unique marketplace listings in products.json — duplicate rows of one listing count once. */
+export const ACTUAL_CATALOG_COUNT = new Set(catalog.map(getListingKey)).size;
 
-/** Exact QC-linked row count from products.json. */
-export const ACTUAL_QC_COUNT = catalog.filter(
-  (product) => typeof product.qc_link === "string" && product.qc_link.length > 0
-).length;
+/** Unique listings with at least one QC reference. */
+export const ACTUAL_QC_COUNT = new Set(catalog.filter(hasQc).map(getListingKey)).size;
 
 export function formatCountLabel(n: number): string {
   return n.toLocaleString("en-US");
