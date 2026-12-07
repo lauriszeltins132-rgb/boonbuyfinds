@@ -47,7 +47,7 @@ export function getHomepageMetadataCopy() {
       72
     ),
     description: truncateMetaDescription(
-      `BoonBuy Finds (${META_SCALE} indexed finds) — search BoonBuy products, QC photo references, spreadsheet listings, coupons, and buying guides. Updated regularly.`
+      `BoonBuy Finds (${META_SCALE} indexed finds) — search BoonBuy products, QC photo references, spreadsheet listings, coupons, and buying guides, with direct BoonBuy links.`
     ),
   };
 }

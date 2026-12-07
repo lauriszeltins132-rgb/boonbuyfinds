@@ -14,7 +14,7 @@ export const ORGANIZATION_SCHEMA_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_SCHEMA_ID = `${SITE_URL}/#website`;
 
 export const TRUST_FOOTER_SIGNALS = [
-  "Updated regularly",
+  "Catalog sync date shown",
   `${PUBLIC_CATALOG_COUNT} indexed finds`,
   "Guides and buying resources",
   "Community support via Telegram",
