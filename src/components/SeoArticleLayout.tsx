@@ -361,7 +361,8 @@ export default function SeoArticleLayout({ page }: SeoArticleLayoutProps) {
                 </Link>
                 <a
                   href={BOONBUY_COUPON_URL}
-                  rel="noopener noreferrer"
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
                   className="inline-flex items-center rounded-full border border-border bg-surface px-5 py-2.5 text-sm font-bold text-foreground hover:border-accent"
                 >
                   Claim shipping coupon

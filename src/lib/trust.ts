@@ -1,4 +1,3 @@
-import { PUBLIC_CATALOG_COUNT } from "./catalog-count-public";
 import { CONTACT_EMAIL, SOCIAL_LINKS } from "./constants";
 import { SITE_URL } from "./site";
 
@@ -15,7 +14,7 @@ export const WEBSITE_SCHEMA_ID = `${SITE_URL}/#website`;
 
 export const TRUST_FOOTER_SIGNALS = [
   "Catalog sync date shown",
-  `${PUBLIC_CATALOG_COUNT} catalog listings`,
+  "Referral links disclosed",
   "Guides and buying resources",
   "Community support via Telegram",
 ] as const;

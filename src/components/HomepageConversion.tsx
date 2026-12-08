@@ -41,7 +41,7 @@ export default function HomepageConversion() {
           <a
             href={BOONBUY_SIGNUP_URL}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener noreferrer sponsored"
             className="mt-3 inline-block text-sm font-bold text-accent hover:underline"
           >
             Register on BoonBuy →
@@ -53,8 +53,8 @@ export default function HomepageConversion() {
             Direct links
           </p>
           <p className="mt-2 text-sm leading-relaxed text-muted">
-            Every buy button uses the stored Weidian or Taobao URL — no mystery
-            redirects.
+            Buy buttons open the listing&apos;s BoonBuy product page directly —
+            no redirect chains.
           </p>
           <Link
             href="/what-is-boonbuy-finds"

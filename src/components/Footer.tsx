@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BOONBUY_INVITE_CODE } from "@/lib/boonbuy-affiliate";
 import {
   CONTACT_EMAIL,
   REGISTER_CTA_LABEL,
@@ -240,8 +241,10 @@ export default function Footer() {
         <div className="mt-8 flex flex-col gap-4 border-t border-border/80 pt-8 text-xs leading-relaxed text-muted sm:flex-row sm:items-start sm:justify-between">
           <p className="max-w-2xl">
             BoonBuy Finds is an independent discovery catalog. We do not sell
-            products directly. Images and links are sourced from public
-            spreadsheets and affiliate programs. Always verify QC and seller
+            products and are not affiliated with BoonBuy. BoonBuy links carry
+            our invite code ({BOONBUY_INVITE_CODE}), so we may earn a referral reward when you
+            sign up or buy through them, at no extra cost to you. Images and
+            links come from public spreadsheets. Always verify QC and seller
             details before purchasing.{" "}
             <a
               href={SOCIAL_LINKS.telegram}
