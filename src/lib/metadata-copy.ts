@@ -1,3 +1,4 @@
+import { BOONBUY_SHIPPING_DISCOUNT_PERCENT } from "./boonbuy-affiliate";
 import { PUBLIC_CATALOG_COUNT } from "./catalog-count-public";
 
 
@@ -57,7 +58,7 @@ export function getBrandsHubMetadataCopy() {
       `Nike, Jordan, Adidas & More | BoonBuy Brand Directory`
     ),
     description: truncateMetaDescription(
-      `Browse the BoonBuy Finds catalog by brand — Nike, Jordan, Adidas, Louis Vuitton, Gucci and ${PUBLIC_CATALOG_COUNT} catalog listings. ${META_VALUE_STACK}.`
+      `Brand directory: Nike, Jordan, Adidas, Louis Vuitton, Gucci, Moncler and more, each with its own page of BoonBuy listings, QC photos where available and direct links.`
     ),
   };
 }
@@ -139,27 +140,9 @@ export function buildCategoryMetaDescription(
   );
 }
 
-const PREMIUM_BRAND_SLUGS = new Set([
-  "nike",
-  "jordan",
-  "adidas",
-  "gucci",
-  "louis-vuitton",
-  "moncler",
-  "balenciaga",
-  "prada",
-  "dior",
-  "chrome-hearts",
-  "stussy",
-]);
-
-export function buildBrandMetaTitle(name: string, slug: string): string {
-  if (PREMIUM_BRAND_SLUGS.has(slug)) {
-    return truncateMetaTitle(
-      `${name} QC Finds | QC Photos, Coupons & BoonBuy Links`
-    );
-  }
-  return truncateMetaTitle(`${name} BoonBuy Finds | QC Photos & Agent Discounts`);
+/** "{Brand} BoonBuy Finds" matches brand + agent searches; no "coupons" (we have no brand coupons). */
+export function buildBrandMetaTitle(name: string): string {
+  return truncateMetaTitle(`${name} BoonBuy Finds | QC Photos & Direct Links`);
 }
 
 export function buildBrandMetaDescription(
@@ -168,7 +151,7 @@ export function buildBrandMetaDescription(
   categoryLine: string
 ): string {
   return truncateMetaDescription(
-    `${count.toLocaleString()} ${name} finds — ${categoryLine}. ${META_VALUE_STACK}. ${META_AGENTS}.`
+    `${count.toLocaleString()} ${name} listings — ${categoryLine}. Direct BoonBuy links, QC photos where available, and the ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% new-user shipping coupon.`
   );
 }
 

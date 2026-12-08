@@ -27,7 +27,7 @@ import {
 import { isBrandIndexable } from "@/lib/brand-indexability";
 import { resolveCanonicalBrandSlug } from "@/lib/brand-normalization";
 import { getRelatedIndexableBrands } from "@/lib/seo-directories";
-import { getAllProducts, getCategories, getLatestProducts } from "@/lib/products";
+import { countListings, getAllProducts, getCategories, getLatestProducts } from "@/lib/products";
 import { getBrandPageRails } from "@/lib/brand-page-rails";
 import { getBrandSeo } from "@/lib/seo-content";
 import { getBrandCollectionHref } from "@/lib/brand-collections";
@@ -57,7 +57,11 @@ export async function generateMetadata({
   const brand = getBrandBySlug(getAllProducts(), canonicalSlug);
   if (!brand) return {};
 
-  const copy = getBrandSeo(canonicalSlug, brand.name, brand.count);
+  const copy = getBrandSeo(
+    canonicalSlug,
+    brand.name,
+    countListings(getProductsByBrandSlug(getAllProducts(), canonicalSlug))
+  );
   const indexable = isBrandIndexable(brand);
   return {
     ...buildPageMetadata({
@@ -95,7 +99,8 @@ export default async function BrandLandingPage({ params }: BrandPageProps) {
   const priced = products
     .map((product) => product.price)
     .filter((price): price is number => typeof price === "number" && price > 0);
-  const copy = getBrandSeo(canonicalSlug, brand.name, brand.count, {
+  const listingCount = rails.stats.totalIndexed;
+  const copy = getBrandSeo(canonicalSlug, brand.name, listingCount, {
     qcCount,
     topCategories: rails.relatedCategories.slice(0, 3).map((c) => c.name),
     priceMin: priced.length ? Math.min(...priced) : null,
@@ -140,11 +145,11 @@ export default async function BrandLandingPage({ params }: BrandPageProps) {
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent">
             Brand finds
           </p>
-          <h1 className="mt-3 text-3xl font-black sm:text-4xl">{copy.title}</h1>
+          <h1 className="mt-3 text-3xl font-black sm:text-4xl">{brand.name} BoonBuy Finds</h1>
           <p className="mt-2 text-sm text-muted">
-            {brand.count.toLocaleString()} {brand.name} finds
+            {listingCount.toLocaleString()} {brand.name} listings
             {rails.stats.qcCount > 0
-              ? ` · ${rails.stats.qcCount.toLocaleString()} with QC (${Math.round((rails.stats.qcCount / Math.max(brand.count, 1)) * 100)}%)`
+              ? ` · ${rails.stats.qcCount.toLocaleString()} with QC (${rails.stats.qcPercent}%)`
               : ""}
             {rails.stats.medianPrice != null
               ? ` · median ~$${Math.round(rails.stats.medianPrice)}`

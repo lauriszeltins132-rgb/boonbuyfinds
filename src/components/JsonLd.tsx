@@ -9,8 +9,6 @@ import {
   SITE_ALTERNATE_NAMES,
   SITE_ENTITY_DESCRIPTION,
 } from "@/lib/brand-entity";
-import { getCategories } from "@/lib/products";
-import { getActualCatalogCount } from "@/lib/catalog-count";
 import {
   CONTENT_TEAM_DESCRIPTION,
   CONTENT_TEAM_NAME,
@@ -21,7 +19,6 @@ import { SITE_URL } from "@/lib/site";
 import SchemaScript from "@/components/SchemaScript";
 
 export default function JsonLd() {
-  const categories = getCategories();
 
   const graph = [
     {
@@ -78,17 +75,6 @@ export default function JsonLd() {
         },
         "query-input": "required name=search_term_string",
       },
-    },
-    {
-      "@type": "ItemList",
-      name: `${SITE_NAME} catalog`,
-      numberOfItems: getActualCatalogCount(),
-      itemListElement: categories.slice(0, 12).map((category, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        url: `${SITE_URL}${category.href}`,
-        name: category.name,
-      })),
     },
   ];
 

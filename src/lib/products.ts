@@ -89,6 +89,11 @@ export function getCanonicalProduct(product: Product): Product {
   return (id && productsById.get(id)) || product;
 }
 
+/** Distinct listings among these rows (duplicate sheet rows count once). */
+export function countListings(items: Product[]): number {
+  return items.filter((product) => getCanonicalProduct(product).id === product.id).length;
+}
+
 /** Catalog listings — excludes poor-quality or missing images. */
 const catalogProducts = normalizedProducts.filter((product) => {
   if (!product.image) return false;

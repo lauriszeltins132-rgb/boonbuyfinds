@@ -477,7 +477,7 @@ export function getBrandSeo(
 ): LandingCopy {
   const categoryLine =
     BRAND_CATEGORY_LINES[slug] ?? "sneakers, hoodies, jackets and accessories";
-  const title = buildBrandMetaTitle(name, slug);
+  const title = buildBrandMetaTitle(name);
   const description = buildBrandMetaDescription(name, count, categoryLine);
 
   return {
