@@ -7,6 +7,7 @@ import {
   HERO_LANDING_SUBTITLE,
   HERO_LANDING_TITLE,
 } from "@/lib/boonbuy-seo-hub";
+import { getCardCdnSrc } from "@/lib/product-image-cdn";
 import { getDisplayBrand, getDisplayProductName } from "@/lib/product-validation";
 import { getSearchIndex } from "@/lib/search-suggestions";
 import { getProductHref } from "@/lib/slugs";
@@ -26,7 +27,7 @@ function HeroTile({ product, index }: { product: Product; index: number }) {
     >
       <div className="relative aspect-square bg-tile">
         <Image
-          src={product.image}
+          src={getCardCdnSrc(product.image) ?? product.image}
           alt={brand ? `${brand} ${name}` : name}
           fill
           sizes="220px"
