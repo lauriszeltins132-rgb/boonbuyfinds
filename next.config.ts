@@ -324,6 +324,8 @@ const nextConfig: NextConfig = {
       { source: "/boonbuy-invitation-code", destination: "/boonbuy-invite-code", permanent: true },
       { source: "/boonbuy-voucher", destination: "/boonbuy-coupons", permanent: true },
       { source: "/boonbuy-referral-code", destination: "/boonbuy-invite-code", permanent: true },
+      { source: "/boonbuy-signup-code", destination: "/boonbuy-invite-code", permanent: true },
+      { source: "/boonbuy-sign-up-code", destination: "/boonbuy-invite-code", permanent: true },
 
       // Authority-hub cluster consolidation (one canon per intent).
       { source: "/best-boonbuy-spreadsheet", destination: "/boonbuy-spreadsheet", permanent: true },

@@ -22,6 +22,7 @@ const PAGES = [
 
 const SITEMAP_REQUIRED = PAGES;
 const SITEMAP_FORBIDDEN = [
+  "/boonbuy-signup-code",
   "/boonbuy-referral-code",
   "/boonbuy-invite",
   "/boonbuy-invitation",
@@ -38,6 +39,7 @@ const SITEMAP_FORBIDDEN = [
 ];
 
 const INVITE_REDIRECTS = [
+  "/boonbuy-signup-code",
   "/boonbuy-referral-code",
   "/boonbuy-invite",
   "/boonbuy-invitation",
