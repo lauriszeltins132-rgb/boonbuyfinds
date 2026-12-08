@@ -189,3 +189,17 @@ describe("homepage hero pool", () => {
     assert.notDeepEqual(getHeroPicks(day).map((p) => p.id), getHeroPicks(new Date("2027-01-02T12:00:00Z")).map((p) => p.id));
   });
 });
+
+describe("pasted product link lookup", () => {
+  it("finds the catalog listing from a raw Weidian URL and returns a JOINUP BoonBuy link", async () => {
+    const { GET } = await import("../../app/api/products/by-link/route");
+    const p = getProductById("1053")!;
+    const itemId = p.affiliate_link.match(/weidian\/(\d+)/)![1];
+    const res = await GET(new Request(`https://x/api?url=${encodeURIComponent(`https://weidian.com/item.html?itemID=${itemId}&spider=1`)}`));
+    const body = await res.json();
+    assert.equal(body.boonbuyUrl, `https://boonbuy.com/product/weidian/${itemId}?inviteCode=JOINUP`);
+    assert.equal(body.listing.href, `/find/${getProductSlug(getCanonicalProduct(p))}`);
+    const bad = await GET(new Request("https://x/api?url=https%3A%2F%2Fexample.com"));
+    assert.equal(bad.status, 400);
+  });
+});

@@ -4,7 +4,8 @@ import Link from "next/link";
 import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { POPULAR_SEARCHES } from "@/lib/constants";
-import { trackSearchChipClick, trackSearchSubmit } from "@/lib/analytics-events";
+import { trackConversion, trackSearchChipClick, trackSearchSubmit } from "@/lib/analytics-events";
+import { toBoonBuyLink } from "@/lib/catalog-import";
 import { scrollToCatalogResults } from "@/lib/scroll-to-catalog";
 import type { SearchSuggestion } from "@/lib/search-suggestions-client";
 
@@ -102,6 +103,23 @@ export default function HeroSearch({ searchIndex }: HeroSearchProps) {
   const rootRef = useRef<HTMLDivElement>(null);
 
   const groups = useMemo(() => filterSuggestions(searchIndex, query), [searchIndex, query]);
+  // Pasted Weidian / Taobao / 1688 / BoonBuy link → BoonBuy link + our listing, if catalogued.
+  const pastedLink = useMemo(() => toBoonBuyLink(query.trim()), [query]);
+  const [linkResult, setLinkResult] = useState<{
+    boonbuyUrl: string;
+    listing: { href: string; name: string; hasQc: boolean } | null;
+  } | null>(null);
+
+  useEffect(() => {
+    setLinkResult(null);
+    if (!pastedLink) return;
+    const controller = new AbortController();
+    fetch(`/api/products/by-link?url=${encodeURIComponent(query.trim())}`, { signal: controller.signal })
+      .then((response) => (response.ok ? response.json() : null))
+      .then((data) => data && setLinkResult(data))
+      .catch(() => {});
+    return () => controller.abort();
+  }, [pastedLink, query]);
 
   useEffect(() => {
     function onClickOutside(event: MouseEvent) {
@@ -128,6 +146,11 @@ export default function HeroSearch({ searchIndex }: HeroSearchProps) {
     setOpen(false);
     if (!trimmed) {
       pushCatalogSearch("");
+      return;
+    }
+    if (pastedLink) {
+      setOpen(true);
+      if (linkResult?.listing) router.push(linkResult.listing.href);
       return;
     }
     trackSearchSubmit(trimmed, "hero_search");
@@ -162,7 +185,7 @@ export default function HeroSearch({ searchIndex }: HeroSearchProps) {
                 setOpen(true);
               }}
               onFocus={() => setOpen(true)}
-              placeholder="Search Nike, Moncler, Jordan, bags, jackets..."
+              placeholder="Search Nike, Moncler, bags… or paste a Weidian/Taobao link"
               className="hero-search__input"
               autoComplete="off"
               aria-expanded={open}
@@ -175,7 +198,37 @@ export default function HeroSearch({ searchIndex }: HeroSearchProps) {
         </div>
       </form>
 
-      {open && groups.length > 0 ? (
+      {open && pastedLink ? (
+        <div
+          id="hero-search-suggestions"
+          className="absolute left-0 right-0 top-[calc(100%+8px)] z-50 rounded-2xl border border-border bg-surface p-4 text-left shadow-xl"
+        >
+          <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-muted">Product link</p>
+          {linkResult?.listing ? (
+            <Link
+              href={linkResult.listing.href}
+              className="mt-2 block text-sm font-bold text-foreground hover:text-accent"
+            >
+              In our catalog: {linkResult.listing.name}
+              {linkResult.listing.hasQc ? " · QC photos" : ""} →
+            </Link>
+          ) : (
+            <p className="mt-2 text-sm text-muted">
+              {linkResult ? "Not in our catalog yet." : "Checking our catalog…"}
+            </p>
+          )}
+          <a
+            href={pastedLink}
+            target="_blank"
+            rel="noopener noreferrer sponsored"
+            onClick={() => trackConversion("buy_click", { location: "hero_link_paste", cta_location: "hero_link_paste" })}
+            className="mt-3 inline-flex rounded-full bg-accent px-4 py-2 text-sm font-bold text-white hover:bg-accent-hover"
+          >
+            Open on BoonBuy
+          </a>
+          <p className="mt-2 text-[11px] text-muted">Opens the same item on BoonBuy with our invite code.</p>
+        </div>
+      ) : open && groups.length > 0 ? (
         <div
           id="hero-search-suggestions"
           className="absolute left-0 right-0 top-[calc(100%+8px)] z-50 max-h-[min(70vh,420px)] overflow-y-auto rounded-2xl border border-border bg-surface shadow-xl"
