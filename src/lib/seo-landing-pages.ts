@@ -56,7 +56,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/boonbuy-spreadsheet",
     title: `BoonBuy Spreadsheet ${SEO_YEAR} | Searchable Finds Catalog`,
     metaDescription:
-      `Browse the BoonBuy spreadsheet alternative — searchable QC finds, direct BoonBuy links, 40% shipping coupons, brands, and daily updates for ${SEO_YEAR}.`,
+      `Browse the BoonBuy spreadsheet alternative — searchable QC finds, direct BoonBuy links, 40% shipping coupons, brands, and a dated catalog for ${SEO_YEAR}.`,
     badge: "BoonBuy spreadsheet",
     h1: "BoonBuy Spreadsheet",
     intro:
@@ -366,7 +366,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         heading: "What makes BoonBuy Finds different",
         paragraphs: [
           "Instead of scrolling a raw BoonBuy spreadsheet, you get product pages with images, categories, QC badges, and related picks. Every outbound buy button opens the BoonBuy listing directly — confirm stock and price there.",
-          "The catalog covers sneakers, outerwear, hoodies, bags, accessories, and more — updated daily as new rows are added to the underlying dataset.",
+          "The catalog covers sneakers, outerwear, hoodies, bags, accessories, and more — new rows appear when the dataset syncs, and the sync date is shown.",
         ],
         links: [
           { href: "/brands", label: "All brands" },
@@ -800,7 +800,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     badge: "Best finds",
     h1: "Best BoonBuy finds",
     intro:
-      "The strongest picks from the BoonBuy Finds catalog — combining photos, QC availability, direct buy links, and community engagement. Updated with daily catalog sync.",
+      "The strongest picks from the BoonBuy Finds catalog — combining photos, QC availability, direct buy links, and community engagement. The catalog sync date is shown.",
     sections: [
       {
         heading: "How we pick best finds",
@@ -1223,11 +1223,11 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/trending-boonbuy-finds",
     title: "Trending BoonBuy Finds",
     metaDescription:
-      "Trending BoonBuy finds today — hottest sneakers, jackets, hoodies, and streetwear with direct links, updated daily.",
+      "Trending BoonBuy finds today — hottest sneakers, jackets, hoodies, and streetwear with direct links.",
     badge: "Trending",
     h1: "Trending BoonBuy finds",
     intro:
-      "What is hot right now across the BoonBuy Finds catalog — ranked from trending sheet imports, engagement signals, and daily catalog sync.",
+      "What is hot right now across the BoonBuy Finds catalog — ranked from trending sheet imports, and engagement signals.",
     sections: [
       {
         heading: "How trending works",
@@ -1243,7 +1243,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     faqs: [
       {
         question: "How often does trending update?",
-        answer: "The grid refreshes with daily catalog sync and engagement-weighted rotation.",
+        answer: "The grid refreshes when the catalog syncs, with engagement-weighted rotation.",
       },
     ],
     relatedLinks: [

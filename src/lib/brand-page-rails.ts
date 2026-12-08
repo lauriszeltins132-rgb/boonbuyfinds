@@ -7,7 +7,7 @@ import {
 } from "./brand-collections";
 import { filterFeaturedEligible } from "./product-media";
 import { hasExactPrice } from "./pricing";
-import { getAllProducts, getTrendingProducts, getCategories } from "./products";
+import { getAllProducts, getCanonicalProduct, getTrendingProducts, getCategories } from "./products";
 import type { Product } from "./types";
 
 import type { CategoryInfo } from "./types";
@@ -111,8 +111,10 @@ export function getBrandPageRails(
     });
   }
 
-  const qcCount = products.filter((p) => Boolean(p.qc_link)).length;
-  const priced = products
+  // Stats count listings, not duplicate sheet rows (same basis as the public catalog count).
+  const listings = products.filter((p) => getCanonicalProduct(p).id === p.id);
+  const qcCount = listings.filter((p) => Boolean(p.qc_link)).length;
+  const priced = listings
     .map((p) => p.price)
     .filter((price): price is number => hasExactPrice(price))
     .sort((a, b) => a - b);
@@ -123,7 +125,7 @@ export function getBrandPageRails(
         ? (priced[priced.length / 2 - 1] + priced[priced.length / 2]) / 2
         : priced[Math.floor(priced.length / 2)];
   const qcPercent =
-    products.length > 0 ? Math.round((qcCount / products.length) * 100) : 0;
+    listings.length > 0 ? Math.round((qcCount / listings.length) * 100) : 0;
 
   return {
     topProducts,
@@ -135,7 +137,7 @@ export function getBrandPageRails(
     relatedCategories,
     bestOfLinks,
     stats: {
-      totalIndexed: products.length,
+      totalIndexed: listings.length,
       topCount: topProducts.length,
       trendingCount: trendingProducts.length,
       recentlyAddedCount: recentlyAdded.length,

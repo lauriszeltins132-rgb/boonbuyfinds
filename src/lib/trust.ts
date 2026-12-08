@@ -15,7 +15,7 @@ export const WEBSITE_SCHEMA_ID = `${SITE_URL}/#website`;
 
 export const TRUST_FOOTER_SIGNALS = [
   "Catalog sync date shown",
-  `${PUBLIC_CATALOG_COUNT} indexed finds`,
+  `${PUBLIC_CATALOG_COUNT} catalog listings`,
   "Guides and buying resources",
   "Community support via Telegram",
 ] as const;

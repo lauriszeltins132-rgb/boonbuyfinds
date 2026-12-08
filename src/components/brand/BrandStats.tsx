@@ -32,7 +32,7 @@ export default function BrandStats({ brandName, rails }: BrandStatsProps) {
     <section className="px-4 pb-4 sm:px-6">
       <div className="mx-auto max-w-7xl">
         <p className="text-sm font-semibold text-foreground">
-          {stats.totalIndexed.toLocaleString()} {brandName} finds indexed
+          {stats.totalIndexed.toLocaleString()} {brandName} catalog listings
           {stats.qcCount > 0
             ? ` · ${stats.qcCount.toLocaleString()} with QC (${stats.qcPercent}%)`
             : ""}

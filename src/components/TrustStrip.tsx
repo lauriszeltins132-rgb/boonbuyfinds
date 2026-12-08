@@ -2,7 +2,7 @@ import { PUBLIC_CATALOG_COUNT, PUBLIC_QC_COUNT } from "@/lib/catalog-count-publi
 import { getDatasetSyncedAt } from "@/lib/catalog-meta";
 
 const SIGNALS = [
-  { key: "finds", label: "indexed finds" },
+  { key: "finds", label: "catalog listings" },
   { key: "qc", label: "with QC references" },
   { key: "updates", label: "Last catalog sync" },
   { key: "community", label: "Active Telegram community" },

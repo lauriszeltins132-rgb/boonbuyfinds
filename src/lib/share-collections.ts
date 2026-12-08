@@ -201,7 +201,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
     badge: "Collection",
     h1: "Best BoonBuy finds 2026",
     intro:
-      "A shareable snapshot of standout catalog picks for 2026. Updated with daily catalog sync.",
+      "A shareable snapshot of standout catalog picks for 2026. The catalog sync date is shown.",
     getProducts: () => getEditorsPicks(96),
     relatedLinks: [
       { href: "/top-boonbuy-finds-this-month", label: "This month" },
@@ -215,7 +215,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
   "boonbuy-spreadsheet-alternative": wrap("boonbuy-spreadsheet-alternative", {
     title: "Best BoonBuy Spreadsheet Alternative",
     metaDescription:
-      "BoonBuy Finds is a searchable alternative to raw BoonBuy spreadsheets — browse indexed finds with photos, filters, and QC links.",
+      "BoonBuy Finds is a searchable alternative to raw BoonBuy spreadsheets — browse catalog listings with photos, filters, and QC links.",
     badge: "Collection",
     h1: "BoonBuy spreadsheet alternative",
     intro:

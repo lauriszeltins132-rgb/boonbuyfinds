@@ -8,7 +8,7 @@ export function getCollectionFaqs(
     {
       question: `What are the best ${name || title} on BoonBuy?`,
       answer:
-        "This collection ranks catalog picks by photos, QC availability, engagement, and direct BoonBuy links. Products rotate with daily catalog sync.",
+        "This collection ranks catalog picks by photos, QC availability, engagement, and direct BoonBuy links. Products rotate when the catalog syncs.",
     },
     {
       question: "How often is this collection updated?",

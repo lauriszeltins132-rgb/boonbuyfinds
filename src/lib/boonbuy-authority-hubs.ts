@@ -58,9 +58,9 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "boonbuy clothing spreadsheet",
         "boonbuy shoes spreadsheet",
       ],
-      directAnswer: `The BoonBuy spreadsheet on BoonBuy Finds is a live searchable catalog of ${stats.findCountLabel} indexed finds with photos, QC references (${stats.qcCountLabel}), brand/category filters, and direct BoonBuy buy links — updated ${stats.lastUpdatedLabel}.`,
+      directAnswer: `The BoonBuy spreadsheet on BoonBuy Finds is a live searchable catalog of ${stats.findCountLabel} catalog listings with photos, QC references (${stats.qcCountLabel}), brand/category filters, and direct BoonBuy buy links — updated ${stats.lastUpdatedLabel}.`,
       keyFacts: [
-        `${stats.findCountLabel} active indexed finds (not a marketing estimate)`,
+        `${stats.findCountLabel} catalog listings (counted from the catalog, not an estimate)`,
         `${stats.qcCountLabel} finds with QC reference links`,
         `${stats.brandCountLabel} indexable brands · ${stats.categoryCountLabel} categories`,
         `Catalog last synced ${stats.syncTimestamp}`,
@@ -285,7 +285,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       title: `BoonBuy QC Photos ${SEO_YEAR} | Find QC Before You Buy`,
       metaDescription: `BoonBuy QC hub — ${stats.qcCountLabel} QC-linked finds (${stats.qcPercent}% coverage), brand QC coverage, newest QC finds, and how warehouse QC works before shipping.`,
       h1: `BoonBuy QC Photos ${SEO_YEAR}`,
-      intro: `Find QC-linked BoonBuy products fast — ${stats.qcCountLabel} catalog listings with QC references (${stats.qcPercent}% of indexed finds), then still request warehouse QC on BoonBuy for your exact order.`,
+      intro: `Find QC-linked BoonBuy products fast — ${stats.qcCountLabel} catalog listings with QC references (${stats.qcPercent}% of catalog listings), then still request warehouse QC on BoonBuy for your exact order.`,
       keywords: [
         "boonbuy qc",
         "boonbuy qc photos",
@@ -606,7 +606,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       title: `BoonBuy Finds ${SEO_YEAR} | Products, Links & QC Photos`,
       metaDescription: `Browse BoonBuy finds — ${stats.findCountLabel} indexed products, ${stats.qcCountLabel} QC references, brands, categories, trending/latest rails, and direct BoonBuy checkout links. Updated ${stats.lastUpdatedLabel}.`,
       h1: `BoonBuy Finds ${SEO_YEAR}`,
-      intro: `Live BoonBuy product discovery — ${stats.findCountLabel} indexed finds, ${stats.qcCountLabel} QC references, updated ${stats.lastUpdatedLabel}. Search first; the guide content is below.`,
+      intro: `Live BoonBuy product discovery — ${stats.findCountLabel} catalog listings, ${stats.qcCountLabel} QC references, updated ${stats.lastUpdatedLabel}. Search first; the guide content is below.`,
       keywords: [
         "boonbuy finds",
         "best boonbuy finds",
@@ -624,7 +624,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "boonbuy reps",
         `boonbuy finds ${SEO_YEAR}`,
       ],
-      directAnswer: `BoonBuy Finds is the searchable discovery catalog for BoonBuy shoppers — ${stats.findCountLabel} indexed finds, ${stats.qcCountLabel} QC-linked rows, brand/category directories, and direct checkout links. Updated ${stats.lastUpdatedLabel}.`,
+      directAnswer: `BoonBuy Finds is the searchable discovery catalog for BoonBuy shoppers — ${stats.findCountLabel} catalog listings, ${stats.qcCountLabel} QC-linked rows, brand/category directories, and direct checkout links. Updated ${stats.lastUpdatedLabel}.`,
       keyFacts: [
         `${stats.findCountLabel} active finds`,
         `${stats.brandCountLabel} indexable brands · ${stats.categoryCountLabel} categories`,

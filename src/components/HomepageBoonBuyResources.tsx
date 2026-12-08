@@ -29,7 +29,7 @@ const RESOURCES = [
   {
     href: "/best-boonbuy-finds",
     label: "Best BoonBuy Finds",
-    description: "Editor picks updated daily",
+    description: "Editor picks from the catalog",
   },
   {
     href: "/boonbuy-weidian",

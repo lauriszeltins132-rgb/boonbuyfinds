@@ -82,11 +82,11 @@ export default function BrandsPage() {
             <Link href="/" className="font-semibold text-accent hover:underline">
               BoonBuy Finds homepage catalog
             </Link>{" "}
-            by label — same indexed finds, organized for brand-specific browsing.
+            by label — same catalog listings, organized for brand-specific browsing.
           </p>
           <p className="mt-3 text-sm text-muted">
             {stats.totalBrands.toLocaleString()} indexable brands ·{" "}
-            {stats.totalProducts.toLocaleString()} finds indexed · Updated daily
+            {stats.totalProducts.toLocaleString()} catalog listings
           </p>
           <div className="mt-4 flex flex-wrap gap-2">
             <Link

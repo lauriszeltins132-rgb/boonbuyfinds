@@ -47,7 +47,7 @@ export const PROMO_BANNER_PROMO = "/banners/boonbuy-finds-promo.webp";
 export const PROMO_BANNER_MODAL = "/banners/boonbuy-finds-modal.webp";
 export const PROMO_BANNER_OG = "/banners/boonbuy-finds-og.jpg";
 export const PROMO_BANNER_ALT =
-  "BoonBuy Finds — Real finds. Real quality. Curated fashion, verified quality, updated daily.";
+  "BoonBuy Finds — Real finds. Real quality. Curated fashion, verified quality.";
 
 export const PROMO_OG_IMAGE_URL = `https://boonbuyfinds.net${PROMO_BANNER_OG}`;
 

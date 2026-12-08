@@ -45,7 +45,7 @@ export default function CollectionsHubPage() {
           <h1 className="mt-3 text-3xl font-black sm:text-4xl">BoonBuy find collections</h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-muted">
             Curated, shareable lists of BoonBuy finds — organized by brand, category, QC status,
-            budget, and trending momentum. Updated with daily catalog sync.
+            budget, and trending momentum. The catalog sync date is shown.
           </p>
 
           <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

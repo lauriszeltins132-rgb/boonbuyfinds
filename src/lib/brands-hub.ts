@@ -1,7 +1,7 @@
 import type { BrandInfo } from "./brands";
 import { extractBrand, getBrandsFromProducts } from "./brands";
 import { getIndexableBrands } from "./brand-indexability";
-import { getAllProducts } from "./products";
+import { getAllProducts, getCanonicalProduct } from "./products";
 import { SITE_URL } from "./site";
 
 const LUXURY_SLUGS = new Set([
@@ -207,7 +207,7 @@ export const BRANDS_HUB_SEO_SECTIONS = [
     heading: "Brand pages, collections, and guides",
     paragraphs: [
       "Beyond individual brand hubs, BoonBuy Finds groups related picks into shareable collections — best Nike finds, Moncler jackets under budget, QC-approved sneakers, and seasonal roundups. Collections complement brand pages when you want a curated shortlist instead of scrolling the full catalog.",
-      "New to agent shopping? Read our beginner guide to BoonBuy for registration, warehouse QC, shipping lines, and customs basics. Return to the BoonBuy Finds homepage for the full catalog, or use this directory when you need a brand-specific filter on the same indexed finds.",
+      "New to agent shopping? Read our beginner guide to BoonBuy for registration, warehouse QC, shipping lines, and customs basics. Return to the BoonBuy Finds homepage for the full catalog, or use this directory when you need a brand-specific filter on the same catalog listings.",
     ],
   },
 ] as const;
@@ -216,7 +216,7 @@ export function getBrandsHubStats() {
   const brands = getIndexableBrands(getBrandsFromProducts(getAllProducts()));
   return {
     totalBrands: brands.length,
-    totalProducts: getAllProducts().length,
+    totalProducts: getAllProducts().filter((p) => getCanonicalProduct(p).id === p.id).length,
     topBrand: brands[0]?.name ?? "Nike",
   };
 }

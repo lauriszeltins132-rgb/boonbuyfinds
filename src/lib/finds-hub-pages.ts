@@ -125,7 +125,7 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
     path: "/latest-finds",
     title: "Latest BoonBuy Finds",
     metaDescription:
-      "Latest BoonBuy finds updated daily — newest sneakers, streetwear, and accessories with QC photos and direct BoonBuy links.",
+      "Latest BoonBuy finds — newest sneakers, streetwear, and accessories with QC photos and direct BoonBuy links.",
     badge: "Fresh drops",
     h1: "Latest finds",
     intro:
@@ -134,11 +134,11 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
       "Latest finds are the newest BoonBuy catalog products, sorted by recency, with photos, pricing context, and direct checkout links.",
     keyFacts: [
       "Sorted newest-first from the live catalog sync",
-      "Updated daily as spreadsheet and import pipelines refresh",
+      "Catalog sync date shown on the page",
       "Pair with coupons before you consolidate a haul",
       "Use QC guides before approving warehouse photos",
     ],
-    freshnessLabel: "Updated daily",
+    freshnessLabel: "Catalog sync date shown",
     dateInMeta: true,
     getProducts: () =>
       filterFeaturedEligible(priced(getLatestProducts())).slice(0, 96),
@@ -424,7 +424,7 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
       "QC references help shortlist; warehouse QC covers your order",
       "Use Best rep finds when you want a tighter shortlist",
     ],
-    freshnessLabel: "Updated daily",
+    freshnessLabel: "Catalog sync date shown",
     getProducts: () =>
       filterFeaturedEligible(
         priced([...getTrendingProducts(), ...getEditorsPicks(48)])
@@ -471,7 +471,7 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
       "Still request warehouse QC on anything you ship",
       "Coupons and shipping guides lower total haul cost",
     ],
-    freshnessLabel: "Updated daily",
+    freshnessLabel: "Catalog sync date shown",
     getProducts: () => {
       const editors = getEditorsPicks(48);
       const saved = getMostSavedPicks(48);

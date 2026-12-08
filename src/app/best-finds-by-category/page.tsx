@@ -56,7 +56,7 @@ export default function BestFindsByCategoryPage() {
             >
               <h2 className="text-lg font-black">{category.name}</h2>
               <p className="mt-1 text-sm text-muted">
-                {category.count.toLocaleString()} finds indexed
+                {category.count.toLocaleString()} listings
               </p>
             </Link>
           ))}

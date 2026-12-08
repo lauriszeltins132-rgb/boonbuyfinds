@@ -61,7 +61,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-finds",
     title: "Best BoonBuy Finds",
     metaDescription:
-      "Discover the best BoonBuy finds including sneakers, hoodies, jackets, bags and QC-approved products — updated daily from the catalog.",
+      "Discover the best BoonBuy finds including sneakers, hoodies, jackets, bags and QC-approved products from the catalog.",
     badge: "Best of",
     h1: "Best BoonBuy finds",
     intro:
@@ -170,7 +170,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-under-30",
     title: "Best BoonBuy Finds Under $30",
     metaDescription:
-      "Best BoonBuy finds under $30 including sneakers, hoodies, jackets and accessories — updated daily.",
+      "Best BoonBuy finds under $30 including sneakers, hoodies, jackets and accessories from the catalog.",
     badge: "Under $30",
     h1: "Best finds under $30",
     intro:
@@ -242,7 +242,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     badge: "Sneakers",
     h1: "Best sneakers",
     intro:
-      "Top sneaker finds from the BoonBuy catalog — Dunks, Jordans, Campus styles, and runners with daily updates.",
+      "Top sneaker finds from the BoonBuy catalog — Dunks, Jordans, Campus styles, and runners.",
     getProducts: () => byCategory("shoes"),
     relatedBrandSlugs: ["nike", "jordan", "adidas", "new-balance", "asics"],
     relatedCategorySlugs: ["shoes"],

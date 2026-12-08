@@ -24,7 +24,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
     category: "brand",
     title: "BoonBuy Spreadsheet 2026 | Searchable Finds Catalog",
     metaDescription:
-      "BoonBuy spreadsheet 2026 — searchable QC finds, direct agent links, and daily catalog updates. The mobile-friendly alternative to scrolling raw Google Sheets.",
+      "BoonBuy spreadsheet 2026 — searchable QC finds, direct agent links, and catalog sync dates. The mobile-friendly alternative to scrolling raw Google Sheets.",
     badge: "Spreadsheet 2026",
     h1: "BoonBuy spreadsheet 2026",
     intro:

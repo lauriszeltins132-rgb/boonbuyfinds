@@ -77,7 +77,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     type: "collection",
     title: "Best Nike BoonBuy Finds",
     description:
-      "Best Nike finds on BoonBuy Finds — Dunks, Air Max, Travis Scott and more with QC references, direct agent links, and daily catalog updates.",
+      "Best Nike finds on BoonBuy Finds — Dunks, Air Max, Travis Scott and more with QC references, direct agent links, and catalog sync dates.",
     h1: "Best Nike finds",
     intro:
       "Nike leads search volume on BoonBuy Finds. This page surfaces the strongest Nike listings in the catalog — ranked for photos, QC availability, and direct buy links — not a random dump of every row in a spreadsheet.",
@@ -362,7 +362,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     type: "spreadsheet",
     title: "MuleBuy Spreadsheet Finds",
     description:
-      "Browse spreadsheet-style finds and open them on MuleBuy or BoonBuy — QC photos, direct links, and daily catalog updates.",
+      "Browse spreadsheet-style finds and open them on MuleBuy or BoonBuy — QC photos, direct links, and catalog sync dates.",
     h1: "MuleBuy spreadsheet finds",
     intro:
       "MuleBuy shoppers often start from community spreadsheets. BoonBuy Finds indexes the same product universe with photos, QC references, and direct BoonBuy checkout links.",

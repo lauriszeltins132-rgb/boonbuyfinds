@@ -46,7 +46,7 @@ export function getHomepageMetadataCopy() {
       72
     ),
     description: truncateMetaDescription(
-      `BoonBuy Finds (${PUBLIC_CATALOG_COUNT} indexed finds) — search BoonBuy products, QC photo references, spreadsheet listings, coupons, and buying guides, with direct BoonBuy links.`
+      `BoonBuy Finds (${PUBLIC_CATALOG_COUNT} catalog listings) — search BoonBuy products, QC photo references, spreadsheet listings, coupons, and buying guides, with direct BoonBuy links.`
     ),
   };
 }
@@ -57,7 +57,7 @@ export function getBrandsHubMetadataCopy() {
       `Nike, Jordan, Adidas & More | BoonBuy Brand Directory`
     ),
     description: truncateMetaDescription(
-      `Browse the BoonBuy Finds catalog by brand — Nike, Jordan, Adidas, Louis Vuitton, Gucci and ${PUBLIC_CATALOG_COUNT} indexed finds. ${META_VALUE_STACK}.`
+      `Browse the BoonBuy Finds catalog by brand — Nike, Jordan, Adidas, Louis Vuitton, Gucci and ${PUBLIC_CATALOG_COUNT} catalog listings. ${META_VALUE_STACK}.`
     ),
   };
 }
