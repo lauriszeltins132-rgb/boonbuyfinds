@@ -170,3 +170,22 @@ describe("wishlist haul", () => {
     assert.equal(haul.text.match(/inviteCode=JOINUP/g)?.length, 4);
   });
 });
+
+describe("homepage hero pool", () => {
+  it("every pick is a listed catalog row with an image, in its slot's category", async () => {
+    const { HERO_POOL, getHeroPicks } = await import("../hero-picks");
+    const slotType = { sneakers: "shoes", hoodie: "hoodies-and-pants", puffer: "coats-and-jackets", bag: "accessories" };
+    const ids = Object.values(HERO_POOL).flat();
+    assert.ok(ids.length >= 15 && ids.length <= 25);
+    for (const [slot, list] of Object.entries(HERO_POOL)) {
+      for (const id of list) {
+        const p = getProductById(id);
+        assert.ok(p?.image && getCanonicalProduct(p).id === id, `hero ${id} not listed`);
+        assert.equal(p.type_slug, slotType[slot as keyof typeof slotType], `hero ${id}`);
+      }
+    }
+    const day = new Date("2027-01-01T12:00:00Z");
+    assert.equal(getHeroPicks(day).length, 4);
+    assert.notDeepEqual(getHeroPicks(day).map((p) => p.id), getHeroPicks(new Date("2027-01-02T12:00:00Z")).map((p) => p.id));
+  });
+});

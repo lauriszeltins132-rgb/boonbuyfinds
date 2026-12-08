@@ -20,9 +20,9 @@ import RecentlyViewedRail from "@/components/RecentlyViewedRail";
 import SchemaScript from "@/components/SchemaScript";
 import ServerDiscoveryRail from "@/components/ServerDiscoveryRail";
 import { SITE_DESCRIPTION, SITE_NAME } from "@/lib/constants";
-import { getHomepageEditorsPicks, getHomepageSurfaceRails } from "@/lib/homepage-rails";
+import { getHomepageSurfaceRails } from "@/lib/homepage-rails";
+import { getHeroPicks } from "@/lib/hero-picks";
 import { getCategories } from "@/lib/products";
-import { getListingKey } from "@/lib/affiliate-source";
 import { buildWebPageSchema } from "@/lib/schema";
 import { buildHomepageMetadata } from "@/lib/seo";
 
@@ -34,18 +34,7 @@ export const revalidate = 3600;
 export default async function HomePage() {
   const categories = getCategories();
   const rails = getHomepageSurfaceRails(6);
-  const railProducts = [
-    rails.popularToday,
-    rails.latestFinds,
-    rails.bestUnder50,
-    rails.nikeFinds,
-    rails.monclerFinds,
-  ].flat();
-  const heroPicks = getHomepageEditorsPicks(
-    8,
-    new Set(railProducts.map((product) => product.id)),
-    new Set(railProducts.map(getListingKey))
-  );
+  const heroPicks = getHeroPicks();
 
   return (
     <>
