@@ -3,7 +3,7 @@ import { CATEGORY_ALIAS_SLUGS, resolveCategorySlug } from "@/lib/category-aliase
 import { COLLECTION_SLUGS, COLLECTIONS } from "@/lib/collections";
 import { getIndexableBrands } from "@/lib/brand-indexability";
 import { getIndexableCategories } from "@/lib/seo-directories";
-import { getAllProductSlugs } from "@/lib/slugs";
+import { getAllProductSlugs, getProductBySlug } from "@/lib/slugs";
 import { GUIDE_SLUGS, GUIDES_HUB, GUIDE_PAGES } from "@/lib/guides";
 import { SEO_LIST_SLUGS, SEO_LIST_ROUTES } from "@/lib/seo-list-routes";
 import { STATIC_PAGES } from "@/lib/static-pages";
@@ -280,7 +280,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
 
   for (const slug of productSlugs) {
-    routes.push(entry(`/find/${slug}`, "weekly", 0.6, synced));
+    // Image sitemap: the same photo the page and its Product schema show (Google Images discovery).
+    const image = getProductBySlug(slug)?.image;
+    routes.push({ ...entry(`/find/${slug}`, "weekly", 0.6, synced), ...(image && { images: [image] }) });
   }
 
   for (const slug of SEO_ARCHITECTURE_SLUGS) {
