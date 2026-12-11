@@ -60,6 +60,7 @@ const nextConfig: NextConfig = {
     const vanityOnlyMarketingPaths: Array<{ source: string; destination: string }> = [
       { source: "/telegram", destination: "/boonbuy-telegram" },
       { source: "/stats", destination: "/boonbuy-stats" },
+      { source: "/convert", destination: "/boonbuy-link-converter" },
     ];
 
     const categoryShortcuts: Array<{ source: string; destination: string }> = Object.entries(

@@ -203,3 +203,20 @@ describe("pasted product link lookup", () => {
     assert.equal(bad.status, 400);
   });
 });
+
+describe("link converter formats", () => {
+  it("converts every format the converter page lists", async () => {
+    const { toBoonBuyLink } = await import("../catalog-import");
+    const cases: [string, string][] = [
+      ["https://weidian.com/item.html?itemID=1234567890", "weidian/1234567890"],
+      ["https://item.taobao.com/item.htm?id=1234567890", "taobao/1234567890"],
+      ["https://detail.tmall.com/item.htm?id=1234567890", "taobao/1234567890"],
+      ["https://detail.1688.com/offer/1234567890.html", "1688/1234567890"],
+      ["https://boonbuy.com/product/weidian/1234567890", "weidian/1234567890"],
+    ];
+    for (const [input, path] of cases) {
+      assert.equal(toBoonBuyLink(input), `https://boonbuy.com/product/${path}?inviteCode=JOINUP`, input);
+    }
+    assert.equal(toBoonBuyLink("https://m.tb.cn/h.abc"), null);
+  });
+});

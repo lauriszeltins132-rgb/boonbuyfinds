@@ -18,6 +18,7 @@ const PAGES = [
   "/boonbuy-finds",
   "/boonbuy-qc",
   "/boonbuy-stats",
+  "/boonbuy-link-converter",
 ];
 
 const SITEMAP_REQUIRED = PAGES;
