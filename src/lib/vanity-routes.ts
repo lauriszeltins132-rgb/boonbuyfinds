@@ -76,7 +76,7 @@ export const MARKETING_SHORTCUTS: Record<string, string> = {
   qc: "/boonbuy-qc",
   shipping: "/boonbuy-shipping",
   review: "/boonbuy-review",
-  legit: "/is-boonbuy-legit",
+  legit: "/boonbuy-review",
   telegram: "/boonbuy-telegram",
 };
 

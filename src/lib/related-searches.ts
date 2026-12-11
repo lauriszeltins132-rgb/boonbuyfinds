@@ -17,7 +17,6 @@ const AUTHORITY_SEARCHES: RelatedSearchLink[] = [
   { label: "BoonBuy coupons", href: "/boonbuy-coupons" },
   { label: "BoonBuy QC", href: "/boonbuy-qc" },
   { label: "BoonBuy review", href: "/boonbuy-review" },
-  { label: "Is BoonBuy legit?", href: "/is-boonbuy-legit" },
   { label: "Is BoonBuy safe?", href: "/is-boonbuy-safe" },
   { label: "BoonBuy Telegram", href: "/boonbuy-telegram" },
   { label: "BoonBuy shipping", href: "/boonbuy-shipping" },

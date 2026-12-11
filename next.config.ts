@@ -51,7 +51,7 @@ const nextConfig: NextConfig = {
       { source: "/qc", destination: "/boonbuy-qc" },
       { source: "/shipping", destination: "/boonbuy-shipping" },
       { source: "/review", destination: "/boonbuy-review" },
-      { source: "/legit", destination: "/is-boonbuy-legit" },
+      { source: "/legit", destination: "/boonbuy-review" },
     ];
 
     // Vanity-only: boonbuys.com/telegram → BoonBuy Telegram hub.
@@ -298,7 +298,7 @@ const nextConfig: NextConfig = {
       { source: "/best-bag-finds", destination: "/bag-finds", permanent: true },
       // nike-finds / jordan-finds handled by collectionShortcuts → /collections/best-*-finds
       // Q&A intent aliases — consolidate onto strong canons.
-      { source: "/is-boonbuy-trustworthy", destination: "/is-boonbuy-legit", permanent: true },
+      { source: "/is-boonbuy-trustworthy", destination: "/boonbuy-review", permanent: true },
       { source: "/boonbuy-alternatives", destination: "/best-shopping-agent", permanent: true },
       { source: "/boonbuy-faq", destination: "/boonbuy-questions", permanent: true },
       { source: "/boonbuy-q-and-a", destination: "/boonbuy-questions", permanent: true },
@@ -333,7 +333,9 @@ const nextConfig: NextConfig = {
       { source: "/boonbuy-spreadsheet-2026", destination: "/boonbuy-spreadsheet", permanent: true },
       { source: "/spreadsheet-2026", destination: "/boonbuy-spreadsheet", permanent: true },
       { source: "/best-boonbuy-finds", destination: "/boonbuy-finds", permanent: true },
-      { source: "/is-boonbuy-safe", destination: "/is-boonbuy-legit", permanent: true },
+      { source: "/is-boonbuy-safe", destination: "/boonbuy-review", permanent: true },
+      // Merged 2026-12-11: one page owns review + legit/safe/scam intent.
+      { source: "/is-boonbuy-legit", destination: "/boonbuy-review", permanent: true },
       { source: "/what-is-boonbuy", destination: "/boonbuy", permanent: true },
       { source: "/boonbuy-reviews", destination: "/boonbuy-review", permanent: true },
 

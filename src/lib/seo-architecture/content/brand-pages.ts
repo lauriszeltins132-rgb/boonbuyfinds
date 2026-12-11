@@ -415,7 +415,6 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         ],
         links: [
           { href: "/how-to-use-boonbuy", label: "How to use BoonBuy" },
-          { href: "/is-boonbuy-legit", label: "Is BoonBuy legit" },
         ],
       },
       {
@@ -439,7 +438,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       { href: "/best-shopping-agent", label: "Best shopping agent" },
       { href: "/boonbuy-vs-other-agents", label: "Compare agents" },
     ],
-    relatedArticleSlugs: ["is-boonbuy-legit", "is-boonbuy-safe", "what-is-boonbuy"],
+    relatedArticleSlugs: ["how-to-use-boonbuy", "is-boonbuy-safe", "what-is-boonbuy"],
   }),
 
   "how-to-use-boonbuy": page({
@@ -578,7 +577,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       { href: "/what-is-boonbuy-finds", label: "What is BoonBuy Finds?" },
       { href: "/boonbuy-questions", label: "BoonBuy questions" },
     ],
-    relatedArticleSlugs: ["how-to-use-boonbuy", "is-boonbuy-legit", "boonbuy-review"],
+    relatedArticleSlugs: ["how-to-use-boonbuy", "boonbuy-review"],
   }),
 
   "is-boonbuy-legit": page({
@@ -689,7 +688,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
           "We cannot promise that every seller batch is good, that every parcel clears customs, or that every ETA will match a quote. Those outcomes depend on sellers, carriers, and destination rules outside BoonBuy Finds.",
         ],
         links: [
-          { href: "/is-boonbuy-legit", label: "Is BoonBuy legit?" },
+          { href: "/boonbuy-review", label: "Is BoonBuy legit?" },
           { href: "/boonbuy-questions", label: "More BoonBuy questions" },
         ],
       },
@@ -707,10 +706,10 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       },
     ]),
     relatedLinks: [
-      { href: "/is-boonbuy-legit", label: "Is BoonBuy legit" },
+      { href: "/boonbuy-review", label: "Is BoonBuy legit" },
       { href: "/boonbuy-questions", label: "BoonBuy questions hub" },
     ],
-    relatedArticleSlugs: ["is-boonbuy-legit", "boonbuy-review", "how-to-avoid-customs"],
+    relatedArticleSlugs: ["boonbuy-review", "how-to-avoid-customs"],
   }),
 
   "what-is-boonbuy-finds": page({

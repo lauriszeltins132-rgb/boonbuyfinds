@@ -738,10 +738,10 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       path: "/boonbuy-review",
       badge: "BoonBuy review",
       breadcrumbLabel: "BoonBuy Review",
-      title: `BoonBuy Review ${SEO_YEAR} | Features, QC, Shipping & Who It Suits`,
+      title: `BoonBuy Review ${SEO_YEAR} | Is BoonBuy Legit? QC, Shipping & Risks`,
       metaDescription:
-        "Balanced BoonBuy review — what the shopping agent is, ordering, QC, warehouse, shipping, payments, coupons, strengths, limitations, and how BoonBuy Finds fits in. No fake star ratings.",
-      h1: `BoonBuy Review ${SEO_YEAR}`,
+        "Is BoonBuy legit, safe or a scam? Balanced BoonBuy review — the agent model, QC, warehouse, shipping, payments, coupons, risks, impersonation warnings and how to verify. No fake star ratings.",
+      h1: `BoonBuy Review ${SEO_YEAR}: Is BoonBuy Legit?`,
       intro:
         "A factual BoonBuy agent review for shoppers comparing features, QC, shipping, and risk — without fabricated testimonials or star ratings.",
       keywords: [
@@ -750,6 +750,10 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "boonbuy agent review",
         "is boonbuy good",
         `boonbuy review ${SEO_YEAR}`,
+        "is boonbuy legit",
+        "is boonbuy safe",
+        "is boonbuy scam",
+        "boonbuy trustworthy",
       ],
       intentCluster: [
         "boonbuy review",
@@ -757,6 +761,10 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "boonbuy agent review",
         "is boonbuy good",
         `boonbuy review ${SEO_YEAR}`,
+        "is boonbuy legit",
+        "is boonbuy safe",
+        "is boonbuy scam",
+        "boonbuy trustworthy",
       ],
       directAnswer:
         "BoonBuy is a China shopping agent: you order Weidian/Taobao-style links into a warehouse, review QC, then ship internationally. Whether it is “good” depends on fees, shipping to your country, and how carefully you QC — use live BoonBuy terms, not hype.",
@@ -764,14 +772,53 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "Agent model: buy → warehouse → QC → parcel → ship",
         "BoonBuy Finds is an independent discovery catalog, not the agent itself",
         "No invented star ratings or fake user testimonials on this page",
-        "Cross-check /is-boonbuy-legit for trust/safety framing",
+        "Impersonation sites and fake coupon pages exist — check URLs",
       ],
       primaryCtas: [
         { href: "/boonbuy", label: "What is BoonBuy", primary: true },
-        { href: "/is-boonbuy-legit", label: "Is BoonBuy legit?" },
+        { href: "/boonbuy-qc", label: "QC safety net" },
         { href: "/boonbuy-finds", label: "Browse finds" },
       ],
       sections: [
+        {
+          id: "direct",
+          title: "Is BoonBuy legit?",
+          paragraphs: [
+            "“Legit” in this niche usually means: is this a functioning agent with real warehouses and payouts, or a pure scam site? BoonBuy presents as a standard shopping-agent service. You should still verify domains, read live terms, and use QC — legitimacy of the platform model is not a guarantee of every seller’s product.",
+          ],
+        },
+        {
+          id: "verify",
+          title: "What users should verify",
+          paragraphs: [
+            "Official domain spelling, HTTPS, account emails, coupon URLs that match known hubs, and that support never asks for your password via Telegram DMs.",
+          ],
+        },
+        {
+          id: "risks",
+          title: "Common risks when buying through agents",
+          paragraphs: [
+            "Bad batches, wrong sizes, restricted goods, customs, storage fees if you wait too long, and phishing clones of coupon pages.",
+          ],
+        },
+        {
+          id: "reduce-risk",
+          title: "How to reduce risk",
+          paragraphs: [
+            "Research finds, use QC, consolidate carefully, declare honestly, start with smaller hauls, and bookmark official URLs.",
+          ],
+        },
+        {
+          id: "impersonation",
+          title: "Official URLs / impersonation warning",
+          paragraphs: [
+            "Prefer boonbuy.com for the agent and boonbuyfinds.net for this catalog. Be wary of lookalike domains and unsolicited “coupon agents.”",
+          ],
+          links: [
+            { href: "https://boonbuy.com", label: "Official BoonBuy", external: true },
+            { href: "/boonbuy-coupons", label: "Our coupon hub" },
+          ],
+        },
         {
           id: "what-is",
           title: "What BoonBuy is",
@@ -867,10 +914,25 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
           answer:
             "No. We do not invent ratings or testimonials. We describe the workflow and link to deeper guides.",
         },
+        {
+          question: "Is BoonBuy a scam?",
+          answer:
+            "BoonBuy functions as a shopping agent with warehouse QC. Scam risk more often comes from phishing clones, bad sellers, or skipping QC — verify official domains and processes.",
+        },
+        {
+          question: "Is BoonBuy safe?",
+          answer:
+            "Safer when you QC, use official payment flows, and understand customs/freight risk. No agent purchase is risk-free.",
+        },
+        {
+          question: "Can I trust BoonBuy coupons from social media?",
+          answer:
+            "Only if they match verified hubs like /boonbuy-coupons. Random screenshots and DMs are frequently outdated or malicious.",
+        },
       ],
       relatedResources: related(
-        "/is-boonbuy-legit",
         "/boonbuy",
+        "/boonbuy-payment",
         "/boonbuy-shipping",
         "/boonbuy-qc",
         "/boonbuy-coupons",

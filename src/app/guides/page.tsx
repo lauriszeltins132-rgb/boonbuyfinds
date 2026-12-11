@@ -52,7 +52,6 @@ const GUIDE_CLUSTERS = [
       { href: "/boonbuy-warehouse", label: "Warehouse" },
       { href: "/boonbuy-payment", label: "Payment" },
       { href: "/boonbuy-returns", label: "Returns" },
-      { href: "/is-boonbuy-legit", label: "Is BoonBuy legit?" },
       { href: "/boonbuy-review", label: "BoonBuy review" },
       { href: "/boonbuy-telegram", label: "Telegram" },
     ],

@@ -713,7 +713,6 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
           { href: "/", label: "BoonBuy Finds homepage" },
           { href: "/boonbuy-finds", label: "BoonBuy finds hub" },
           { href: "/boonbuy-review", label: "BoonBuy review" },
-          { href: "/is-boonbuy-legit", label: "Is BoonBuy legit?" },
         ],
       },
     ],

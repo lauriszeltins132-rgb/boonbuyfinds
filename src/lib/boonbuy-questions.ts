@@ -75,19 +75,9 @@ export const BOONBUY_QUESTION_GROUPS: QuestionGroup[] = [
     title: "Safety and legitimacy",
     questions: [
       {
-        href: "/is-boonbuy-legit",
+        href: "/boonbuy-review#direct",
         label: "Is BoonBuy legit?",
-        teaser: "Real agent vs phishing clones and haul risk.",
-      },
-      {
-        href: "/is-boonbuy-safe",
-        label: "Is BoonBuy safe?",
-        teaser: "Payments, account security, and QC discipline.",
-      },
-      {
-        href: "/is-boonbuy-legit",
-        label: "Is BoonBuy trustworthy?",
-        teaser: "Same trust checklist as legitimacy — verify the real site.",
+        teaser: "Real agent vs phishing clones, payments and haul risk.",
       },
       {
         href: "/boonbuy-review",
@@ -284,7 +274,7 @@ export const POPULAR_BOONBUY_QUESTIONS: QuestionLink[] = [
     teaser: "Shopping agent basics",
   },
   {
-    href: "/is-boonbuy-legit",
+    href: "/boonbuy-review#direct",
     label: "Is BoonBuy legit?",
     teaser: "Trust and scam checks",
   },

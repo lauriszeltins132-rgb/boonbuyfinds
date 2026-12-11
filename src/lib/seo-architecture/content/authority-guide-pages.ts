@@ -181,7 +181,7 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
       { href: "/boonbuy-coupons", label: "Coupons" },
       { href: "/ai", label: "BoonBuy AI" },
     ],
-    relatedArticleSlugs: ["boonbuy-shipping", "is-boonbuy-legit", "how-to-use-boonbuy"],
+    relatedArticleSlugs: ["boonbuy-shipping", "boonbuy-review", "how-to-use-boonbuy"],
     parentCrumb: { label: "Guides", href: "/guides" },
   }),
 
