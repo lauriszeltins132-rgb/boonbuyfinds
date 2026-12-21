@@ -43,7 +43,7 @@ export function truncateMetaTitle(text: string, max = TITLE_MAX): string {
 export function getHomepageMetadataCopy() {
   return {
     title: truncateMetaTitle(
-      `BoonBuy Finds: ${PUBLIC_CATALOG_COUNT} BoonBuy Products With QC Photos`,
+      `BoonBuy Finds: ${PUBLIC_CATALOG_COUNT} Products, ${PUBLIC_QC_COUNT} With QC Photos`,
       72
     ),
     description: truncateMetaDescription(

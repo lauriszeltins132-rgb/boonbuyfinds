@@ -225,6 +225,8 @@ const CATEGORIES = {
   jacket: "/categories/coats-and-jackets",
   bags: "/categories/bags",
   bag: "/categories/bags",
+  women: "/categories/women",
+  womens: "/categories/women",
   accessories: "/categories/accessories",
   jerseys: "/categories/tshirts-and-shorts",
   jersey: "/categories/tshirts-and-shorts",

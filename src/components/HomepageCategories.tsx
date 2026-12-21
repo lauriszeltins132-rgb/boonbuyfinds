@@ -14,11 +14,11 @@ const PRIORITY: { slug: string; label: string }[] = [
   { slug: "shoes", label: "Sneakers" },
   { slug: "hoodies-and-pants", label: "Hoodies & pants" },
   { slug: "coats-and-jackets", label: "Jackets" },
+  { slug: "women", label: "Women" },
   { slug: "tshirts-and-shorts", label: "Tees & shorts" },
   { slug: "accessories", label: "Accessories" },
   { slug: "bags", label: "Bags" },
   { slug: "electronics", label: "Tech" },
-  { slug: "women", label: "Women" },
 ];
 
 const BUDGETS = [20, 30, 50, 100];

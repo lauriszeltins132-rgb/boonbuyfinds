@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:55:44.010Z",
+  "generatedAt": "2026-12-21T22:03:25.562Z",
   "minIndexableBrandCount": 3,
   "reserved": [
     "coupon",
@@ -95,6 +95,8 @@
     "jacket": "/categories/coats-and-jackets",
     "bags": "/categories/bags",
     "bag": "/categories/bags",
+    "women": "/categories/women",
+    "womens": "/categories/women",
     "accessories": "/categories/accessories",
     "jerseys": "/categories/tshirts-and-shorts",
     "jersey": "/categories/tshirts-and-shorts"
@@ -211,7 +213,7 @@
     "indexableBrands": 66,
     "thinBrands": 2,
     "brandAliases": 16,
-    "categoryShortcuts": 12,
+    "categoryShortcuts": 14,
     "collectionShortcuts": 8
   }
 }
