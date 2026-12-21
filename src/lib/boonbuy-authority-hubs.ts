@@ -547,7 +547,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
           id: "coupons",
           title: "Shipping coupons",
           paragraphs: [
-            `Eligible new accounts can unlock up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping via the BoonBuy Finds invite (${BOONBUY_INVITE_CODE}) when the offer is active. Confirm live terms on BoonBuy before you rely on any percentage.`,
+            `New BoonBuy accounts get a shipping coupon pack at sign-up, including a ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping coupon. Signing up with the BoonBuy Finds invite (${BOONBUY_INVITE_CODE}) supports this site. Confirm live terms on BoonBuy before you rely on any percentage.`,
           ],
           links: [
             { href: "/boonbuy-coupons", label: "Shipping coupon page" },

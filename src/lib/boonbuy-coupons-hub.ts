@@ -143,7 +143,7 @@ export const BOONBUY_COUPON_CLAIM_STEPS = [
 export const BOONBUY_COUPON_BENEFITS = [
   {
     title: "Shipping savings",
-    body: `Eligible new accounts can unlock up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping when the invite promotion is active.`,
+    body: `New BoonBuy accounts get up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping with the new-user coupon pack while BoonBuy runs it.`,
   },
   {
     title: "Verified invite path",
@@ -178,7 +178,7 @@ export const BOONBUY_COUPONS_RELATED_RESOURCES = [
 export const BOONBUY_COUPONS_FAQS: { question: string; answer: string }[] = [
   {
     question: "What are BoonBuy coupons?",
-    answer: `On BoonBuy Finds, “BoonBuy coupons” usually means the verified invite/registration offer that can unlock up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping for eligible new accounts — plus free account features like QC and tracking. It is not a random product coupon vault.`,
+    answer: `On BoonBuy Finds, “BoonBuy coupons” usually means BoonBuy's new-user registration offer (up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping for new accounts, added at sign-up; our invite link supports this site) — plus free account features like QC and tracking. It is not a random product coupon vault.`,
   },
   {
     question: "What is the best BoonBuy coupon right now?",

@@ -47,7 +47,7 @@ const EXTRA_BOONBUY_VARIANTS: CouponPageVariant[] = [
     slug: "boonbuy-coupon",
     titleSuffix: `BoonBuy Coupon ${SEO_YEAR} | ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% Off Shipping`,
     metaDescription: `Claim the BoonBuy coupon for up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping in ${SEO_YEAR}. Verified invite link, promo code savings, and haul discounts.`,
-    intro: `Looking for a BoonBuy coupon? Register with our invite link to unlock up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping — a strong new-user shipping discount when available.`,
+    intro: `Looking for a BoonBuy coupon? New BoonBuy accounts get a ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping coupon plus a shipping coupon pack at sign-up. Registering through our invite link supports BoonBuy Finds.`,
     keywordLine:
       "Searching for a BoonBuy coupon, BoonBuy coupon code, or BoonBuy shipping coupon? Claim the verified offer below.",
   },
@@ -71,7 +71,7 @@ const EXTRA_BOONBUY_VARIANTS: CouponPageVariant[] = [
     slug: "boonbuy-discount",
     titleSuffix: `BoonBuy Discount ${SEO_YEAR} | ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% Coupons & Savings`,
     metaDescription: `Claim a verified BoonBuy discount for up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping in ${SEO_YEAR}. Latest coupons, promo codes, and voucher deals.`,
-    intro: `Unlock BoonBuy discount savings on curated finds, QC-approved products, and spreadsheet links — including up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping.`,
+    intro: `BoonBuy discount savings on curated finds, products with QC photos linked, and spreadsheet links — plus the new-user coupon of up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping.`,
     keywordLine:
       "Looking for a BoonBuy discount, BoonBuy savings, or BoonBuy voucher codes? Claim the verified offer below.",
   },
@@ -87,7 +87,7 @@ const EXTRA_BOONBUY_VARIANTS: CouponPageVariant[] = [
     slug: "boonbuy-promo-code",
     titleSuffix: `BoonBuy Promo Code ${SEO_YEAR} | ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% Off Shipping`,
     metaDescription: `Use a verified BoonBuy promo code path for up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping in ${SEO_YEAR}. Claim via invite signup on BoonBuy Finds.`,
-    intro: `Need a BoonBuy promo code? New accounts unlock up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping through our verified invite — then shop QC finds on BoonBuy Finds.`,
+    intro: `Need a BoonBuy promo code? New accounts get up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping with BoonBuy's new-user coupons — sign up through our invite to support the site, then shop QC finds on BoonBuy Finds.`,
     keywordLine:
       "Searching for a BoonBuy promo code, BoonBuy coupon code, or BoonBuy discount code? Claim the offer below.",
   },
@@ -95,14 +95,14 @@ const EXTRA_BOONBUY_VARIANTS: CouponPageVariant[] = [
     slug: "boonbuy-coupon-code",
     titleSuffix: `BoonBuy Coupon Code ${SEO_YEAR} | Verified ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% Shipping Offer`,
     metaDescription: `BoonBuy coupon code alternative for ${SEO_YEAR} — claim up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping with a verified BoonBuy Finds invite link.`,
-    intro: `Looking for a BoonBuy coupon code? Our invite unlocks the current shipping coupon (up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off) without hunting expired influencer codes.`,
+    intro: `Looking for a BoonBuy coupon code? New accounts get the current shipping coupon (up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off) automatically at sign-up — no need to hunt expired influencer codes.`,
     keywordLine:
       "Want a BoonBuy coupon code, BoonBuy voucher code, or working BoonBuy discount code? Start with the verified claim button.",
   },
   {
     slug: "boonbuy-invite",
     titleSuffix: `BoonBuy Invite ${SEO_YEAR} | ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% Shipping Coupon Link`,
-    metaDescription: `Use the BoonBuy invite link from BoonBuy Finds to unlock up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping. Verified signup for new BoonBuy accounts.`,
+    metaDescription: `The BoonBuy invite link from BoonBuy Finds. New BoonBuy accounts get up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping with the new-user coupon pack.`,
     intro: `This is the BoonBuy invite used across BoonBuy Finds. Register with it to claim up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping, then browse spreadsheet finds with QC references.`,
     keywordLine:
       "Looking for a BoonBuy invite, BoonBuy referral link, or BoonBuy invite coupon? Claim it below.",
@@ -110,8 +110,8 @@ const EXTRA_BOONBUY_VARIANTS: CouponPageVariant[] = [
   {
     slug: "boonbuy-invite-code",
     titleSuffix: `BoonBuy Invite Code ${SEO_YEAR} | Claim ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% Off Shipping`,
-    metaDescription: `BoonBuy invite code via BoonBuy Finds — unlock up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping and shop verified Weidian & Taobao finds.`,
-    intro: `Enter BoonBuy through our invite code link to unlock the new-user shipping coupon (up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off). Then use BoonBuy Finds to pick QC-backed products.`,
+    metaDescription: `BoonBuy invite code via BoonBuy Finds — new accounts get up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping, then shop Weidian & Taobao finds.`,
+    intro: `Sign up on BoonBuy through our invite code link (it supports this site); new accounts get the shipping coupon (up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off) automatically. Then use BoonBuy Finds to pick products with QC photos linked.`,
     keywordLine:
       "Searching for a BoonBuy invite code, BoonBuy referral code, or BoonBuy signup code? Use the direct link below.",
   },
@@ -119,7 +119,7 @@ const EXTRA_BOONBUY_VARIANTS: CouponPageVariant[] = [
     slug: "boonbuy-voucher",
     titleSuffix: `BoonBuy Voucher ${SEO_YEAR} | ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% Shipping Savings`,
     metaDescription: `Claim a BoonBuy voucher-style shipping discount — up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off freight for new accounts via BoonBuy Finds.`,
-    intro: `BoonBuy vouchers usually mean shipping savings. Our current offer unlocks up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping when you register with the BoonBuy Finds invite.`,
+    intro: `BoonBuy vouchers usually mean shipping savings. BoonBuy currently gives new accounts up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping; registering with the BoonBuy Finds invite supports this site.`,
     keywordLine:
       "Looking for a BoonBuy voucher, BoonBuy shipping voucher, or BoonBuy coupon voucher? Claim the verified offer below.",
   },
@@ -262,7 +262,7 @@ const BOONBUY_COUPON_SEO_OVERRIDES: Record<
     title: `Best BoonBuy Coupons | ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% Shipping Discount Codes`,
     metaDescription: `Best BoonBuy coupons for ${SEO_YEAR} — up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping with a verified invite. Claim before your next haul.`,
     h1: "Best BoonBuy Coupons",
-    intro: `The best BoonBuy coupons focus on shipping. New accounts can unlock up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping through our invite — then use BoonBuy Finds to shop QC-backed spreadsheet finds.`,
+    intro: `The best BoonBuy coupons focus on shipping. New accounts get up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping with BoonBuy's new-user coupons — then use BoonBuy Finds to shop spreadsheet finds with QC photos linked.`,
     ctaLabel: BOONBUY_SHIPPING_COUPON_CTA,
     offerHeadline: BOONBUY_OFFER_HEADLINE,
     offerDescription: BOONBUY_OFFER_DESCRIPTION,

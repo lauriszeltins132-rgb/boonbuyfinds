@@ -689,7 +689,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
       {
         heading: "Shipping & coupons",
         paragraphs: [
-          "Shipping cost depends on weight, volume, and line. New accounts can unlock a shipping discount through our invite coupon pages when the offer is available.",
+          "Shipping cost depends on weight, volume, and line. New accounts get a shipping coupon from BoonBuy at sign-up while the offer runs; our coupon page has the details.",
         ],
         links: [
           { href: "/boonbuy-shipping", label: "BoonBuy shipping" },

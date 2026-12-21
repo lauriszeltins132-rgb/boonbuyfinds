@@ -87,7 +87,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       {
         heading: "Claim 40% off BoonBuy shipping before you haul",
         paragraphs: [
-          "Shipping is usually the biggest cost after products. New BoonBuy accounts can unlock up to 40% off shipping with our invite coupon — a strong new-user shipping discount when available. Register once, then open finds from this spreadsheet catalog with direct checkout links.",
+          "Shipping is usually the biggest cost after products. New BoonBuy accounts get up to 40% off shipping with BoonBuy's new-user coupons; signing up through our invite supports this site. Register once, then open finds from this spreadsheet catalog with direct checkout links.",
           "Pair the coupon with QC photos and filters on BoonBuy Finds so you only ship items you have already checked.",
         ],
         links: [
@@ -162,7 +162,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       {
         question: "How do I get 40% off BoonBuy shipping?",
         answer:
-          "Register through the BoonBuy Finds invite coupon link. New users can unlock up to 40% off shipping — then return here to shop verified spreadsheet finds.",
+          "Register through the BoonBuy Finds invite link to support the site. New users get up to 40% off shipping — then return here to shop spreadsheet finds.",
       },
       {
         question: "How often is the catalog updated?",
@@ -452,7 +452,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       {
         heading: "Coupons, spreadsheet & community",
         paragraphs: [
-          "New BoonBuy accounts can unlock up to 40% off shipping through our invite coupon pages. Pair that with the BoonBuy spreadsheet alternative and daily Telegram drops.",
+          "New BoonBuy accounts get up to 40% off shipping with BoonBuy's new-user coupons (see our coupon page). Pair that with the BoonBuy spreadsheet alternative and daily Telegram drops.",
         ],
         links: [
           { href: "/boonbuy-coupons", label: "BoonBuy coupons" },
