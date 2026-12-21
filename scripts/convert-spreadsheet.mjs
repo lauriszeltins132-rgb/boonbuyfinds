@@ -30,6 +30,9 @@ const SHEET_META = {
   "👜 Accessories👜": { category: "Accessories", slug: "accessories", group: "category" },
   "🎧Electronic products🎧": { category: "Electronic Products", slug: "electronics", group: "category" },
   "👠Stylish Women👗": { category: "Women", slug: "women", group: "category" },
+  // Featured tabs: rows get their category from the name on import.
+  "🤑Special Offer🎯": { category: "Special Offer", slug: "special-offer", group: "featured" },
+  "👾TikTok Finds👾": { category: "TikTok Finds", slug: "tiktok-finds", group: "featured" },
 };
 
 function colLetter(col) {
