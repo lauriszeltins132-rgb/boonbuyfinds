@@ -21,7 +21,8 @@ const GUIDE_LINKS = [
   { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
   { href: "/boonbuy-qc", label: "BoonBuy QC" },
   { href: "/boonbuy-warehouse", label: "Warehouse" },
-  { href: "/boonbuy-shipping", label: "Shipping" },
+  { href: "/boonbuy-shipping", label: "BoonBuy shipping" },
+  { href: "/boonbuy-review", label: "BoonBuy review: is it legit?" },
   { href: "/how-to-use-boonbuy", label: "How to buy" },
 ];
 

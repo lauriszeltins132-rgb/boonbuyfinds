@@ -1,5 +1,5 @@
 import { BOONBUY_SHIPPING_DISCOUNT_PERCENT } from "./boonbuy-affiliate";
-import { PUBLIC_CATALOG_COUNT } from "./catalog-count-public";
+import { PUBLIC_CATALOG_COUNT, PUBLIC_QC_COUNT } from "./catalog-count-public";
 
 
 export const META_AGENTS = "BoonBuy";
@@ -43,11 +43,11 @@ export function truncateMetaTitle(text: string, max = TITLE_MAX): string {
 export function getHomepageMetadataCopy() {
   return {
     title: truncateMetaTitle(
-      `BoonBuy Finds | Products, QC Photos, Spreadsheet & Coupons`,
+      `BoonBuy Finds: ${PUBLIC_CATALOG_COUNT} BoonBuy Products With QC Photos`,
       72
     ),
     description: truncateMetaDescription(
-      `BoonBuy Finds (${PUBLIC_CATALOG_COUNT} catalog listings) — search BoonBuy products, QC photo references, spreadsheet listings, coupons, and buying guides, with direct BoonBuy links.`
+      `${PUBLIC_CATALOG_COUNT} BoonBuy products, ${PUBLIC_QC_COUNT} with QC photos, each with a direct BoonBuy link. Plus the spreadsheet, shipping guide and new-user coupon.`
     ),
   };
 }

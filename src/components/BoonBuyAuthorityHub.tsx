@@ -78,8 +78,10 @@ function HubLink({
 
 export default function BoonBuyAuthorityHub({
   config,
+  children,
 }: {
   config: AuthorityHubConfig;
+  children?: ReactNode;
 }) {
   const lastUpdated = getAuthorityLastUpdatedLabel();
   const heroStats =
@@ -311,6 +313,8 @@ export default function BoonBuyAuthorityHub({
               )}
             </section>
           ) : null}
+
+          {children}
 
           {liveTables.map((table) => (
             <section key={table.title} className="mt-10 scroll-mt-24">

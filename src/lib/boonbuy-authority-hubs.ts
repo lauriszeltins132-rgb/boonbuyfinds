@@ -32,8 +32,8 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       path: "/boonbuy-spreadsheet",
       badge: "BoonBuy spreadsheet",
       breadcrumbLabel: "BoonBuy Spreadsheet",
-      title: `BoonBuy Spreadsheet ${SEO_YEAR} | Updated Finds & QC Photos`,
-      metaDescription: `Updated BoonBuy spreadsheet alternative — ${stats.findCountLabel} searchable finds, ${stats.qcCountLabel} QC references, brands, categories, and direct BoonBuy checkout links. Last sync ${stats.lastUpdatedLabel}.`,
+      title: `BoonBuy Spreadsheet ${SEO_YEAR} | ${stats.qcCountLabel} QC Finds With Links`,
+      metaDescription: `The BoonBuy spreadsheet as a searchable table: ${stats.findCountLabel} finds, ${stats.qcCountLabel} with QC photos, each with category, price and a direct BoonBuy link.`,
       h1: `BoonBuy Spreadsheet ${SEO_YEAR}`,
       intro: "Search updated BoonBuy finds with product links, prices, brands and QC references.",
       keywords: [
@@ -459,9 +459,9 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       path: "/boonbuy-shipping",
       badge: "BoonBuy shipping",
       breadcrumbLabel: "BoonBuy Shipping",
-      title: `BoonBuy Shipping Guide ${SEO_YEAR} | Cost, Lines & Coupons`,
+      title: `BoonBuy Shipping ${SEO_YEAR} | Cost, Weight Calculator & Lines`,
       metaDescription:
-        "BoonBuy shipping guide — warehouse to parcel, what affects cost, volumetric weight, lines, coupons (JOINUP / up to 40% off shipping when available), without invented ETAs or fees.",
+        "How BoonBuy shipping works: what sets the cost, a parcel weight calculator, shipping lines, haul tips and the new-user coupon. No invented prices.",
       h1: `BoonBuy Shipping Guide ${SEO_YEAR}`,
       intro:
         "BoonBuy shipping cost and lines explained — how freight works after warehouse QC, what changes the quote, and where the shipping coupon fits. No invented fees or delivery dates.",
@@ -471,6 +471,8 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "boonbuy shipping time",
         "boonbuy international shipping",
         "boonbuy shipping lines",
+        "boonbuy shipping calculator",
+        "boonbuy haul",
       ],
       intentCluster: [
         "boonbuy shipping",
@@ -568,6 +570,11 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       ],
       faqs: [
         {
+          question: "Is there a BoonBuy shipping calculator?",
+          answer:
+            "BoonBuy quotes freight live for each line when you submit a parcel. The weight calculator on this page shows what you will be charged for: the higher of real weight and volumetric weight (length × width × height ÷ 5000 or 6000). It does not show prices.",
+        },
+        {
           question: "How much does BoonBuy shipping cost?",
           answer:
             "It depends on weight, volume, line, destination, and coupons. Use the live parcel quote in your BoonBuy account — not a guessed blog number.",
@@ -599,8 +606,8 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       path: "/boonbuy-finds",
       badge: "BoonBuy Finds",
       breadcrumbLabel: "BoonBuy Finds",
-      title: `BoonBuy Finds ${SEO_YEAR} | Products, Links & QC Photos`,
-      metaDescription: `Browse BoonBuy finds — ${stats.findCountLabel} indexed products, ${stats.qcCountLabel} QC references, brands, categories, trending/latest rails, and direct BoonBuy checkout links. Updated ${stats.lastUpdatedLabel}.`,
+      title: `BoonBuy Finds ${SEO_YEAR} | ${stats.findCountLabel} Products by Brand & Category`,
+      metaDescription: `Browse ${stats.findCountLabel} BoonBuy finds by brand and category, ${stats.qcCountLabel} with QC photos, plus trending and newest picks. Every product has a direct BoonBuy link.`,
       h1: `BoonBuy Finds ${SEO_YEAR}`,
       intro: `Live BoonBuy product discovery — ${stats.findCountLabel} catalog listings, ${stats.qcCountLabel} QC references, updated ${stats.lastUpdatedLabel}. Search first; the guide content is below.`,
       keywords: [
@@ -736,7 +743,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       breadcrumbLabel: "BoonBuy Review",
       title: `BoonBuy Review ${SEO_YEAR} | Is BoonBuy Legit? QC, Shipping & Risks`,
       metaDescription:
-        "Is BoonBuy legit, safe or a scam? Balanced BoonBuy review — the agent model, QC, warehouse, shipping, payments, coupons, risks, impersonation warnings and how to verify. No fake star ratings.",
+        "Is BoonBuy legit, safe or a scam? An independent BoonBuy review: how the agent works, QC, shipping, payments, risks and fake-site warnings. No fake ratings.",
       h1: `BoonBuy Review ${SEO_YEAR}: Is BoonBuy Legit?`,
       intro:
         "A factual BoonBuy agent review for shoppers comparing features, QC, shipping, and risk — without fabricated testimonials or star ratings.",
@@ -750,6 +757,9 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "is boonbuy safe",
         "is boonbuy scam",
         "boonbuy trustworthy",
+        "is boonbuy betrouwbaar",
+        "boonbuy fiable",
+        "boonbuy erfahrungen",
       ],
       intentCluster: [
         "boonbuy review",
@@ -900,6 +910,21 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         ],
       },
       faqs: [
+        {
+          question: "Is BoonBuy betrouwbaar?",
+          answer:
+            "BoonBuy is een echte inkoopagent: je bestelt via boonbuy.com, je artikelen komen in het magazijn van BoonBuy en je controleert ze (QC) voordat je de verzending betaalt. Zoals bij elke agent hangt het resultaat af van de verkoper, je QC-controle en de douane in je land. Gebruik alleen boonbuy.com en betaal nooit aan iemand die zich voordoet als support.",
+        },
+        {
+          question: "BoonBuy est-il fiable ?",
+          answer:
+            "BoonBuy est un vrai agent d'achat : vous commandez sur boonbuy.com, vos articles arrivent à l'entrepôt de BoonBuy et vous les vérifiez (QC) avant de payer l'expédition. Comme avec tout agent, le résultat dépend du vendeur, de votre contrôle QC et de la douane de votre pays. Utilisez uniquement boonbuy.com et ne payez jamais une personne qui se présente comme le support.",
+        },
+        {
+          question: "BoonBuy Erfahrungen: Ist BoonBuy seriös?",
+          answer:
+            "BoonBuy ist ein echter Einkaufsagent: Du bestellst über boonbuy.com, deine Artikel kommen ins Lager von BoonBuy und du prüfst sie (QC), bevor du den Versand bezahlst. Wie bei jedem Agenten hängt das Ergebnis vom Verkäufer, deiner QC-Prüfung und dem Zoll in deinem Land ab. Nutze nur boonbuy.com und zahle nie an Personen, die sich als Support ausgeben.",
+        },
         {
           question: `Is BoonBuy good in ${SEO_YEAR}?`,
           answer:

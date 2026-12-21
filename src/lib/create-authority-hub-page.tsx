@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import BoonBuyAuthorityHub from "@/components/BoonBuyAuthorityHub";
@@ -5,7 +6,8 @@ import { getAuthorityHub } from "@/lib/boonbuy-authority-hubs";
 import { SITE_NAME } from "@/lib/constants";
 import { SITE_URL } from "@/lib/site";
 
-export function createAuthorityHubPage(slug: string) {
+/** `extra` renders a page-specific block (tool, table) above the hub's data tables. */
+export function createAuthorityHubPage(slug: string, extra?: ReactNode) {
   const config = getAuthorityHub(slug);
   if (!config) {
     throw new Error(`Unknown authority hub: ${slug}`);
@@ -39,7 +41,7 @@ export function createAuthorityHubPage(slug: string) {
   function Page() {
     const hub = getAuthorityHub(slug);
     if (!hub) notFound();
-    return <BoonBuyAuthorityHub config={hub} />;
+    return <BoonBuyAuthorityHub config={hub}>{extra}</BoonBuyAuthorityHub>;
   }
 
   return { generateMetadata, Page };
