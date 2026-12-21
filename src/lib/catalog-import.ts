@@ -15,7 +15,7 @@ export type ImportPlan = {
 /** Any supported product URL → the BoonBuy product link with the site's invite code. */
 export function toBoonBuyLink(url: string): string | null {
   const patterns: [string, RegExp][] = [
-    ["", /boonbuy\.com\/product\/(weidian|taobao|1688)\/(\d+)/i],
+    ["", /(?:boonbuy|litbuy)\.com\/product\/(weidian|taobao|1688)\/(\d+)/i],
     ["weidian", /weidian\.com\/.*[?&]item[iI][dD]=(\d+)/],
     ["taobao", /(?:taobao|tmall)\.com\/.*[?&]id=(\d+)/],
     ["1688", /1688\.com\/offer\/(\d+)/],

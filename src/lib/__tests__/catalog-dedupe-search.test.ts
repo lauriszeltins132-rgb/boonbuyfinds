@@ -46,8 +46,8 @@ describe("canonical product per listing", () => {
   });
 
   it("flags conflicting duplicate prices instead of picking one", () => {
-    // Nike Slippers: rows 45 ($15.23) and 1052 ($38.31) share one Weidian listing.
-    for (const id of ["45", "1052"]) {
+    // Dior B30: rows 53 ($46.15) and 1055 ($49.23) share one Weidian listing.
+    for (const id of ["53", "1055"]) {
       const p = getProductById(id)!;
       assert.equal(p.price, null);
       assert.equal(p.price_conflict, true);
@@ -213,6 +213,7 @@ describe("link converter formats", () => {
       ["https://detail.tmall.com/item.htm?id=1234567890", "taobao/1234567890"],
       ["https://detail.1688.com/offer/1234567890.html", "1688/1234567890"],
       ["https://boonbuy.com/product/weidian/1234567890", "weidian/1234567890"],
+      ["https://litbuy.com/product/weidian/1234567890?inviteCode=SMKS", "weidian/1234567890"],
     ];
     for (const [input, path] of cases) {
       assert.equal(toBoonBuyLink(input), `https://boonbuy.com/product/${path}?inviteCode=JOINUP`, input);

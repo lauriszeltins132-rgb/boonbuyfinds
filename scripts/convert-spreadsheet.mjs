@@ -5,6 +5,9 @@
  * then reads the product name, price, image, and QC from nearby cells.
  *
  * Run: npm run convert-data
+ *
+ * Refresh without renumbering: write import rows for scripts/import-products.mts instead.
+ *   node scripts/convert-spreadsheet.mjs --rows rows.json [path/to/sheet.xlsx]
  */
 
 import fs from "fs";
@@ -58,6 +61,16 @@ function extractImage(cell) {
   const value = normalize(cell.v || cell.w);
   if (/^https?:\/\//i.test(value)) return value;
   return "";
+}
+
+const PRODUCT_LINK = /(boonbuy|litbuy)\.com\/product\//;
+
+// Columns to the right of a link, up to (not including) the next product's link.
+function* ownColumns(sheet, row, linkCol) {
+  for (let col = linkCol + 1; col <= linkCol + 8; col++) {
+    if (PRODUCT_LINK.test(extractLink(getCell(sheet, row, col)))) return;
+    yield col;
+  }
 }
 
 function extractLink(cell) {
@@ -127,7 +140,7 @@ function findUsdPrice(sheet, rows, row, linkCol) {
   let dollarPrice = null;
   const numericUsd = [];
 
-  for (let col = linkCol + 1; col <= linkCol + 8; col++) {
+  for (const col of ownColumns(sheet, row, linkCol)) {
     const cell = getCell(sheet, row, col);
     const raw = rows[row]?.[col];
     const formatted = cell?.w ?? "";
@@ -165,7 +178,7 @@ function findImageAndQc(sheet, rows, row, linkCol) {
   let image = "";
   let qc_link = "";
 
-  for (let col = linkCol + 1; col <= linkCol + 8; col++) {
+  for (const col of ownColumns(sheet, row, linkCol)) {
     const cell = getCell(sheet, row, col);
     if (!image) {
       const extracted = extractImage(cell);
@@ -196,7 +209,7 @@ function parseSheet(sheet, sheetName) {
       const cell = getCell(sheet, row, col);
       const affiliate_link = extractLink(cell);
 
-      if (!affiliate_link.includes("boonbuy.com")) continue;
+      if (!PRODUCT_LINK.test(affiliate_link)) continue;
 
       const product_name = findProductName(rows, row, col);
       if (!product_name) continue;
@@ -237,7 +250,29 @@ function findSpreadsheetFile() {
   return path.join(DATA_DIR, files[0]);
 }
 
+function writeImportRows(out, inputPath) {
+  const workbook = XLSX.readFile(inputPath);
+  const rows = workbook.SheetNames.filter((name) => SHEET_META[name]).flatMap((name) =>
+    parseSheet(workbook.Sheets[name], name).map((p) => ({
+      name: p.product_name,
+      link: p.affiliate_link,
+      price: p.price ?? "",
+      qc_link: p.qc_link,
+      image: p.image,
+      // Featured tabs (Trending, Latest) have no category: import-products infers it from the name.
+      category: p.group === "category" ? p.category_slug : "",
+    }))
+  );
+  fs.writeFileSync(out, JSON.stringify(rows, null, 2));
+  console.log(`Wrote ${rows.length} import rows to ${out}`);
+}
+
 function main() {
+  const rowsAt = process.argv.indexOf("--rows");
+  if (rowsAt > 0) {
+    const file = process.argv.slice(2).find((a, i) => !a.startsWith("--") && i + 2 !== rowsAt + 1);
+    return writeImportRows(process.argv[rowsAt + 1], file ?? findSpreadsheetFile());
+  }
   const inputPath = findSpreadsheetFile();
   console.log("Reading:", inputPath);
 
