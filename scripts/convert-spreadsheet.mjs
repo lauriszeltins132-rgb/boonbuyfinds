@@ -29,6 +29,7 @@ const SHEET_META = {
   "👕T-shirt and shorts🩳": { category: "T-shirt and Shorts", slug: "tshirts-and-shorts", group: "category" },
   "👜 Accessories👜": { category: "Accessories", slug: "accessories", group: "category" },
   "🎧Electronic products🎧": { category: "Electronic Products", slug: "electronics", group: "category" },
+  "👠Stylish Women👗": { category: "Women", slug: "women", group: "category" },
 };
 
 function colLetter(col) {
@@ -147,6 +148,7 @@ function findUsdPrice(sheet, rows, row, linkCol) {
     const formula = cell?.f ?? "";
 
     if (normalize(raw) === "QC") continue;
+    if (/[€¥]/.test(formatted)) continue; // EUR/CNY columns are not USD
     if (extractImage(cell)) continue;
     if (extractLink(cell) && normalize(raw) === "LINK") continue;
 
@@ -254,13 +256,15 @@ function writeImportRows(out, inputPath) {
   const workbook = XLSX.readFile(inputPath);
   const rows = workbook.SheetNames.filter((name) => SHEET_META[name]).flatMap((name) =>
     parseSheet(workbook.Sheets[name], name).map((p) => ({
-      name: p.product_name,
+      name: p.product_name.replace(/^\d+\s*[、.,)]\s*/, ""), // "9、Fear Of God" → "Fear Of God"
       link: p.affiliate_link,
       price: p.price ?? "",
       qc_link: p.qc_link,
       image: p.image,
       // Featured tabs (Trending, Latest) have no category: import-products infers it from the name.
       category: p.group === "category" ? p.category_slug : "",
+      category_name: p.category,
+      sheet: p.sheet,
     }))
   );
   fs.writeFileSync(out, JSON.stringify(rows, null, 2));

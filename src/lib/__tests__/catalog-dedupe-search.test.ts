@@ -154,6 +154,21 @@ describe("product import", () => {
     assert.equal(plan.duplicates[0].existingId, existing.id);
     assert.deepEqual(plan.errors.map((e) => e.line), [5, 6]);
   });
+
+  it("opens a new category only when the row names it", async () => {
+    const { planImport } = await import("../catalog-import");
+    const link = "https://weidian.com/item.html?itemID=999000111444";
+    const plan = planImport([], [
+      { name: "Wrap Dress", link, category: "test-cat", category_name: "Test Cat", sheet: "Sheet" },
+      { name: "Other", link: "https://weidian.com/item.html?itemID=999000111555", category: "test-cat" },
+      { name: "Nope", link: "https://weidian.com/item.html?itemID=999000111666", category: "unknown-cat" },
+    ]);
+    assert.deepEqual(plan.added.map((p) => [p.category, p.category_slug, p.sheet, p.group]), [
+      ["Test Cat", "test-cat", "Sheet", "category"],
+      ["Test Cat", "test-cat", "Sheet", "category"],
+    ]);
+    assert.equal(plan.errors.length, 1);
+  });
 });
 
 describe("wishlist haul", () => {

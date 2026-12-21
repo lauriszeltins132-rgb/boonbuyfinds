@@ -51,6 +51,10 @@ export function planImport(existing: Product[], rows: ImportRow[], update = fals
     const qc = str("qc_link");
     const image = str("image");
     const slug = str("category") || inferCategorySlug(name);
+    // A row may open a new category: category + category_name (+ sheet).
+    if (slug && !categories.has(slug) && str("category_name")) {
+      categories.set(slug, { category: str("category_name"), category_slug: slug, sheet: str("sheet") || str("category_name") } as Product);
+    }
     const template = slug ? categories.get(slug) : undefined;
 
     const error = !name

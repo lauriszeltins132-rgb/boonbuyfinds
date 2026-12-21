@@ -222,6 +222,7 @@ export function getCategories(): CategoryInfo[] {
     "tshirts-and-shorts",
     "accessories",
     "electronics",
+    "women",
   ];
 
   for (const info of map.values()) {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:08:27.083Z",
+  "generatedAt": "2026-12-21T21:55:44.010Z",
   "minIndexableBrandCount": 3,
   "reserved": [
     "coupon",
@@ -156,12 +156,14 @@
     "amiri": "amiri",
     "loewe": "loewe",
     "mertra": "mertra",
+    "fear-of-god": "fear-of-god",
     "palm-angels": "palm-angels",
     "givenchy": "givenchy",
     "versace": "versace",
     "puma": "puma",
     "converse": "converse",
     "salomon": "salomon",
+    "vans": "vans",
     "bottega-veneta": "bottega-veneta",
     "zegna": "zegna",
     "lululemon": "lululemon",
@@ -171,7 +173,9 @@
     "rolex": "rolex",
     "sp5der": "sp5der",
     "acne-studios": "acne-studios",
-    "miu-miu": "miu-miu"
+    "rick-owens": "rick-owens",
+    "miu-miu": "miu-miu",
+    "vivienne-westwood": "vivienne-westwood"
   },
   "brandAliases": {
     "offwhite": "off-white",
@@ -195,37 +199,17 @@
     {
       "name": "Apple",
       "slug": "apple",
-      "count": 1
-    },
-    {
-      "name": "Fear of God",
-      "slug": "fear-of-god",
       "count": 2
     },
     {
       "name": "Nocta",
       "slug": "nocta",
       "count": 2
-    },
-    {
-      "name": "Rick Owens",
-      "slug": "rick-owens",
-      "count": 1
-    },
-    {
-      "name": "Vans",
-      "slug": "vans",
-      "count": 1
-    },
-    {
-      "name": "Vivienne Westwood",
-      "slug": "vivienne-westwood",
-      "count": 1
     }
   ],
   "stats": {
-    "indexableBrands": 62,
-    "thinBrands": 6,
+    "indexableBrands": 66,
+    "thinBrands": 2,
     "brandAliases": 16,
     "categoryShortcuts": 12,
     "collectionShortcuts": 8

@@ -75,6 +75,13 @@ const CATEGORY_COPY: Record<string, LandingCopy> = {
     intro:
       "Small details that complete a fit — belts, hats, eyewear, jewelry, and carry pieces. Accessories are ideal for filling out a haul without heavy shipping weight. Explore with clear pricing and direct BoonBuy checkout links.",
   },
+  women: {
+    title: "BoonBuy Women's Finds",
+    description:
+      "Women's BoonBuy finds: dresses, tops, skirts, sweaters, jackets, bags, shoes and activewear like Alo and Lululemon, with prices and direct BoonBuy links.",
+    intro:
+      "Women's clothing, shoes, bags and activewear from Weidian sellers, from Zara and Alo-style basics to designer bags. Check sizing on each listing, open QC photos where they are linked, and buy through direct BoonBuy links.",
+  },
   electronics: {
     title: "BoonBuy Electronics Finds",
     description:

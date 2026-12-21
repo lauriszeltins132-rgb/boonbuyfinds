@@ -123,11 +123,14 @@ const CATEGORY_TITLE_SUFFIX: Record<string, string> = {
   accessories: "Bags, Belts & Designer Picks",
   "electronic-products": "Tech & Gadget Picks",
   electronics: "Tech & Gadget Picks",
+  women: "Women's Clothing, Bags & Shoes",
 };
 
 export function buildCategoryMetaTitle(name: string, slug: string): string {
   const suffix =
     CATEGORY_TITLE_SUFFIX[slug] ?? "QC Photos & BoonBuy Links";
+  // Women rows have no QC links yet, so the title must not promise QC.
+  if (slug === "women") return truncateMetaTitle(`BoonBuy Women's Finds | ${suffix}`);
   return truncateMetaTitle(`${name} QC Finds | ${suffix}`);
 }
 

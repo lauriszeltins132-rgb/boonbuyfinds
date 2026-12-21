@@ -18,6 +18,7 @@ const PRIORITY: { slug: string; label: string }[] = [
   { slug: "accessories", label: "Accessories" },
   { slug: "bags", label: "Bags" },
   { slug: "electronics", label: "Tech" },
+  { slug: "women", label: "Women" },
 ];
 
 const BUDGETS = [20, 30, 50, 100];
