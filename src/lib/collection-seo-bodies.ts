@@ -41,7 +41,7 @@ export const COLLECTION_SEO_BODIES: Record<string, string[]> = {
     "Browse the accessories category, designer bag lists, or brand hubs like Louis Vuitton and Gucci.",
   ],
   "best-qc-approved-finds": [
-    "QC-approved finds are listings with warehouse photo references attached — proof that other buyers received items from the same link. This is the fastest way to shortlist lower-risk picks across sneakers, jackets, and accessories.",
+    "Finds with QC photos linked are listings with warehouse photo references attached, from other buyers who received items from the same link. This is the fastest way to shortlist lower-risk picks across sneakers, jackets, and accessories.",
     "Remember: past QC does not guarantee your pair will match — always review your own warehouse set. But skipping listings with zero QC history on grail purchases is rarely wise.",
     "Combine with Trending This Week for hot items, or brand collections like Nike and Jordan for focused hauls.",
   ],

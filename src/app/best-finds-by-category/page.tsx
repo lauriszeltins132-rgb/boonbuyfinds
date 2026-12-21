@@ -15,7 +15,7 @@ const TOP_LIST_LINKS = [
   { href: "/categories/shoes", label: "Top rep sneakers" },
   { href: "/streetwear-finds", label: "Top streetwear" },
   { href: "/categories/bags", label: "Designer bags" },
-  { href: "/boonbuy-qc", label: "QC approved" },
+  { href: "/boonbuy-qc", label: "QC photos linked" },
   { href: "/trending", label: "Popular now" },
   { href: "/latest-finds", label: "Top this month" },
 ];

@@ -299,9 +299,9 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
     path: "/best-qc-approved-finds",
     title: "Best QC Approved Finds",
     metaDescription:
-      "QC-approved BoonBuy finds with Telegram QC references — sneakers, fashion, and accessories with photo checks.",
-    badge: "QC approved",
-    h1: "Best QC approved finds",
+      "BoonBuy finds with QC photos linked from Telegram — sneakers, fashion, and accessories with photo checks.",
+    badge: "QC photos linked",
+    h1: "Best finds with QC photos linked",
     intro:
       "Listings with QC photo links attached. Use these references to compare batches, then request warehouse QC on your order before shipping.",
     getProducts: () =>

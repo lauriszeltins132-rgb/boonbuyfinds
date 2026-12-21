@@ -354,7 +354,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
           id: "find-on-site",
           title: "How to find QC photos on BoonBuy Finds",
           paragraphs: [
-            "Use Top QC Finds, QC-approved collections, and product pages that show a QC link. Prefer QC-linked rows for sneakers, bags, and outerwear.",
+            "Use Top QC Finds, collections with QC photos linked, and product pages that show a QC link. Prefer QC-linked rows for sneakers, bags, and outerwear.",
           ],
           links: [
             { href: "/boonbuy-qc", label: "Top QC finds" },

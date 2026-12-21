@@ -76,7 +76,7 @@ export const BRANDS_HUB_FAQS = [
   {
     question: "Which brands have QC photos?",
     answer:
-      "Many Nike, Jordan, Moncler, Gucci, and designer bag listings include QC reference links. Open any brand page and filter for products with QC badges, or visit our QC-approved collections for pre-filtered picks.",
+      "Many Nike, Jordan, Moncler, Gucci, and designer bag listings include QC reference links. Open any brand page and filter for products with QC badges, or visit our collections with QC photos linked for pre-filtered picks.",
   },
   {
     question: "How do I buy branded products through BoonBuy?",
@@ -171,7 +171,7 @@ export const BRANDS_HUB_SEO_SECTIONS = [
   {
     heading: "The BoonBuy brand directory",
     paragraphs: [
-      "BoonBuy Finds (boonbuyfinds.net) is the main QC-approved discovery catalog for BoonBuy shoppers. The homepage search and filters cover the full indexed catalog — sneakers, streetwear, designer pieces, and accessories with photos, pricing, QC references where available, and direct agent buy links.",
+      "BoonBuy Finds (boonbuyfinds.net) is a discovery catalog with QC photos linked for BoonBuy shoppers. The homepage search and filters cover the full indexed catalog — sneakers, streetwear, designer pieces, and accessories with photos, pricing, QC references where available, and direct agent buy links.",
       "This brand directory is a supporting view of the same catalog, organized by label. Open Nike, Moncler, Chrome Hearts, Stussy, Balenciaga, Stone Island, or hundreds of other brand pages — each updated when listings sync from Weidian, Taobao, and curated spreadsheet imports.",
     ],
   },
@@ -179,7 +179,7 @@ export const BRANDS_HUB_SEO_SECTIONS = [
     heading: "How to use brand pages",
     paragraphs: [
       "Start with Most Popular Brands if you are unsure where to begin — Nike, Jordan, and Moncler typically lead search volume. Luxury shoppers can jump to Gucci, Louis Vuitton, Dior, or Prada lanes. Streetwear browsers should check Stussy, Corteiz, Supreme, and Bape. Sportswear buyers will find Nike, Adidas, and New Balance sneakers organized with filters for price and category.",
-      "Each brand page shows product cards first: top finds, trending picks, recently added listings, QC-approved products, and budget options under $50. Open any product to see photos, price, and a direct BoonBuy checkout link.",
+      "Each brand page shows product cards first: top finds, trending picks, recently added listings, products with QC photos linked, and budget options under $50. Open any product to see photos, price, and a direct BoonBuy checkout link.",
     ],
   },
   {
@@ -206,7 +206,7 @@ export const BRANDS_HUB_SEO_SECTIONS = [
   {
     heading: "Brand pages, collections, and guides",
     paragraphs: [
-      "Beyond individual brand hubs, BoonBuy Finds groups related picks into shareable collections — best Nike finds, Moncler jackets under budget, QC-approved sneakers, and seasonal roundups. Collections complement brand pages when you want a curated shortlist instead of scrolling the full catalog.",
+      "Beyond individual brand hubs, BoonBuy Finds groups related picks into shareable collections — best Nike finds, Moncler jackets under budget, sneakers with QC photos linked, and seasonal roundups. Collections complement brand pages when you want a curated shortlist instead of scrolling the full catalog.",
       "New to agent shopping? Read our beginner guide to BoonBuy for registration, warehouse QC, shipping lines, and customs basics. Return to the BoonBuy Finds homepage for the full catalog, or use this directory when you need a brand-specific filter on the same catalog listings.",
     ],
   },

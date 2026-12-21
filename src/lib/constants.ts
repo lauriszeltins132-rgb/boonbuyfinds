@@ -29,7 +29,7 @@ export const HERO_SUBHEADLINE = `Search BoonBuy product finds, QC references, sp
 
 export const HERO_TAGLINE = HERO_SUBHEADLINE;
 
-export const SITE_TAGLINE = "QC-approved fashion, sneakers & designer finds";
+export const SITE_TAGLINE = "Fashion, sneaker & designer finds with QC photos linked";
 
 export const POPULAR_SEARCHES = [
   "Nike",

@@ -389,7 +389,7 @@ const CATEGORY_FAQS: Record<string, { question: string; answer: string }[]> = {
 
 const BRAND_CATEGORY_LINES: Record<string, string> = {
   nike: "sneakers, hoodies, tech fleece and jackets",
-  jordan: "sneakers, retros and QC-approved pairs",
+  jordan: "sneakers and retros, many with QC photos linked",
   adidas: "Campus, Samba, sneakers and streetwear",
   moncler: "jackets, vests and outerwear",
   stussy: "hoodies, tees and streetwear",
@@ -515,7 +515,7 @@ export function getBrandFaqs(slug: string, name = "this brand") {
       answer: `Check the trending and top product rails on this page — they rotate daily based on engagement, QC availability, and catalog quality.`,
     },
     {
-      question: `Are ${name} finds QC approved?`,
+      question: `Do ${name} finds have QC photos?`,
       answer: `Many ${name} listings include QC reference links. Request warehouse QC on BoonBuy after purchase before international shipping.`,
     },
     {

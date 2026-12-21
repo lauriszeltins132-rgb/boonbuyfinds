@@ -109,7 +109,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         heading: "Why curated pages beat raw rows",
         paragraphs: [
           "Spreadsheets do not filter by image quality, QC availability, or category automatically. BoonBuy Finds ranks popular products, hides broken listings where possible, and surfaces related finds so you can build a haul without jumping between tabs.",
-          "Collection pages like best Nike finds or QC-approved picks are designed for sharing in Telegram, Reddit, and TikTok bios — cleaner than sending someone a 5,000-row Google Sheet.",
+          "Collection pages like best Nike finds or picks with QC photos linked are designed for sharing in Telegram, Reddit, and TikTok bios — cleaner than sending someone a 5,000-row Google Sheet.",
         ],
         links: [
           { href: "/boonbuy-finds", label: "Best BoonBuy finds" },
@@ -143,7 +143,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       {
         heading: "When to switch from spreadsheet to BoonBuy Finds",
         paragraphs: [
-          "Keep your spreadsheet for batch comparisons and seller notes you have collected over time. Use BoonBuy Finds when you want to search on mobile, share a single product link, or browse QC-approved picks without downloading a new file every week.",
+          "Keep your spreadsheet for batch comparisons and seller notes you have collected over time. Use BoonBuy Finds when you want to search on mobile, share a single product link, or browse picks with QC photos linked without downloading a new file every week.",
           "Many buyers bookmark both: the spreadsheet for reference and BoonBuy Finds for daily discovery. The product grid below highlights current editor picks that would otherwise be buried mid-sheet.",
         ],
       },
@@ -241,7 +241,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/boonbuy-qc",
     title: `BoonBuy QC Photos ${SEO_YEAR} | How to Check Before Shipping`,
     metaDescription:
-      "BoonBuy QC photos guide — warehouse QC, what to check before shipping, and where to find QC-approved finds on BoonBuy Finds.",
+      "BoonBuy QC photos guide — warehouse QC, what to check before shipping, and where to find finds with QC photos linked on BoonBuy Finds.",
     badge: "BoonBuy QC",
     h1: "BoonBuy QC photos",
     intro:
@@ -253,7 +253,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       "Warehouse QC is taken after purchase on your specific item",
       "Approve or reject before the parcel leaves the warehouse",
       "Highest impact categories: sneakers, bags, and outerwear",
-      "Use QC-approved collections to start with fewer unknowns",
+      "Start with collections that have QC photos linked",
     ],
     sections: [
       {
@@ -280,7 +280,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       {
         heading: "Finding QC-linked products",
         paragraphs: [
-          "Use the Top QC Finds rail on the homepage or browse QC-approved collection pages. Products with QC references are marked on their listing pages.",
+          "Use the Top QC Finds rail on the homepage or browse collections with QC photos linked. Products with QC references are marked on their listing pages.",
           "Popular sneakers and designer bags tend to have the most community QC threads — search by brand for the best results.",
         ],
         links: [
@@ -330,7 +330,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       ...RESOURCE_LINKS,
     ],
     getProducts: withQc,
-    productSectionTitle: "QC-approved BoonBuy finds",
+    productSectionTitle: "BoonBuy finds with QC photos linked",
   },
 
   "boonbuy-finds": {
@@ -777,7 +777,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/best-boonbuy-finds",
     title: `Best BoonBuy Finds ${SEO_YEAR}`,
     metaDescription:
-      `Best BoonBuy finds in ${SEO_YEAR} — editor picks, QC-approved products, trending sneakers and streetwear with direct links.`,
+      `Best BoonBuy finds in ${SEO_YEAR} — editor picks, products with QC photos linked, trending sneakers and streetwear with direct links.`,
     badge: "Best finds",
     h1: "Best BoonBuy finds",
     intro:
@@ -832,9 +832,9 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     ],
     faqs: [
       {
-        question: "Are all products QC approved?",
+        question: "Do all products have QC photos?",
         answer:
-          "Not every listing has QC references, but QC-approved products are marked on their pages.",
+          "No. Listings with QC photos show \"QC photos linked\" on their pages; others show \"No QC photos linked yet\".",
       },
     ],
     relatedLinks: [
@@ -1236,7 +1236,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     path: "/best-boonbuy-finds-2026",
     title: "Best BoonBuy Finds 2026",
     metaDescription:
-      "Best BoonBuy finds in 2026 — editor picks, QC-approved sneakers, jackets, and streetwear with direct links.",
+      "Best BoonBuy finds in 2026 — editor picks, sneakers with QC photos linked, jackets, and streetwear with direct links.",
     badge: "2026",
     h1: "Best BoonBuy finds 2026",
     intro:

@@ -60,7 +60,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-finds",
     title: "Best BoonBuy Finds",
     metaDescription:
-      "Discover the best BoonBuy finds including sneakers, hoodies, jackets, bags and QC-approved products from the catalog.",
+      "Discover the best BoonBuy finds including sneakers, hoodies, jackets, bags and products with QC photos linked.",
     badge: "Best of",
     h1: "Best BoonBuy finds",
     intro:
@@ -188,7 +188,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-under-50",
     title: "Best BoonBuy Finds Under $50",
     metaDescription:
-      "Discover the best BoonBuy finds under $50 including sneakers, hoodies, jackets, bags and QC-approved products.",
+      "Discover the best BoonBuy finds under $50 including sneakers, hoodies, jackets, bags and products with QC photos linked.",
     badge: "Under $50",
     h1: "Best finds under $50",
     intro:
@@ -263,7 +263,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-jackets",
     title: "Best BoonBuy Jackets",
     metaDescription:
-      "Best BoonBuy jackets — Moncler, puffers, shells and streetwear outerwear with QC-approved listings.",
+      "Best BoonBuy jackets — Moncler, puffers, shells and streetwear outerwear, many with QC photos linked.",
     badge: "Jackets",
     h1: "Best jackets",
     intro:
@@ -434,8 +434,8 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     path: "/best-qc-items",
     title: "Best QC Approved BoonBuy Finds",
     metaDescription:
-      "Best QC-approved BoonBuy finds — sneakers, jackets, bags with reference photos and warehouse QC tips.",
-    badge: "QC approved",
+      "Best BoonBuy finds with QC photos linked — sneakers, jackets, bags with reference photos and warehouse QC tips.",
+    badge: "QC photos linked",
     h1: "Best QC items",
     intro:
       "Products with QC reference links — the safest lane for international shipping when you review photos carefully.",
@@ -452,7 +452,7 @@ export const BEST_OF_PAGES: Record<string, BestOfPageConfig> = {
     ],
     faqs: [
       {
-        question: "Does QC-approved mean warehouse photos?",
+        question: "Does \"QC photos linked\" mean warehouse photos of my item?",
         answer:
           "Reference QC on find pages is from community examples. Request warehouse QC on BoonBuy after purchase.",
       },

@@ -338,7 +338,7 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
       {
         question: "Is this an official BoonBuy page?",
         answer:
-          "BoonBuy Finds is an independent catalog. We publish verified invite links so buyers can claim current new-user shipping offers and then shop QC-backed finds.",
+          "BoonBuy Finds is an independent catalog. We publish verified invite links so buyers can claim current new-user shipping offers and then shop finds with QC photos linked.",
       },
       {
         question: "Do referral codes work forever?",

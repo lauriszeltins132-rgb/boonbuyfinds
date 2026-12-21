@@ -16,7 +16,7 @@ export function getCollectionFaqs(
         "The product grid refreshes when the BoonBuy Finds catalog syncs — typically daily. Open product pages to confirm live BoonBuy prices before checkout.",
     },
     {
-      question: "Are these QC approved?",
+      question: "Do these finds have QC photos?",
       answer:
         "Many listings include QC reference links. Request warehouse QC on BoonBuy after purchase for photos of your exact item before shipping.",
     },

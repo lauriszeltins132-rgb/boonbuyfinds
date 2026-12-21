@@ -22,7 +22,7 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/boonbuy-finds", label: "BoonBuy finds hub" },
-          { href: "/boonbuy-qc", label: "QC-approved finds" },
+          { href: "/boonbuy-qc", label: "Finds with QC photos linked" },
         ],
       },
       {

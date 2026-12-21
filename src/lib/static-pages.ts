@@ -84,7 +84,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
         ],
         links: [
           { href: "/guides/what-are-qc-photos", label: "What are QC photos?" },
-          { href: "/boonbuy-qc", label: "QC-approved finds" },
+          { href: "/boonbuy-qc", label: "Finds with QC photos linked" },
         ],
       },
       {

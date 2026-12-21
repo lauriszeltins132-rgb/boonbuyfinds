@@ -372,7 +372,7 @@ export const QC_GUIDES: Record<string, GuidePage> = {
         "Last checks before you pay freight and seal the box.",
       sections: [
         {
-          heading: "Every item is QC-approved",
+          heading: "You have checked every item's QC photos",
           paragraphs: [
             "Open each order and confirm you GL'd the photos. Unapproved or pending QC items should not be in the parcel unless you accept shipping blind.",
           ],

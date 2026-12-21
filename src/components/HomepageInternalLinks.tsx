@@ -31,7 +31,7 @@ const SECTIONS = [
       { href: "/brands/jordan", label: "Best Jordan finds" },
       { href: "/brands/moncler", label: "Best Moncler finds" },
       { href: "/categories/shoes", label: "Sneaker finds" },
-      { href: "/boonbuy-qc", label: "QC approved" },
+      { href: "/boonbuy-qc", label: "QC photos linked" },
       { href: "/trending", label: "Trending this week" },
       { href: "/best-budget-finds", label: "Under $50" },
       { href: "/categories/hoodies-and-pants", label: "Best hoodies" },

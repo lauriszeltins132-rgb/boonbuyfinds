@@ -83,7 +83,7 @@ export function getTrendingMetadataCopy() {
       "Trending QC Finds Today | Hot Picks, Coupons & Agent Links"
     ),
     description: truncateMetaDescription(
-      `Today's hottest QC-approved finds with ${META_VALUE_STACK}. Multi-agent checkout via ${META_AGENTS}.`
+      `Today's hottest finds, many with QC photos linked, with ${META_VALUE_STACK}. Multi-agent checkout via ${META_AGENTS}.`
     ),
   };
 }

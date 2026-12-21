@@ -13,7 +13,7 @@ const SHARED_FAQ = (brand: string) => [
     answer: `Check trending rails and the product grid on this page — picks rotate daily based on QC availability, photos, and engagement.`,
   },
   {
-    question: `Are ${brand} finds QC approved?`,
+    question: `Do ${brand} finds have QC photos?`,
     answer: `Many ${brand} listings include QC reference links. Request warehouse QC on BoonBuy after purchase before international shipping.`,
   },
   {

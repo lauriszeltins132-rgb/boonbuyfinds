@@ -75,7 +75,7 @@ function baseFaqs(agentName?: string): { question: string; answer: string }[] {
     {
       question: "What kind of finds are posted on Telegram?",
       answer:
-        "Expect daily spreadsheet updates, QC-approved references, sneaker and streetwear picks, budget fashion finds, shoe comparisons, and direct agent product links. Posts are meant to help buyers discover items faster than scrolling raw sheets alone.",
+        "Expect daily spreadsheet updates, QC photo references, sneaker and streetwear picks, budget fashion finds, shoe comparisons, and direct agent product links. Posts are meant to help buyers discover items faster than scrolling raw sheets alone.",
     },
     {
       question: "How is this different from BoonBuy Finds?",
@@ -105,7 +105,7 @@ function agentSections(
     {
       heading: `${agentName} QC photos and quality checks`,
       paragraphs: [
-        `QC-approved finds matter when you are buying blind from Weidian or Taobao. On Telegram, members often attach warehouse photos, batch comparisons, and sizing notes tied to ${agentName} agent links.`,
+        `Finds with QC photos matter when you are buying blind from Weidian or Taobao. On Telegram, members often attach warehouse photos, batch comparisons, and sizing notes tied to ${agentName} agent links.`,
         `Use ${agentName} QC photo finds as reference — not a guarantee — then open the product on your agent to confirm the live listing before you pay.`,
       ],
       links: [
@@ -185,7 +185,7 @@ const HUB_PAGE: TelegramSeoPageConfig = {
   metaDescription: `Discover ${TELEGRAM_CHANNEL_NAME} on Telegram — ${TELEGRAM_MEMBER_LABEL} sharing BoonBuy finds, MuleBuy links, OopBuy picks, ACBuy rows, Kakobuy QC photos, spreadsheet updates, and daily sneaker & fashion finds.`,
   badge: "Telegram SEO hub",
   h1: "BoonBuy & agent finds on Telegram",
-  intro: `Looking for a BoonBuy Telegram group, agent finds Telegram channel, or spreadsheet Telegram feed? ${TELEGRAM_CHANNEL_NAME} (${TELEGRAM_HANDLE}) is a ${TELEGRAM_MEMBER_LABEL} community for daily finds, QC-approved references, sneaker drops, and fashion picks across BoonBuy, MuleBuy, OopBuy, ACBuy, and Kakobuy. This page is a dedicated guide — the main BoonBuy Finds site stays focused on products and buying.`,
+  intro: `Looking for a BoonBuy Telegram group, agent finds Telegram channel, or spreadsheet Telegram feed? ${TELEGRAM_CHANNEL_NAME} (${TELEGRAM_HANDLE}) is a ${TELEGRAM_MEMBER_LABEL} community for daily finds, QC photo references, sneaker drops, and fashion picks across BoonBuy, MuleBuy, OopBuy, ACBuy, and Kakobuy. This page is a dedicated guide — the main BoonBuy Finds site stays focused on products and buying.`,
   focus: "hub",
   keywords: [
     "boonbuy telegram",
@@ -229,7 +229,7 @@ const HUB_PAGE: TelegramSeoPageConfig = {
       heading: "Best practices before you join",
       paragraphs: [
         "Telegram communities move quickly. Save products to your wishlist on BoonBuy Finds when you want a stable page to revisit. Use RN Finds for discovery and discussion, then confirm price, batch, and size on your agent before paying.",
-        "QC-approved finds on Telegram are community references — always request your own warehouse photos when your agent supports QC.",
+        "QC photos shared on Telegram are community references — always request your own warehouse photos when your agent supports QC.",
       ],
       links: [
         { href: "/guides/what-are-qc-photos", label: "QC photo guide" },
@@ -356,7 +356,7 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
       {
         heading: "Join with realistic expectations",
         paragraphs: [
-          "Telegram is great for speed; this website is great for structure. Combine both: discover on RN Finds, then open the product page here to check category, price history, and related QC-approved picks before you buy.",
+          "Telegram is great for speed; this website is great for structure. Combine both: discover on RN Finds, then open the product page here to check category, price history, and related picks with QC photos linked before you buy.",
           "No community post replaces your agent’s live listing — always confirm size, color, and shipping before payment.",
         ],
       },
@@ -406,7 +406,7 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
         heading: "QC and pricing context in spreadsheet posts",
         paragraphs: [
           "Good spreadsheet Telegram posts include more than a URL — they note batch, seller reputation, approximate USD price, and whether QC photos exist. RN Finds members often add that context in replies.",
-          "Use QC-approved finds as a filter, not a promise. Request fresh warehouse photos when your agent allows it.",
+          "Use finds with QC photos linked as a filter, not a promise. Request fresh warehouse photos when your agent allows it.",
         ],
         links: [{ href: "/boonbuy-telegram", label: "QC finds Telegram" }],
       },
@@ -431,10 +431,10 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
     slug: "qc-finds-telegram",
     path: "/qc-finds-telegram",
     title: `QC Finds Telegram | ${TELEGRAM_CHANNEL_NAME}`,
-    metaDescription: `Find QC finds Telegram updates in ${TELEGRAM_CHANNEL_NAME} — ${TELEGRAM_MEMBER_LABEL} sharing QC-approved finds, warehouse photos, agent links, sneaker QC, and fashion QC references daily.`,
+    metaDescription: `Find QC finds Telegram updates in ${TELEGRAM_CHANNEL_NAME} — ${TELEGRAM_MEMBER_LABEL} sharing QC photos, warehouse photos, agent links, sneaker QC, and fashion QC references daily.`,
     badge: "QC finds",
     h1: "QC finds on Telegram",
-    intro: `QC finds Telegram channels help buyers see warehouse photos before they ship. ${TELEGRAM_CHANNEL_NAME} (${TELEGRAM_HANDLE}) shares QC-approved references, community QC albums, and agent links for ${AGENT_LIST_TEXT} with ${TELEGRAM_MEMBER_LABEL}.`,
+    intro: `QC finds Telegram channels help buyers see warehouse photos before they ship. ${TELEGRAM_CHANNEL_NAME} (${TELEGRAM_HANDLE}) shares QC photo references, community QC albums, and agent links for ${AGENT_LIST_TEXT} with ${TELEGRAM_MEMBER_LABEL}.`,
     focus: "topic",
     keywords: [
       "qc finds telegram",
@@ -452,13 +452,13 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
         ],
       },
       {
-        heading: "QC-approved finds vs. your own QC",
+        heading: "Community QC photos vs. your own QC",
         paragraphs: [
-          "A post labeled QC-approved means someone in the community already received photos for that batch or seller. It is still smart to request your own QC when purchasing — batches change and listings update.",
+          "A post with QC photos means someone in the community already received photos for that batch or seller. It is still smart to request your own QC when purchasing — batches change and listings update.",
           "BoonBuy Finds marks catalog items with QC references when available; Telegram adds real-time discussion around those references.",
         ],
         links: [
-          { href: "/boonbuy-qc", label: "QC-approved catalog" },
+          { href: "/boonbuy-qc", label: "Finds with QC photos linked" },
           { href: "/guides/what-are-qc-photos", label: "How to check QC" },
         ],
       },
@@ -579,7 +579,7 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
         heading: "QC for fashion pieces",
         paragraphs: [
           "Fashion QC focuses on embroidery alignment, zipper brands, hardware color, and lining materials. Telegram makes it easy to compare two batches side by side in an album.",
-          "Combine RN Finds posts with BoonBuy Finds filters when you want QC-approved catalog items only.",
+          "Combine RN Finds posts with BoonBuy Finds filters when you want only catalog items with QC photos linked.",
         ],
         links: [{ href: "/boonbuy-telegram", label: "QC finds Telegram" }],
       },

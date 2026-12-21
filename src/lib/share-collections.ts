@@ -123,9 +123,9 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
   "best-qc-approved-finds": wrap("best-qc-approved-finds", {
     title: "Best QC Approved BoonBuy Finds",
     metaDescription:
-      "QC-approved BoonBuy finds with warehouse photo references — sneakers, jackets, bags, and more.",
+      "BoonBuy finds with QC photos linked — sneakers, jackets, bags, and more.",
     badge: "Collection",
-    h1: "Best QC approved finds",
+    h1: "Best finds with QC photos linked",
     intro:
       "Listings with QC references attached. Use these when you want extra confidence before buying.",
     getProducts: TOP_LISTS["best-qc-approved-finds"].getProducts,
@@ -192,7 +192,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
   "best-boonbuy-finds-2026": wrap("best-boonbuy-finds-2026", {
     title: "Best BoonBuy Finds 2026",
     metaDescription:
-      "The best BoonBuy finds in 2026 — editor picks, QC-approved products, and trending sneakers and fashion.",
+      "The best BoonBuy finds in 2026 — editor picks, products with QC photos linked, and trending sneakers and fashion.",
     badge: "Collection",
     h1: "Best BoonBuy finds 2026",
     intro:
@@ -369,7 +369,7 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
       { href: "/guides/what-are-qc-photos", label: "QC guide" },
     ],
     clusterLinks: [
-      { href: "/boonbuy-qc", label: "QC approved" },
+      { href: "/boonbuy-qc", label: "QC photos linked" },
       { href: "/categories/shoes", label: "Sneakers" },
     ],
   }),
