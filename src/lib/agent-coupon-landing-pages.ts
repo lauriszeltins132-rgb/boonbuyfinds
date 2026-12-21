@@ -207,12 +207,10 @@ function buildPageConfig(
       }))
     ),
     relatedDeals: [
-      { href: "/deals", label: "Deals under $30" },
+      { href: "/latest-finds", label: "Deals under $30" },
       { href: "/boonbuy-coupons", label: "BoonBuy coupons" },
-      { href: "/boonbuy-shipping-coupon", label: "BoonBuy shipping coupon" },
       { href: "/boonbuy-questions", label: "BoonBuy questions" },
-      { href: "/best-boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
-      { href: "/recently-added", label: "Recently added finds" },
+      { href: "/boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
       { href: agent.findsPath, label: `${agent.name} finds catalog` },
       { href: `/telegram-${agent.slug}`, label: `${agent.name} Telegram` },
     ],

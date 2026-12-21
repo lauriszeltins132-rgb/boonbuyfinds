@@ -1,3 +1,4 @@
+import { isRetiredPath } from "@/lib/consolidated-links";
 import Link from "next/link";
 import { getAllGuides } from "@/lib/guides";
 import { getCategories, getAllProducts } from "@/lib/products";
@@ -28,20 +29,20 @@ const FEATURED_CATEGORY_SLUGS = [
 ];
 
 const FEATURED_GUIDE_PATHS = [
-  "/guides/beginner-guide-to-boonbuy",
-  "/what-is-boonbuy-finds",
+  "/how-to-use-boonbuy",
+  "/about",
   "/boonbuy-qc",
   "/boonbuy-spreadsheet",
-  "/guides/how-to-buy-from-weidian",
-  "/guides/how-to-find-good-reps",
-  "/guides/boonbuy-vs-allchinabuy",
-  "/guides/boonbuy-vs-sugargoo",
-  "/guides/boonbuy-vs-pandabuy-alternatives",
-  "/guides/beginner-guide-to-boonbuy",
-  "/what-is-boonbuy-finds",
-  "/guides/how-to-check-qc-photos",
-  "/guides/how-to-buy-from-weidian",
-  "/guides/how-shipping-works-with-agents",
+  "/how-to-buy-from-weidian",
+  "/how-to-use-boonbuy",
+  "/boonbuy-vs-other-agents",
+  "/boonbuy-vs-other-agents",
+  "/boonbuy-vs-other-agents",
+  "/how-to-use-boonbuy",
+  "/about",
+  "/guides/what-are-qc-photos",
+  "/how-to-buy-from-weidian",
+  "/boonbuy-shipping",
 ];
 
 const FEATURED_COLLECTION_SLUGS = [
@@ -106,7 +107,7 @@ export default function RelatedPages({
     .slice(0, 5);
 
   const collections = FEATURED_COLLECTION_SLUGS.map((slug) => SHARE_COLLECTIONS[slug])
-    .filter((c) => c.path !== currentPath)
+    .filter((c) => c.path !== currentPath && !isRetiredPath(c.path))
     .slice(0, 5);
 
   return (

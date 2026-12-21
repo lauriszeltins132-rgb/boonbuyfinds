@@ -22,18 +22,16 @@ const GUIDE_LINKS = [
   { href: "/boonbuy-qc", label: "BoonBuy QC" },
   { href: "/boonbuy-warehouse", label: "Warehouse" },
   { href: "/boonbuy-shipping", label: "Shipping" },
-  { href: "/how-to-buy", label: "How to buy" },
+  { href: "/how-to-use-boonbuy", label: "How to buy" },
 ];
 
 const COLLECTION_LINKS = [
   { href: "/boonbuy-finds", label: "Browse finds" },
   { href: "/latest-finds", label: "Latest finds" },
-  { href: "/rep-finds", label: "Rep finds" },
-  { href: "/sneaker-finds", label: "Sneaker finds" },
-  { href: "/collections/best-nike-finds", label: "Best Nike finds" },
-  { href: "/collections/best-qc-approved-finds", label: "QC finds" },
-  { href: "/hoodie-finds", label: "Hoodie finds" },
-  { href: "/best-rep-finds", label: "Best rep finds" },
+  { href: "/categories/shoes", label: "Sneaker finds" },
+  { href: "/brands/nike", label: "Best Nike finds" },
+  { href: "/boonbuy-qc", label: "QC finds" },
+  { href: "/categories/hoodies-and-pants", label: "Hoodie finds" },
 ];
 
 const TRUST_LINKS = [
@@ -52,7 +50,7 @@ const AGENT_FINDS_LINKS = [
   { href: "/boonbuy-spreadsheet", label: "BoonBuy Spreadsheet" },
   { href: "/boonbuy-qc", label: "BoonBuy QC" },
   { href: "/boonbuy-stats", label: "BoonBuy Stats" },
-  { href: "/how-to-buy", label: "How to buy on BoonBuy" },
+  { href: "/how-to-use-boonbuy", label: "How to buy on BoonBuy" },
 ];
 
 export default function Footer() {
@@ -174,7 +172,7 @@ export default function Footer() {
                 </li>
               ))}
               <li>
-                <Link href="/telegram" className="text-foreground/75 transition hover:text-accent">
+                <Link href="/boonbuy-telegram" className="text-foreground/75 transition hover:text-accent">
                   All Telegram guides
                 </Link>
               </li>

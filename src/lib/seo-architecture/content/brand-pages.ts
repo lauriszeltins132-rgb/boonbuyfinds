@@ -40,7 +40,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         ],
         links: [
           { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
-          { href: "/best-boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
+          { href: "/boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
         ],
       },
       {
@@ -171,7 +171,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       { href: "/boonbuy-spreadsheet", label: "BoonBuy Spreadsheet" },
       { href: "/boonbuy-coupons", label: "BoonBuy Coupons" },
       { href: "/boonbuy-finds", label: "BoonBuy Finds" },
-      { href: "/telegram", label: "Telegram community hub" },
+      { href: "/boonbuy-telegram", label: "Telegram community hub" },
     ],
     relatedArticleSlugs: ["boonbuy-spreadsheet", "trending-finds"],
   }),
@@ -225,7 +225,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         paragraphs: [
           "Combine registration shipping promos with smart parcel building: bundle items, pick the right line, remove excess packaging when safe. The code is one lever; consolidation is the other.",
         ],
-        links: [{ href: "/how-to-save-on-shipping", label: "Save on shipping" }],
+        links: [{ href: "/boonbuy-shipping", label: "Save on shipping" }],
       },
     ],
     faqs: buildGuideFaqs("BoonBuy discount codes", [
@@ -240,7 +240,6 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
     ]),
     relatedLinks: [
       { href: "/boonbuy-coupons", label: "Coupon hub" },
-      { href: "/boonbuy-coupons", label: "Promo codes" },
       { href: BOONBUY_COUPON_URL, label: "Register with invite" },
     ],
     relatedArticleSlugs: ["boonbuy-shipping", "boonbuy-coupons", "how-to-save-on-shipping"],
@@ -273,7 +272,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
           "After QC approval, items move to shipped-ready status. You build a parcel, pick a line, declare contents and value, pay freight, then track outbound. Lines differ in speed, tracking granularity, customs handling, and price per kilo.",
           "Economy options save money with slower tracking. Express options cost more but reduce anxiety on time-sensitive deliveries. Tax-inclusive routes matter for EU buyers comparing total landed cost.",
         ],
-        links: [{ href: "/how-shipping-works", label: "How shipping works" }],
+        links: [{ href: "/boonbuy-shipping", label: "How shipping works" }],
       },
       {
         heading: "Shipping coupons",
@@ -282,7 +281,6 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         ],
         links: [
           { href: "/boonbuy-coupons", label: "Coupons" },
-          { href: "/boonbuy-coupons", label: "Discount code" },
         ],
       },
       {
@@ -293,7 +291,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         ],
         links: [
           { href: "/boonbuy-coupons", label: "Shipping coupons" },
-          { href: "/how-to-save-on-shipping", label: "Save on shipping" },
+          { href: "/boonbuy-shipping", label: "Save on shipping" },
         ],
       },
       {
@@ -322,7 +320,6 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         ],
         links: [
           { href: "/how-to-declare-parcels", label: "Declare parcels" },
-          { href: "/how-to-avoid-customs", label: "Avoid customs issues" },
         ],
       },
       {
@@ -331,7 +328,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
           "Wait until you have a full box unless you need one item urgently. Single-item international parcels are the most expensive per gram. Balance storage fees at the warehouse against waiting too long during promo expirations.",
         ],
         links: [
-          { href: "/how-to-save-on-shipping", label: "Save on shipping" },
+          { href: "/boonbuy-shipping", label: "Save on shipping" },
           { href: "/boonbuy-questions", label: "More shipping questions" },
         ],
       },
@@ -361,7 +358,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
     relatedLinks: [
       { href: "/boonbuy-coupons", label: "Shipping coupons" },
       { href: "/boonbuy-questions", label: "BoonBuy questions" },
-      { href: "/guides/how-shipping-works-with-agents", label: "Agent shipping guide" },
+      { href: "/boonbuy-shipping", label: "Agent shipping guide" },
     ],
     relatedArticleSlugs: ["how-shipping-works", "how-to-save-on-shipping", "boonbuy-discount-code"],
   }),
@@ -509,9 +506,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       },
     ]),
     relatedLinks: [
-      { href: "/boonbuy-guide", label: "BoonBuy guide" },
-      { href: "/guides/beginner-guide-to-boonbuy", label: "Beginner guide" },
-      { href: "/guides/how-boonbuy-works", label: "How BoonBuy works" },
+      { href: "/how-to-use-boonbuy", label: "BoonBuy guide" },
       { href: "/boonbuy-questions", label: "BoonBuy questions" },
     ],
     relatedArticleSlugs: ["what-is-boonbuy", "boonbuy-review", "how-shipping-works"],
@@ -544,7 +539,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         paragraphs: [
           "Taobao and Weidian target domestic buyers with local payment and shipping. Overseas cards and addresses generally fail at checkout. Agents bridge that gap legally by purchasing locally and re-exporting to you.",
         ],
-        links: [{ href: "/guides/what-is-a-shopping-agent", label: "What is a shopping agent" }],
+        links: [{ href: "/boonbuy", label: "What is a shopping agent" }],
       },
       {
         heading: "BoonBuy in the ecosystem",
@@ -574,7 +569,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
     ]),
     relatedLinks: [
       { href: "/boonbuy", label: "BoonBuy hub" },
-      { href: "/what-is-boonbuy-finds", label: "What is BoonBuy Finds?" },
+      { href: "/about", label: "What is BoonBuy Finds?" },
       { href: "/boonbuy-questions", label: "BoonBuy questions" },
     ],
     relatedArticleSlugs: ["how-to-use-boonbuy", "boonbuy-review"],
@@ -628,7 +623,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       },
     ]),
     relatedLinks: [
-      { href: "/is-boonbuy-safe", label: "Is BoonBuy safe" },
+      { href: "/boonbuy-review", label: "Is BoonBuy safe" },
       { href: "/boonbuy-questions", label: "BoonBuy questions" },
     ],
     relatedArticleSlugs: ["is-boonbuy-safe", "boonbuy-review", "what-is-boonbuy"],
@@ -744,7 +739,7 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
           "BoonBuy is the shopping agent where you register, pay, request warehouse QC, and ship. BoonBuy Finds is the discovery layer: browse finds, open a product page, then continue on BoonBuy. Confusing the two leads people to look for checkout on this site — payment happens on BoonBuy.",
         ],
         links: [
-          { href: "/what-is-boonbuy", label: "What is BoonBuy?" },
+          { href: "/boonbuy", label: "What is BoonBuy?" },
           { href: "/how-to-use-boonbuy", label: "How to use BoonBuy" },
         ],
       },
@@ -768,8 +763,8 @@ export const BRAND_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         ],
         links: [
           { href: "/trending", label: "Trending" },
-          { href: "/recently-added", label: "Recently added" },
-          { href: "/how-to-buy", label: "How to buy" },
+          { href: "/latest-finds", label: "Recently added" },
+          { href: "/how-to-use-boonbuy", label: "How to buy" },
         ],
       },
       {

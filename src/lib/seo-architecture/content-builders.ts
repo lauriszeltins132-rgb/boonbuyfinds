@@ -34,20 +34,16 @@ function coreLinks(): { href: string; label: string }[] {
 
 const OPPONENT_FINDS_LINKS: Record<string, { href: string; label: string }[]> = {
   litbuy: [
-    { href: "/litbuy-finds", label: "LitBuy finds" },
-    { href: "/litbuy-spreadsheet", label: "LitBuy spreadsheet" },
+    { href: "/boonbuy-finds", label: "LitBuy finds" },
   ],
   kakobuy: [
-    { href: "/kakobuy-finds", label: "Kakobuy finds" },
-    { href: "/kakobuy-spreadsheet", label: "Kakobuy spreadsheet" },
+    { href: "/boonbuy-finds", label: "Kakobuy finds" },
   ],
   mulebuy: [
-    { href: "/mulebuy-finds", label: "MuleBuy finds" },
-    { href: "/mulebuy-spreadsheet", label: "MuleBuy spreadsheet" },
+    { href: "/boonbuy-finds", label: "MuleBuy finds" },
   ],
   oopbuy: [
-    { href: "/oopbuy-finds", label: "OopBuy finds" },
-    { href: "/oopbuy-spreadsheet", label: "OopBuy spreadsheet" },
+    { href: "/boonbuy-finds", label: "OopBuy finds" },
   ],
 };
 
@@ -84,8 +80,7 @@ export function buildComparisonPage(
       ],
       links: [
         { href: "/boonbuy-coupons", label: "BoonBuy coupons" },
-        { href: "/boonbuy-coupons", label: "Discount codes" },
-        { href: "/how-to-save-on-shipping", label: "Save on shipping" },
+        { href: "/boonbuy-shipping", label: "Save on shipping" },
       ],
     },
     {
@@ -97,7 +92,6 @@ export function buildComparisonPage(
       ],
       links: [
         { href: "/boonbuy-shipping", label: "BoonBuy shipping guide" },
-        { href: "/how-shipping-works", label: "How agent shipping works" },
         { href: "/how-to-declare-parcels", label: "Declare parcels" },
       ],
     },
@@ -110,8 +104,8 @@ export function buildComparisonPage(
       ],
       links: [
         { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
-        { href: "/spreadsheet", label: "Spreadsheet hub" },
-        { href: "/best-boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
+        { href: "/boonbuy-spreadsheet", label: "Spreadsheet hub" },
+        { href: "/boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
       ],
     },
     {
@@ -123,8 +117,8 @@ export function buildComparisonPage(
       ],
       links: [
         { href: "/boonbuy-qc", label: "BoonBuy QC" },
-        { href: "/guides/how-to-check-qc-photos", label: "Check QC photos" },
-        { href: "/how-to-find-best-reps", label: "Find better reps" },
+        { href: "/guides/what-are-qc-photos", label: "Check QC photos" },
+        { href: "/how-to-use-boonbuy", label: "Find better reps" },
       ],
     },
     {

@@ -1,3 +1,4 @@
+import { isRetiredPath, uniqueLinks } from "@/lib/consolidated-links";
 import Image from "next/image";
 import Link from "next/link";
 import Breadcrumbs, { type BreadcrumbItem } from "@/components/Breadcrumbs";
@@ -41,7 +42,7 @@ const AUTHORITY_CLUSTER_LINKS = [
   { href: "/boonbuy-coupons", label: "Coupons" },
   { href: "/latest-finds", label: "Latest finds" },
   { href: "/categories", label: "Categories" },
-  { href: "/collections", label: "Collections" },
+  { href: "/boonbuy-finds", label: "Collections" },
   { href: "/trending", label: "Trending" },
   { href: "/guides", label: "Guides" },
 ] as const;
@@ -56,7 +57,8 @@ function RelatedArticles({
   const articles = slugs
     .filter((slug) => slug !== currentSlug)
     .map((slug) => getSeoArchitecturePage(slug))
-    .filter(Boolean) as SeoArchitecturePage[];
+    .filter(Boolean)
+    .filter((page) => !isRetiredPath(page!.path)) as SeoArchitecturePage[];
 
   if (articles.length === 0) return null;
 
@@ -92,7 +94,7 @@ function InternalLinkHub({ page }: { page: SeoArchitecturePage }) {
               {hub.title}
             </h3>
             <ul className="mt-2 space-y-1.5">
-              {hub.links.map((link) => (
+              {uniqueLinks(hub.links).map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
@@ -311,7 +313,7 @@ export default function SeoArticleLayout({ page }: SeoArticleLayoutProps) {
                     </div>
                     {section.links && section.links.length > 0 ? (
                       <ul className="mt-4 flex flex-wrap gap-2">
-                        {section.links.map((link) => (
+                        {uniqueLinks(section.links).map((link) => (
                           <li key={link.href}>
                             {link.href.startsWith("http") ? (
                               <a
@@ -410,7 +412,7 @@ export default function SeoArticleLayout({ page }: SeoArticleLayoutProps) {
             <section className="mt-10">
               <h2 className="text-lg font-black text-foreground">More resources</h2>
               <ul className="mt-4 flex flex-wrap gap-2">
-                {page.relatedLinks.map((link) => (
+                {uniqueLinks(page.relatedLinks).map((link) => (
                   <li key={link.href}>
                     <Link
                       href={link.href}

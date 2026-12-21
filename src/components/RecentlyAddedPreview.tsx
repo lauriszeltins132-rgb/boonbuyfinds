@@ -8,7 +8,7 @@ const BUCKETS = [
     label: "New Today",
     description: "New finds added in the last 24 hours.",
     cta: "Browse New Finds",
-    href: "/recently-added#today",
+    href: "/latest-finds",
     icon: (
       <svg
         className="h-11 w-11"
@@ -32,7 +32,7 @@ const BUCKETS = [
     label: "New This Week",
     description: "Fresh products added this week.",
     cta: "View Weekly Finds",
-    href: "/recently-added#week",
+    href: "/latest-finds",
     icon: (
       <svg
         className="h-11 w-11"
@@ -56,7 +56,7 @@ const BUCKETS = [
     label: "New This Month",
     description: "Products added this month.",
     cta: "Explore Monthly Finds",
-    href: "/recently-added#month",
+    href: "/latest-finds",
     icon: (
       <svg
         className="h-11 w-11"
@@ -98,7 +98,7 @@ export default function RecentlyAddedPreview() {
             </p>
           </div>
           <Link
-            href="/recently-added"
+            href="/latest-finds"
             className="rounded-full border border-accent/30 bg-accent/10 px-5 py-2.5 text-sm font-bold text-accent hover:bg-accent/15"
           >
             View all new finds →

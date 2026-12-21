@@ -20,21 +20,21 @@ export const BUDGET_GUIDES: Record<string, GuidePage> = {
           "Top budget lists curate lower-priced rows from spreadsheet imports. They save time compared to mentally filtering a 3,000-item catalog.",
           "Treat these pages as entry points — when something catches your eye, open the product page and confirm price and size before buying through BoonBuy.",
         ],
-        links: [{ href: "/top-budget-finds", label: "Top budget finds" }],
+        links: [{ href: "/best-budget-finds", label: "Top budget finds" }],
       },
       {
         heading: "Use the under-$30 deals lane",
         paragraphs: [
           "The deals page focuses on sub-$30 listings — strong for test pieces, basics, and accessories. Pair one deal item with a mid-tier main piece rather than filling a haul with only the lowest rows.",
         ],
-        links: [{ href: "/deals", label: "Deals under $30" }],
+        links: [{ href: "/latest-finds", label: "Deals under $30" }],
       },
       {
         heading: "Remember shipping is not the listing price",
         paragraphs: [
           "A $20 tee plus agent fees plus international freight changes the real total. Budget browsing works best when you plan a small multi-item haul to spread shipping cost.",
         ],
-        links: [{ href: "/guides/how-shipping-works-with-agents", label: "Shipping and hauls" }],
+        links: [{ href: "/boonbuy-shipping", label: "Shipping and hauls" }],
       },
       {
         heading: "Cross-browse categories for hidden value",
@@ -42,7 +42,7 @@ export const BUDGET_GUIDES: Record<string, GuidePage> = {
           "Not every affordable row lands on budget collections immediately. Recently added and category pages sometimes surface cheap basics before they hit editorial lists.",
         ],
         links: [
-          { href: "/recently-added", label: "Recently added" },
+          { href: "/latest-finds", label: "Recently added" },
           { href: "/categories", label: "All categories" },
         ],
       },
@@ -78,14 +78,14 @@ export const BUDGET_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "The deals page is built around the under-$30 band. Start here for a tight scroll instead of filtering the entire site manually.",
         ],
-        links: [{ href: "/deals", label: "Deals under $30" }],
+        links: [{ href: "/latest-finds", label: "Deals under $30" }],
       },
       {
         heading: "Cross-check the budget top list",
         paragraphs: [
           "The top budget list overlaps with deals but may include slightly different rows depending on import timing. Browse both when you want maximum coverage under $30.",
         ],
-        links: [{ href: "/top-budget-finds", label: "Top budget finds" }],
+        links: [{ href: "/best-budget-finds", label: "Top budget finds" }],
       },
       {
         heading: "Prioritize item types that work at $30",
@@ -93,7 +93,7 @@ export const BUDGET_GUIDES: Record<string, GuidePage> = {
           "Tees, basic hoodies, socks, caps, and simple accessories tend to make sense in this band. Complex outerwear and leather goods rarely sit here — if they do, read listings carefully.",
         ],
         links: [
-          { href: "/categories/tshirts", label: "T-shirts" },
+          { href: "/categories/tshirts-and-shorts", label: "T-shirts" },
           { href: "/categories/accessories", label: "Accessories" },
         ],
       },
@@ -102,7 +102,7 @@ export const BUDGET_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Very low prices can mean older batches or simplified construction. When QC links exist, use them before adding multiple cheap rows to one haul.",
         ],
-        links: [{ href: "/guides/how-to-check-qc-photos", label: "QC photo guide" }],
+        links: [{ href: "/guides/what-are-qc-photos", label: "QC photo guide" }],
       },
     ],
     faqs: [
@@ -136,21 +136,21 @@ export const BUDGET_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "The top products under $50 page groups catalog rows in a mid-budget band. Use it when $30 deals feel too basic but you are not ready for premium price tiers.",
         ],
-        links: [{ href: "/top-products-under-50", label: "Top finds under $50" }],
+        links: [{ href: "/best-budget-finds", label: "Top finds under $50" }],
       },
       {
         heading: "Compare $30 vs $50 tiers consciously",
         paragraphs: [
           "The jump from deals to under-$50 often buys better fabric, stitching, or branding detail — but not always. Open parallel listings in both lanes when deciding if the extra $15–$20 matters.",
         ],
-        links: [{ href: "/deals", label: "Deals under $30" }],
+        links: [{ href: "/latest-finds", label: "Deals under $30" }],
       },
       {
         heading: "Stretch $50 across one anchor plus extras",
         paragraphs: [
           "One $35 hoodie plus a $15 accessory beats two mediocre $25 pieces for many buyers. Browse with one anchor item in mind, then fill gaps from categories.",
         ],
-        links: [{ href: "/categories/hoodies", label: "Hoodies" }],
+        links: [{ href: "/categories/hoodies-and-pants", label: "Hoodies" }],
       },
       {
         heading: "Check shoes and streetwear at this price",
@@ -208,7 +208,7 @@ export const BUDGET_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Summer carts should stay light — multiple tees and shorts ship cheaper than a puffer you will not wear for months. Browse with parcel weight in mind.",
         ],
-        links: [{ href: "/guides/how-shipping-works-with-agents", label: "Shipping and hauls" }],
+        links: [{ href: "/boonbuy-shipping", label: "Shipping and hauls" }],
       },
       {
         heading: "Add one light accessory",
@@ -256,7 +256,7 @@ export const BUDGET_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "A winter outfit is outer plus mid plus base. After picking a coat, browse hoodies for mid-layers that fit under the shell without bulk.",
         ],
-        links: [{ href: "/categories/hoodies", label: "Hoodies" }],
+        links: [{ href: "/categories/hoodies-and-pants", label: "Hoodies" }],
       },
       {
         heading: "Browse brand pages for down and badges",
@@ -270,7 +270,7 @@ export const BUDGET_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Winter items are heavy — multiple coats in one parcel get expensive fast. Browse with one outerwear anchor per haul unless you are consolidating deliberately.",
         ],
-        links: [{ href: "/guides/how-shipping-works-with-agents", label: "Shipping guide" }],
+        links: [{ href: "/boonbuy-shipping", label: "Shipping guide" }],
       },
     ],
     faqs: [
@@ -311,7 +311,7 @@ export const BUDGET_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Basics and accessories fit the deals lane well. Stack affordable tees and socks, then allocate more budget to shoes or a backpack.",
         ],
-        links: [{ href: "/deals", label: "Deals under $30" }],
+        links: [{ href: "/latest-finds", label: "Deals under $30" }],
       },
       {
         heading: "Browse bags for campus carry",
@@ -325,7 +325,7 @@ export const BUDGET_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "School start dates do not wait for slow shipping lines. Browse and buy with enough lead time for warehouse QC and freight.",
         ],
-        links: [{ href: "/guides/how-to-order-from-boonbuy", label: "How to order" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "How to order" }],
       },
     ],
     faqs: [
@@ -374,8 +374,8 @@ export const BUDGET_GUIDES: Record<string, GuidePage> = {
           "Basic tees and tanks from the t-shirt category work for gym rotation. Budget deals lanes are useful when you want multiple identical tops for the week.",
         ],
         links: [
-          { href: "/categories/tshirts", label: "T-shirts" },
-          { href: "/deals", label: "Budget deals" },
+          { href: "/categories/tshirts-and-shorts", label: "T-shirts" },
+          { href: "/latest-finds", label: "Budget deals" },
         ],
       },
       {

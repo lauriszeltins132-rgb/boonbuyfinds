@@ -1,3 +1,4 @@
+import { isRetiredPath } from "@/lib/consolidated-links";
 import { BEGINNER_GUIDES } from "./beginner-guides";
 import { BUYING_GUIDES } from "./buying-guides";
 import { QC_GUIDES } from "./qc-guides";
@@ -32,7 +33,8 @@ export function getGuide(slug: string): GuidePage | undefined {
 }
 
 export function getAllGuides(): GuidePage[] {
-  return GUIDE_SLUGS.map((slug) => GUIDE_PAGES[slug]);
+  // Retired guides redirect elsewhere; never list them.
+  return GUIDE_SLUGS.map((slug) => GUIDE_PAGES[slug]).filter((guide) => !isRetiredPath(guide.path));
 }
 
 export function getGuidesByCategory(category: GuideCategory): GuidePage[] {

@@ -44,25 +44,20 @@ function byCategory(...slugs: string[]) {
 
 const AUTHORITY = [
   { href: "/boonbuy-finds", label: "Browse finds" },
-  { href: "/boonbuy-finds", label: "BoonBuy finds" },
   { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
   { href: "/boonbuy-qc", label: "BoonBuy QC" },
   { href: "/boonbuy-coupons", label: "BoonBuy coupons" },
-  { href: "/boonbuy-telegram", label: "BoonBuy Telegram" },
   { href: "/boonbuy-telegram", label: "BoonBuy Telegram" },
   { href: "/latest-finds", label: "Latest finds" },
 ] as const;
 
 const HUB_MESH = [
   { href: "/boonbuy-finds", label: "Browse finds" },
-  { href: "/sneaker-finds", label: "Sneaker finds" },
-  { href: "/clothing-finds", label: "Clothing finds" },
-  { href: "/streetwear-finds", label: "Streetwear finds" },
-  { href: "/hoodie-finds", label: "Hoodie finds" },
-  { href: "/jacket-finds", label: "Jacket finds" },
-  { href: "/bag-finds", label: "Bag finds" },
-  { href: "/rep-finds", label: "Rep finds" },
-  { href: "/best-rep-finds", label: "Best rep finds" },
+  { href: "/categories/shoes", label: "Sneaker finds" },
+  { href: "/streetwear-finds", label: "Clothing finds" },
+  { href: "/categories/hoodies-and-pants", label: "Hoodie finds" },
+  { href: "/categories/coats-and-jackets", label: "Jacket finds" },
+  { href: "/categories/bags", label: "Bag finds" },
 ] as const;
 
 export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
@@ -93,7 +88,7 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
       "coats-and-jackets",
       "accessories",
     ],
-    relatedHubHrefs: [...HUB_MESH.filter((l) => l.href !== "/boonbuy-finds")],
+    relatedHubHrefs: [...HUB_MESH.filter((l) => (l.href as string) !== "/boonbuy-finds")],
     relatedGuideHrefs: [
       { href: "/boonbuy-finds", label: "What is BoonBuy Finds?" },
       { href: "/how-to-use-boonbuy", label: "How to use BoonBuy" },
@@ -186,10 +181,10 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
     getProducts: () => byCategory("shoes"),
     relatedBrandSlugs: ["nike", "jordan", "adidas", "new-balance"],
     relatedCategorySlugs: ["shoes"],
-    relatedHubHrefs: HUB_MESH.filter((l) => l.href !== "/sneaker-finds"),
+    relatedHubHrefs: HUB_MESH.filter((l) => (l.href as string) !== "/sneaker-finds"),
     relatedGuideHrefs: [
-      { href: "/guides/qc-checklist-for-shoes", label: "Sneaker QC checklist" },
-      { href: "/best-sneakers", label: "Best sneakers list" },
+      { href: "/guides/what-are-qc-photos", label: "Sneaker QC checklist" },
+      { href: "/categories/shoes", label: "Best sneakers list" },
       { href: "/boonbuy-qc", label: "QC hub" },
     ],
     authorityLinks: [...AUTHORITY],
@@ -229,10 +224,9 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
     getProducts: () => byCategory("tshirts-and-shorts", "hoodies-and-pants"),
     relatedBrandSlugs: ["stussy", "corteiz", "nike", "bape"],
     relatedCategorySlugs: ["tshirts-and-shorts", "hoodies-and-pants"],
-    relatedHubHrefs: HUB_MESH.filter((l) => l.href !== "/clothing-finds"),
+    relatedHubHrefs: HUB_MESH.filter((l) => (l.href as string) !== "/clothing-finds"),
     relatedGuideHrefs: [
-      { href: "/guides/best-summer-finds", label: "Summer finds guide" },
-      { href: "/summer-finds", label: "Summer finds" },
+      { href: "/summer-finds", label: "Summer finds guide" },
     ],
     authorityLinks: [...AUTHORITY],
     faqs: [
@@ -279,9 +273,9 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
         .slice(0, 96),
     relatedBrandSlugs: ["stussy", "corteiz", "bape", "supreme"],
     relatedCategorySlugs: ["hoodies-and-pants", "tshirts-and-shorts", "accessories"],
-    relatedHubHrefs: HUB_MESH.filter((l) => l.href !== "/streetwear-finds"),
+    relatedHubHrefs: HUB_MESH.filter((l) => (l.href as string) !== "/streetwear-finds"),
     relatedGuideHrefs: [
-      { href: "/top-streetwear-finds", label: "Top streetwear list" },
+      { href: "/streetwear-finds", label: "Top streetwear list" },
       { href: "/boonbuy-telegram", label: "Telegram community" },
     ],
     authorityLinks: [...AUTHORITY],
@@ -316,9 +310,9 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
     getProducts: () => byCategory("hoodies-and-pants"),
     relatedBrandSlugs: ["stussy", "corteiz", "nike", "chrome-hearts"],
     relatedCategorySlugs: ["hoodies-and-pants"],
-    relatedHubHrefs: HUB_MESH.filter((l) => l.href !== "/hoodie-finds"),
+    relatedHubHrefs: HUB_MESH.filter((l) => (l.href as string) !== "/hoodie-finds"),
     relatedGuideHrefs: [
-      { href: "/best-hoodies", label: "Best hoodies list" },
+      { href: "/categories/hoodies-and-pants", label: "Best hoodies list" },
       { href: "/boonbuy-shipping", label: "Shipping guide" },
     ],
     authorityLinks: [...AUTHORITY],
@@ -353,9 +347,9 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
     getProducts: () => byCategory("coats-and-jackets"),
     relatedBrandSlugs: ["moncler", "canada-goose", "stone-island", "nike"],
     relatedCategorySlugs: ["coats-and-jackets"],
-    relatedHubHrefs: HUB_MESH.filter((l) => l.href !== "/jacket-finds"),
+    relatedHubHrefs: HUB_MESH.filter((l) => (l.href as string) !== "/jacket-finds"),
     relatedGuideHrefs: [
-      { href: "/best-jackets", label: "Best jackets list" },
+      { href: "/categories/coats-and-jackets", label: "Best jackets list" },
       { href: "/winter-finds", label: "Winter finds" },
       { href: "/boonbuy-warehouse", label: "Warehouse guide" },
     ],
@@ -391,9 +385,9 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
     getProducts: () => byCategory("accessories"),
     relatedBrandSlugs: ["louis-vuitton", "gucci", "prada", "goyard"],
     relatedCategorySlugs: ["accessories"],
-    relatedHubHrefs: HUB_MESH.filter((l) => l.href !== "/bag-finds"),
+    relatedHubHrefs: HUB_MESH.filter((l) => (l.href as string) !== "/bag-finds"),
     relatedGuideHrefs: [
-      { href: "/best-bags", label: "Best bags list" },
+      { href: "/categories/bags", label: "Best bags list" },
       { href: "/boonbuy-qc", label: "QC guide" },
     ],
     authorityLinks: [...AUTHORITY],
@@ -431,9 +425,9 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
       ).slice(0, 96),
     relatedBrandSlugs: ["nike", "jordan", "stussy", "moncler", "chrome-hearts"],
     relatedCategorySlugs: ["shoes", "hoodies-and-pants", "coats-and-jackets", "accessories"],
-    relatedHubHrefs: [...HUB_MESH.filter((l) => l.href !== "/rep-finds")],
+    relatedHubHrefs: [...HUB_MESH.filter((l) => (l.href as string) !== "/rep-finds")],
     relatedGuideHrefs: [
-      { href: "/best-rep-finds", label: "Best rep finds" },
+      { href: "/boonbuy-finds", label: "Best rep finds" },
       { href: "/boonbuy-qc", label: "QC guide" },
       { href: "/how-to-use-boonbuy", label: "How to use BoonBuy" },
       { href: "/boonbuy-review", label: "BoonBuy review" },
@@ -487,10 +481,10 @@ export const FINDS_HUB_PAGES: Record<string, FindsHubConfig> = {
     },
     relatedBrandSlugs: ["nike", "jordan", "moncler", "louis-vuitton"],
     relatedCategorySlugs: ["shoes", "coats-and-jackets", "accessories"],
-    relatedHubHrefs: [...HUB_MESH.filter((l) => l.href !== "/best-rep-finds")],
+    relatedHubHrefs: [...HUB_MESH.filter((l) => (l.href as string) !== "/best-rep-finds")],
     relatedGuideHrefs: [
-      { href: "/best-finds", label: "Best finds hub" },
-      { href: "/guides/best-rep-sneakers", label: "Best rep sneakers guide" },
+      { href: "/boonbuy-finds", label: "Best finds hub" },
+      { href: "/categories/shoes", label: "Best rep sneakers guide" },
       { href: "/boonbuy-review", label: "BoonBuy review" },
     ],
     authorityLinks: [...AUTHORITY],

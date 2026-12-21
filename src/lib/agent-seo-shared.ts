@@ -92,7 +92,7 @@ export function buildTelegramFooterLinks(currentSlug: string) {
     );
   }
 
-  links.push({ href: "/telegram", label: "Telegram finds hub" });
+  links.push({ href: "/boonbuy-telegram", label: "Telegram finds hub" });
   return links;
 }
 
@@ -106,7 +106,7 @@ export function buildCouponFooterLinks(
   return [
     { href: "/", label: "BoonBuy Finds homepage" },
     { href: "/boonbuy-questions", label: "BoonBuy questions" },
-    { href: "/recently-added", label: "New finds" },
+    { href: "/latest-finds", label: "New finds" },
     { href: paths.finds, label: `${agent.name} finds` },
     { href: paths.telegram, label: `${agent.name} Telegram` },
     ...siblingCouponPaths.filter((link) => link.href !== currentPath),

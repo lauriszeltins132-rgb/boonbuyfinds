@@ -45,7 +45,7 @@ export default function BrandsHubSeo({ brands }: BrandsHubSeoProps) {
             ))}
             <li>
               <Link
-                href="/collections"
+                href="/boonbuy-finds"
                 className="rounded-full border border-border px-3 py-1.5 text-xs font-bold text-accent hover:border-accent/40"
               >
                 Brand collections →

@@ -45,7 +45,7 @@ const SUPPLEMENT_BLOCKS: Record<
         `When you are ready to buy, open the agent link from the listing you researched — not a generic marketplace search.`,
       ],
       links: [
-        { href: "/trending-finds", label: "Trending" },
+        { href: "/trending", label: "Trending" },
         { href: "/boonbuy-telegram", label: "Telegram" },
       ],
     },
@@ -65,7 +65,7 @@ const SUPPLEMENT_BLOCKS: Record<
         `Fund a small cart on each agent you are considering — one tee, one accessory, or one budget sneaker. Learn QC UI and support response before grail money moves.`,
         `Ship test parcels on the lines you plan to use long term. A cheap registration promo does not matter if your preferred line is suspended to your country.`,
       ],
-      links: [{ href: "/how-to-use-agents", label: "How to use agents" }],
+      links: [{ href: "/how-to-use-boonbuy", label: "How to use agents" }],
     },
     {
       heading: "When to switch agents",
@@ -97,7 +97,7 @@ const SUPPLEMENT_BLOCKS: Record<
         `Research rows in bulk; purchase in focused sessions. Wallet top-ups plus cart management are easier when you batch decisions.`,
         `Plan international shipping before you buy the last item in a haul — dimensional weight surprises kill budget spreadsheets.`,
       ],
-      links: [{ href: "/how-shipping-works", label: "Shipping guide" }],
+      links: [{ href: "/boonbuy-shipping", label: "Shipping guide" }],
     },
   ],
   category: (slug, h1) => [
@@ -114,7 +114,7 @@ const SUPPLEMENT_BLOCKS: Record<
       paragraphs: [
         `Apparel and footwear categories fail on sizing more than on factory flaws. Measure before you order; dispute at warehouse QC, not after international shipping.`,
       ],
-      links: [{ href: "/guides/how-to-check-qc-photos", label: "QC guide" }],
+      links: [{ href: "/guides/what-are-qc-photos", label: "QC guide" }],
     },
   ],
   guide: (slug, h1) => [
@@ -124,7 +124,7 @@ const SUPPLEMENT_BLOCKS: Record<
         `Before ${h1.toLowerCase()}, skim what-is-boonbuy and how-to-use-boonbuy if you are new. Agents add steps on top of normal online shopping — wallets, QC, parcels.`,
       ],
       links: [
-        { href: "/what-is-boonbuy", label: "What is BoonBuy" },
+        { href: "/boonbuy", label: "What is BoonBuy" },
         { href: "/how-to-use-boonbuy", label: "How to use BoonBuy" },
       ],
     },

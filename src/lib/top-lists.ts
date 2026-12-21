@@ -43,23 +43,23 @@ function byMaxPrice(max: number): Product[] {
 }
 
 const CLUSTER_BUYING = [
-  { href: "/guides/how-to-order-from-boonbuy", label: "How to order" },
-  { href: "/guides/how-shipping-works-with-agents", label: "Shipping guide" },
-  { href: "/guides/what-is-a-shopping-agent", label: "Agent guide" },
-  { href: "/guides/how-to-check-qc-photos", label: "QC guide" },
+  { href: "/how-to-use-boonbuy", label: "How to order" },
+  { href: "/boonbuy-shipping", label: "Shipping guide" },
+  { href: "/boonbuy", label: "Agent guide" },
+  { href: "/guides/what-are-qc-photos", label: "QC guide" },
 ];
 
 const CLUSTER_SNEAKERS = [
-  { href: "/top-nike-finds", label: "Top Nike finds" },
+  { href: "/brands/nike", label: "Top Nike finds" },
   { href: "/brands/jordan", label: "Jordan finds" },
   { href: "/brands/yeezy", label: "Yeezy finds" },
-  { href: "/top-rep-sneakers", label: "Top rep sneakers" },
+  { href: "/categories/shoes", label: "Top rep sneakers" },
 ];
 
 const CLUSTER_FASHION = [
   { href: "/categories/hoodies-and-pants", label: "Hoodies" },
   { href: "/categories/coats-and-jackets", label: "Jackets" },
-  { href: "/top-designer-bags", label: "Designer bags" },
+  { href: "/categories/bags", label: "Designer bags" },
 ];
 
 export const TOP_LISTS: Record<string, SeoListConfig> = {
@@ -88,7 +88,7 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
     relatedLinks: [
       { href: "/trending", label: "Trending" },
       { href: "/brands/nike", label: "Nike finds" },
-      { href: "/recently-added", label: "Recently added" },
+      { href: "/latest-finds", label: "Recently added" },
     ],
     clusterLinks: CLUSTER_SNEAKERS,
   },
@@ -105,8 +105,7 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
     getProducts: () => sortByQuality(filterFeaturedEligible(byBrand("Nike"))).slice(0, 72),
     relatedLinks: [
       { href: "/brands/nike", label: "All Nike" },
-      { href: "/top-rep-sneakers", label: "Top sneakers" },
-      { href: "/nike-vs-adidas-finds", label: "Nike vs Adidas" },
+      { href: "/categories/shoes", label: "Top sneakers" },
     ],
     clusterLinks: CLUSTER_SNEAKERS,
   },
@@ -133,9 +132,9 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
         )
       ).slice(0, 72),
     relatedLinks: [
-      { href: "/best-bag-brands-on-boonbuy", label: "Best bag brands" },
-      { href: "/top-louis-vuitton-finds", label: "Louis Vuitton" },
-      { href: "/top-gucci-finds", label: "Gucci finds" },
+      { href: "/categories/bags", label: "Best bag brands" },
+      { href: "/brands/louis-vuitton", label: "Louis Vuitton" },
+      { href: "/brands/gucci", label: "Gucci finds" },
     ],
     clusterLinks: CLUSTER_FASHION,
   },
@@ -151,9 +150,8 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
       "Low-risk adds for building your first haul. These stay under $30 in the catalog data — confirm the live BoonBuy price at checkout.",
     getProducts: () => sortByQuality(filterFeaturedEligible(byMaxPrice(30))).slice(0, 96),
     relatedLinks: [
-      { href: "/deals", label: "Deals page" },
-      { href: "/top-products-under-20", label: "Under $20" },
-      { href: "/best-budget-finds", label: "Budget guide" },
+      { href: "/latest-finds", label: "Deals page" },
+      { href: "/best-budget-finds", label: "Under $20" },
     ],
     clusterLinks: CLUSTER_BUYING,
   },
@@ -198,8 +196,7 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
       "The cheapest verified-price listings in the catalog. Ideal for a first test order or filling out a haul on a tight budget.",
     getProducts: () => sortByQuality(filterFeaturedEligible(byMaxPrice(20))).slice(0, 96),
     relatedLinks: [
-      { href: "/top-products-under-50", label: "Under $50" },
-      { href: "/top-budget-finds", label: "Budget finds" },
+      { href: "/best-budget-finds", label: "Under $50" },
     ],
     clusterLinks: CLUSTER_BUYING,
   },
@@ -215,8 +212,7 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
       "Solid value zone for most categories. Plenty of shoes and apparel land here without going premium-tier.",
     getProducts: () => sortByQuality(filterFeaturedEligible(byMaxPrice(50))).slice(0, 96),
     relatedLinks: [
-      { href: "/top-products-under-20", label: "Under $20" },
-      { href: "/top-products-under-100", label: "Under $100" },
+      { href: "/best-budget-finds", label: "Under $20" },
     ],
     clusterLinks: CLUSTER_BUYING,
   },
@@ -232,8 +228,8 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
       "Higher-quality batches and heavier pieces often land under $100 in the sheet. Always confirm live pricing on BoonBuy before checkout.",
     getProducts: () => sortByQuality(filterFeaturedEligible(byMaxPrice(100))).slice(0, 96),
     relatedLinks: [
-      { href: "/top-products-under-50", label: "Under $50" },
-      { href: "/top-designer-bags", label: "Designer bags" },
+      { href: "/best-budget-finds", label: "Under $50" },
+      { href: "/categories/bags", label: "Designer bags" },
     ],
     clusterLinks: CLUSTER_FASHION,
   },
@@ -251,8 +247,8 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
       sortByQuality(filterFeaturedEligible(byBrand("Louis Vuitton"))).slice(0, 72),
     relatedLinks: [
       { href: "/brands/louis-vuitton", label: "All LV" },
-      { href: "/top-gucci-finds", label: "Gucci finds" },
-      { href: "/top-designer-bags", label: "Designer bags" },
+      { href: "/brands/gucci", label: "Gucci finds" },
+      { href: "/categories/bags", label: "Designer bags" },
     ],
     clusterLinks: CLUSTER_FASHION,
   },
@@ -269,8 +265,8 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
     getProducts: () => sortByQuality(filterFeaturedEligible(byBrand("Gucci"))).slice(0, 72),
     relatedLinks: [
       { href: "/brands/gucci", label: "All Gucci" },
-      { href: "/top-louis-vuitton-finds", label: "Louis Vuitton" },
-      { href: "/top-designer-bags", label: "Designer bags" },
+      { href: "/brands/louis-vuitton", label: "Louis Vuitton" },
+      { href: "/categories/bags", label: "Designer bags" },
     ],
     clusterLinks: CLUSTER_FASHION,
   },
@@ -293,9 +289,8 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
         )
       ).slice(0, 96),
     relatedLinks: [
-      { href: "/guides/best-jordan-finds", label: "Jordan guide" },
-      { href: "/brands/jordan", label: "All Jordan" },
-      { href: "/top-nike-finds", label: "Nike finds" },
+      { href: "/brands/jordan", label: "Jordan guide" },
+      { href: "/brands/nike", label: "Nike finds" },
     ],
     clusterLinks: CLUSTER_SNEAKERS,
   },
@@ -316,8 +311,7 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
         )
       ).slice(0, 96),
     relatedLinks: [
-      { href: "/guides/how-to-check-qc-photos", label: "QC guide" },
-      { href: "/guides/what-are-qc-photos", label: "What is QC?" },
+      { href: "/guides/what-are-qc-photos", label: "QC guide" },
       { href: "/trending", label: "Trending" },
     ],
     clusterLinks: CLUSTER_BUYING,
@@ -335,8 +329,7 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
     getProducts: () => sortByQuality(filterFeaturedEligible(priced(getMonthlyHighlights()))),
     relatedLinks: [
       { href: "/trending", label: "Trending" },
-      { href: "/recently-added", label: "Recently added" },
-      { href: "/most-popular-finds-now", label: "Popular now" },
+      { href: "/latest-finds", label: "Recently added" },
     ],
     clusterLinks: CLUSTER_SNEAKERS,
   },
@@ -353,8 +346,7 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
     getProducts: () => sortByQuality(filterFeaturedEligible(priced(getPopularToday(96)))),
     relatedLinks: [
       { href: "/trending", label: "Trending" },
-      { href: "/hidden-gems", label: "Hidden gems" },
-      { href: "/editors-picks", label: "Editor's picks" },
+      { href: "/boonbuy-finds", label: "Hidden gems" },
     ],
     clusterLinks: CLUSTER_SNEAKERS,
   },
@@ -382,9 +374,8 @@ export const TOP_LISTS: Record<string, SeoListConfig> = {
         )
       ).slice(0, 96),
     relatedLinks: [
-      { href: "/top-products-under-50", label: "All under $50" },
-      { href: "/guides/best-sneakers-under-50", label: "Sneaker guide" },
-      { href: "/deals", label: "Deals" },
+      { href: "/best-budget-finds", label: "All under $50" },
+      { href: "/latest-finds", label: "Deals" },
     ],
     clusterLinks: CLUSTER_SNEAKERS,
   },

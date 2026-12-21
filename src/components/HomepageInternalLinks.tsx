@@ -1,3 +1,4 @@
+import { finalHref, isRetiredPath, uniqueLinks } from "@/lib/consolidated-links";
 import Link from "next/link";
 
 /**
@@ -20,22 +21,20 @@ const SECTIONS = [
       { href: "/latest-finds", label: "Latest" },
       { href: "/brands", label: "Brands" },
       { href: "/categories", label: "Categories" },
-      { href: "/boonbuy-finds", label: "Best BoonBuy finds" },
       { href: "/guides", label: "Guides" },
-      { href: "/boonbuy-finds", label: "Browse finds" },
     ],
   },
   {
     title: "Top collections",
     links: [
-      { href: "/collections/best-nike-finds", label: "Best Nike finds" },
-      { href: "/collections/best-jordan-finds", label: "Best Jordan finds" },
-      { href: "/collections/best-moncler-finds", label: "Best Moncler finds" },
-      { href: "/sneaker-finds", label: "Sneaker finds" },
-      { href: "/collections/best-qc-approved-finds", label: "QC approved" },
-      { href: "/collections/trending-this-week", label: "Trending this week" },
-      { href: "/collections/best-under-50", label: "Under $50" },
-      { href: "/collections/best-hoodies", label: "Best hoodies" },
+      { href: "/brands/nike", label: "Best Nike finds" },
+      { href: "/brands/jordan", label: "Best Jordan finds" },
+      { href: "/brands/moncler", label: "Best Moncler finds" },
+      { href: "/categories/shoes", label: "Sneaker finds" },
+      { href: "/boonbuy-qc", label: "QC approved" },
+      { href: "/trending", label: "Trending this week" },
+      { href: "/best-budget-finds", label: "Under $50" },
+      { href: "/categories/hoodies-and-pants", label: "Best hoodies" },
     ],
   },
   {
@@ -43,14 +42,11 @@ const SECTIONS = [
     links: [
       { href: "/boonbuy-finds", label: "Browse finds" },
       { href: "/latest-finds", label: "Latest finds" },
-      { href: "/sneaker-finds", label: "Sneaker finds" },
-      { href: "/clothing-finds", label: "Clothing finds" },
-      { href: "/streetwear-finds", label: "Streetwear finds" },
-      { href: "/hoodie-finds", label: "Hoodie finds" },
-      { href: "/jacket-finds", label: "Jacket finds" },
-      { href: "/bag-finds", label: "Bag finds" },
-      { href: "/rep-finds", label: "Rep finds" },
-      { href: "/best-rep-finds", label: "Best rep finds" },
+      { href: "/categories/shoes", label: "Sneaker finds" },
+      { href: "/streetwear-finds", label: "Clothing finds" },
+      { href: "/categories/hoodies-and-pants", label: "Hoodie finds" },
+      { href: "/categories/coats-and-jackets", label: "Jacket finds" },
+      { href: "/categories/bags", label: "Bag finds" },
     ],
   },
   {
@@ -72,14 +68,13 @@ const SECTIONS = [
       { href: "/boonbuy", label: "BoonBuy" },
       { href: "/boonbuy-questions", label: "BoonBuy questions" },
       { href: "/boonbuy-review", label: "BoonBuy review" },
-      { href: "/what-is-boonbuy", label: "What is BoonBuy?" },
-      { href: "/what-is-boonbuy-finds", label: "What is BoonBuy Finds?" },
+      { href: "/boonbuy", label: "What is BoonBuy?" },
+      { href: "/about", label: "What is BoonBuy Finds?" },
       { href: "/boonbuy-finds", label: "BoonBuy Finds" },
       { href: "/boonbuy-coupons", label: "BoonBuy Coupons" },
-      { href: "/boonbuy-deals", label: "Latest BoonBuy deals" },
+      { href: "/boonbuy-coupons", label: "Latest BoonBuy deals" },
       { href: "/boonbuy-spreadsheet", label: "BoonBuy Spreadsheet" },
       { href: "/boonbuy-qc", label: "BoonBuy QC" },
-      { href: "/boonbuy-finds", label: "Best BoonBuy finds" },
       { href: "/boonbuy-telegram", label: "BoonBuy Telegram" },
     ],
   },
@@ -87,8 +82,8 @@ const SECTIONS = [
     title: "Guides & fresh finds",
     links: [
       { href: "/guides", label: "All guides" },
-      { href: "/guides/beginner-guide-to-boonbuy", label: "Beginner guide" },
-      { href: "/guides/how-to-check-qc-photos", label: "QC photos guide" },
+      { href: "/how-to-use-boonbuy", label: "Beginner guide" },
+      { href: "/guides/what-are-qc-photos", label: "QC photos guide" },
       { href: "/latest-finds", label: "Latest finds" },
       { href: "/trending", label: "Trending" },
       { href: "/boonbuy-warehouse", label: "Warehouse" },
@@ -124,7 +119,7 @@ export default function HomepageInternalLinks() {
                   {section.title}
                 </h3>
                 <ul className="mt-2.5 flex flex-wrap gap-1.5">
-                  {section.links.map((link) => (
+                  {uniqueLinks<{ href: string; label: string }>(section.links).map((link) => (
                     <li key={`${section.title}-${link.href}`}>
                       <Link
                         href={link.href}

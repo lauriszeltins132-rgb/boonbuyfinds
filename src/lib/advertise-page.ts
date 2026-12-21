@@ -109,8 +109,7 @@ export const ADVERTISE_SECTIONS = [
       "BoonBuy Finds (this website) stays focused on searchable product pages. Telegram is the live community layer where sponsored Telegram posts and collaborations appear.",
     ],
     links: [
-      { href: "/telegram", label: "About RN Finds Telegram" },
-      { href: "/rn-finds", label: "RN Finds community" },
+      { href: "/boonbuy-telegram", label: "About RN Finds Telegram" },
     ],
   },
   {

@@ -135,7 +135,7 @@ export default async function AiPage({ searchParams }: AiPageProps) {
                 { href: "/boonbuy-finds", label: "Finds" },
                 { href: "/categories", label: "Categories" },
                 { href: "/trending", label: "Trending" },
-                { href: "/best-shoes", label: "Best shoes" },
+                { href: "/categories/shoes", label: "Best shoes" },
                 { href: "/guides", label: "Guides" },
                 { href: "/boonbuy-telegram", label: "Telegram" },
                 { href: "/boonbuy-coupons", label: "Coupons" },

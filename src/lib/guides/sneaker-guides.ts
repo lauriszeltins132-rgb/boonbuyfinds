@@ -20,8 +20,7 @@ export const SNEAKER_GUIDES: Record<string, GuidePage> = {
           "Top rep sneakers and best rep sneakers pages group high-traffic silhouettes — runners, basketball shapes, and everyday retro styles — with photos and agent links ready to open.",
         ],
         links: [
-          { href: "/top-rep-sneakers", label: "Top rep sneakers" },
-          { href: "/best-rep-sneakers", label: "Best rep sneakers" },
+          { href: "/categories/shoes", label: "Top rep sneakers" },
         ],
       },
       {
@@ -40,7 +39,7 @@ export const SNEAKER_GUIDES: Record<string, GuidePage> = {
           "Sneaker sizing varies by factory. Check comments when present and plan to request warehouse QC on pairs that matter. Our shoe QC checklist covers what to look for in photos.",
         ],
         links: [
-          { href: "/guides/qc-checklist-for-shoes", label: "Shoe QC checklist" },
+          { href: "/guides/what-are-qc-photos", label: "Shoe QC checklist" },
           { href: "/categories/shoes", label: "All shoe finds" },
         ],
       },
@@ -49,7 +48,7 @@ export const SNEAKER_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "When a pair looks right, click through to BoonBuy, confirm size and colorway, and pay. Wait for warehouse QC before you add it to an international haul.",
         ],
-        links: [{ href: "/guides/how-to-order-from-boonbuy", label: "How to order" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "How to order" }],
       },
     ],
     faqs: [
@@ -83,7 +82,7 @@ export const SNEAKER_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Top Nike finds surfaces listings tagged or titled with Nike across shoes and apparel. Good when you want inspiration without picking a single model first.",
         ],
-        links: [{ href: "/top-nike-finds", label: "Top Nike finds" }],
+        links: [{ href: "/brands/nike", label: "Top Nike finds" }],
       },
       {
         heading: "Filter the full Nike brand page",
@@ -148,8 +147,8 @@ export const SNEAKER_GUIDES: Record<string, GuidePage> = {
           "Jordan retros with firm toe boxes and clear panel lines show flaws in photos. Request warehouse QC and use our shoe checklist — especially on higher-priced pairs.",
         ],
         links: [
-          { href: "/guides/qc-checklist-for-shoes", label: "Shoe QC checklist" },
-          { href: "/qc", label: "QC references" },
+          { href: "/guides/what-are-qc-photos", label: "Shoe QC checklist" },
+          { href: "/boonbuy-qc", label: "QC references" },
         ],
       },
       {
@@ -211,7 +210,7 @@ export const SNEAKER_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Suede creasing and toe shape show in warehouse photos. Worth a QC pass on pairs above your comfort zone price — our checklist covers what to scan quickly.",
         ],
-        links: [{ href: "/guides/qc-checklist-for-shoes", label: "Shoe QC checklist" }],
+        links: [{ href: "/guides/what-are-qc-photos", label: "Shoe QC checklist" }],
       },
     ],
     faqs: [
@@ -258,14 +257,14 @@ export const SNEAKER_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "NB QC often comes down to N placement, suede cut, and midsole curve. Warehouse photos make batch differences obvious — use the shoe checklist when you are unsure.",
         ],
-        links: [{ href: "/guides/qc-checklist-for-shoes", label: "Shoe QC checklist" }],
+        links: [{ href: "/guides/what-are-qc-photos", label: "Shoe QC checklist" }],
       },
       {
         heading: "Budget-friendly NB picks",
         paragraphs: [
           "Not every NB listing is a premium 990. Scan lower price bands on the brand page or under-$50 collections for simpler runners and sale colorways.",
         ],
-        links: [{ href: "/deals", label: "Deals under $30" }],
+        links: [{ href: "/latest-finds", label: "Deals under $30" }],
       },
     ],
     faqs: [
@@ -312,7 +311,7 @@ export const SNEAKER_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Asics QC focus areas include gel window clarity, tiger stripe alignment, and layered mesh symmetry. Request angles that show both medial and lateral sides.",
         ],
-        links: [{ href: "/guides/qc-checklist-for-shoes", label: "Shoe QC checklist" }],
+        links: [{ href: "/guides/what-are-qc-photos", label: "Shoe QC checklist" }],
       },
       {
         heading: "Find complementary styles",
@@ -353,7 +352,7 @@ export const SNEAKER_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Top products under $50 gathers sub-fifty listings across categories with photos prioritized. Sneakers rotate in as imports update — check back if your size is not there today.",
         ],
-        links: [{ href: "/top-products-under-50", label: "Top under $50" }],
+        links: [{ href: "/best-budget-finds", label: "Top under $50" }],
       },
       {
         heading: "Filter the shoe category",
@@ -362,7 +361,7 @@ export const SNEAKER_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/categories/shoes", label: "All shoes" },
-          { href: "/deals", label: "Deals under $30" },
+          { href: "/latest-finds", label: "Deals under $30" },
         ],
       },
       {
@@ -377,8 +376,8 @@ export const SNEAKER_GUIDES: Record<string, GuidePage> = {
           "Budget does not mean skip warehouse photos. Wrong size on a cheap pair still wastes shipping. A quick QC pass beats receiving unwearable shoes.",
         ],
         links: [
-          { href: "/guides/how-to-check-qc-photos", label: "How to check QC" },
-          { href: "/guides/beginner-guide-to-boonbuy", label: "Beginner guide" },
+          { href: "/guides/what-are-qc-photos", label: "How to check QC" },
+          { href: "/how-to-use-boonbuy", label: "Beginner guide" },
         ],
       },
     ],

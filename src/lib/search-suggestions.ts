@@ -77,7 +77,7 @@ const GENERIC_BAG_SUGGESTIONS: {
   { label: "Designer Bags", query: "designer bag", priority: 90 },
   { label: "Crossbody Bags", query: "crossbody", priority: 88 },
   { label: "Travel Bags", query: "travel bag", priority: 85 },
-  { label: "Popular Bags", query: "bag", href: "/best-bags", priority: 92 },
+  { label: "Popular Bags", query: "bag", href: "/categories/bags", priority: 92 },
 ];
 
 function countBrandMatches(brandName: string, query: string): number {
@@ -153,7 +153,7 @@ function buildIndex(): SearchSuggestion[] {
       if (brand.slug === "nike") {
         items.push({
           label: "Nike Under $50",
-          href: "/collections/best-under-50",
+          href: "/best-budget-finds",
           type: "collection",
           keywords: "nike under 50 budget",
           priority: 86,

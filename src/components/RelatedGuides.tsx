@@ -1,3 +1,4 @@
+import { finalHref, isRetiredPath, uniqueLinks } from "@/lib/consolidated-links";
 import Link from "next/link";
 
 type RelatedGuidesProps = {
@@ -9,6 +10,7 @@ export default function RelatedGuides({
   title = "Related guides",
   links,
 }: RelatedGuidesProps) {
+  links = uniqueLinks(links);
   if (links.length === 0) return null;
 
   return (

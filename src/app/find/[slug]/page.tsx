@@ -22,7 +22,7 @@ import {
   isProductTrending,
 } from "@/lib/analytics-store";
 import { getAllProductSlugs, getProductBySlug, getProductSlug, slugify } from "@/lib/slugs";
-import { getLatestProducts, getTrendingProducts } from "@/lib/products";
+import { getLatestProducts, getTrendingProducts, isNoindexListing } from "@/lib/products";
 import { buildPageMetadata } from "@/lib/seo";
 import FloatingBackButton from "@/components/FloatingBackButton";
 import ProductJsonLd from "@/components/ProductJsonLd";
@@ -78,12 +78,15 @@ export async function generateMetadata({
   const product = getProductBySlug(slug);
   if (!product) return {};
 
-  return buildPageMetadata({
-    title: getProductSeoTitle(product),
-    description: getProductSeoDescription(product),
-    path: `/find/${getProductSlug(product)}`,
-    image: product.image || undefined,
-  });
+  return {
+    ...buildPageMetadata({
+      title: getProductSeoTitle(product),
+      description: getProductSeoDescription(product),
+      path: `/find/${getProductSlug(product)}`,
+      image: product.image || undefined,
+    }),
+    ...(isNoindexListing(product) && { robots: { index: false, follow: true } }),
+  };
 }
 
 export default async function ProductPage({ params }: ProductPageProps) {
@@ -218,16 +221,16 @@ export default async function ProductPage({ params }: ProductPageProps) {
           <Link href="/trending" className="text-sm font-bold text-muted hover:text-accent">
             Trending finds →
           </Link>
-          <Link href="/recently-added" className="text-sm font-bold text-muted hover:text-accent">
+          <Link href="/latest-finds" className="text-sm font-bold text-muted hover:text-accent">
             Recently added →
           </Link>
-          <Link href="/guides/beginner-guide-to-boonbuy" className="text-sm font-bold text-muted hover:text-accent">
+          <Link href="/how-to-use-boonbuy" className="text-sm font-bold text-muted hover:text-accent">
             New to BoonBuy? Beginner guide →
           </Link>
-          <Link href="/guides/how-to-check-qc-photos" className="text-sm font-bold text-muted hover:text-accent">
+          <Link href="/guides/what-are-qc-photos" className="text-sm font-bold text-muted hover:text-accent">
             How to check QC →
           </Link>
-          <Link href="/how-to-buy" className="text-sm font-bold text-muted hover:text-accent">
+          <Link href="/how-to-use-boonbuy" className="text-sm font-bold text-muted hover:text-accent">
             How to buy →
           </Link>
         </div>

@@ -43,7 +43,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
           "Taobao listings often include more review photos and structured SKUs than small Weidian shops. You still cannot ship overseas directly — the agent buys locally and warehouses the item.",
           "BoonBuy Finds highlights Taobao-sourced rows where the embedded link resolves correctly. Always confirm the SKU color and size on the BoonBuy screen.",
         ],
-        links: [{ href: "/boonbuy-taobao", label: "BoonBuy Taobao hub" }],
+        links: [{ href: "/how-to-buy-from-taobao", label: "BoonBuy Taobao hub" }],
       },
       {
         heading: "Find Taobao items",
@@ -51,8 +51,8 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
           "Search categories and brands here instead of random Taobao search in a language you do not read. Save QC references from the product page.",
         ],
         links: [
-          { href: "/china-spreadsheet", label: "China spreadsheet" },
-          { href: "/guides/how-to-buy-from-taobao", label: "Extended guide" },
+          { href: "/boonbuy-spreadsheet", label: "China spreadsheet" },
+          { href: "/how-to-buy-from-taobao", label: "Extended guide" },
         ],
       },
       {
@@ -110,7 +110,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
           "Shops rotate inventory quickly. A batch can sell out while a spreadsheet row still shows yesterday's price. Trust live BoonBuy totals at payment.",
           "Photos are often minimal — QC references from other buyers fill the gap.",
         ],
-        links: [{ href: "/boonbuy-weidian", label: "Weidian finds hub" }],
+        links: [{ href: "/how-to-buy-from-weidian", label: "Weidian finds hub" }],
       },
       {
         heading: "Open agent links",
@@ -123,7 +123,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         paragraphs: [
           "Weidian batches vary wildly at the same price point. Read multiple QC posts before grail spends.",
         ],
-        links: [{ href: "/how-to-find-best-reps", label: "Find best reps" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "Find best reps" }],
       },
     ],
     faqs: buildGuideFaqs("buying from Weidian"),
@@ -168,11 +168,11 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         paragraphs: [
           "Never skip warehouse photos on expensive lines. Build parcels when you have enough approved items to justify freight.",
         ],
-        links: [{ href: "/how-shipping-works", label: "Shipping" }],
+        links: [{ href: "/boonbuy-shipping", label: "Shipping" }],
       },
     ],
     faqs: buildGuideFaqs("shopping agents"),
-    relatedLinks: [{ href: "/guides/what-is-a-shopping-agent", label: "What is an agent" }],
+    relatedLinks: [{ href: "/boonbuy", label: "What is an agent" }],
     relatedArticleSlugs: GUIDE_RELATED,
     parentCrumb: { label: "Guides", href: "/guides" },
   }),
@@ -216,7 +216,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         paragraphs: [
           "Actual weight vs volumetric weight — carriers charge whichever is higher. Bulky jackets lose on dimensional weight.",
         ],
-        links: [{ href: "/how-to-save-on-shipping", label: "Save on shipping" }],
+        links: [{ href: "/boonbuy-shipping", label: "Save on shipping" }],
       },
       {
         heading: "Customs",
@@ -227,7 +227,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       },
     ],
     faqs: buildGuideFaqs("agent shipping"),
-    relatedLinks: [{ href: "/guides/how-shipping-works-with-agents", label: "Extended guide" }],
+    relatedLinks: [{ href: "/boonbuy-shipping", label: "Extended guide" }],
     relatedArticleSlugs: ["how-to-save-on-shipping", "how-to-declare-parcels", "boonbuy-shipping"],
     parentCrumb: { label: "Guides", href: "/guides" },
   }),
@@ -271,7 +271,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       },
     ],
     faqs: buildGuideFaqs("saving on shipping"),
-    relatedLinks: [{ href: "/how-shipping-works", label: "How shipping works" }],
+    relatedLinks: [{ href: "/boonbuy-shipping", label: "How shipping works" }],
     relatedArticleSlugs: ["how-shipping-works", "boonbuy-shipping", "how-to-declare-parcels"],
     parentCrumb: { label: "Guides", href: "/guides" },
   }),
@@ -299,7 +299,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         paragraphs: [
           "Declare in the ballpark of what you paid, adjusted for your country's duty-free thresholds. Extreme lows flag parcels.",
         ],
-        links: [{ href: "/how-to-avoid-customs", label: "Avoid customs issues" }],
+        links: [{ href: "/how-to-declare-parcels", label: "Avoid customs issues" }],
       },
       {
         heading: "Country habits",
@@ -309,7 +309,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       },
     ],
     faqs: buildGuideFaqs("parcel declarations"),
-    relatedLinks: [{ href: "/how-shipping-works", label: "Shipping" }],
+    relatedLinks: [{ href: "/boonbuy-shipping", label: "Shipping" }],
     relatedArticleSlugs: ["how-to-avoid-customs", "how-shipping-works", "boonbuy-shipping"],
     parentCrumb: { label: "Guides", href: "/guides" },
   }),
@@ -370,7 +370,6 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         ],
         links: [
           { href: "/boonbuy-qc", label: "BoonBuy QC" },
-          { href: "/top-qc-finds", label: "Top QC finds" },
         ],
       },
       {
@@ -387,7 +386,7 @@ export const GUIDE_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       },
     ],
     faqs: buildGuideFaqs("finding quality reps"),
-    relatedLinks: [{ href: "/best-rep-sneakers", label: "Best rep sneakers" }],
+    relatedLinks: [{ href: "/categories/shoes", label: "Best rep sneakers" }],
     relatedArticleSlugs: ["how-to-use-boonbuy", "boonbuy-qc", "how-to-buy-from-weidian"],
     parentCrumb: { label: "Guides", href: "/guides" },
   }),

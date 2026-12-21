@@ -3,12 +3,12 @@ import Link from "next/link";
 const TIPS = [
   {
     text: "New to BoonBuy?",
-    href: "/guides/beginner-guide-to-boonbuy",
+    href: "/how-to-use-boonbuy",
     label: "Read the beginner guide",
   },
   {
     text: "Not sure what QC means?",
-    href: "/guides/how-to-check-qc-photos",
+    href: "/guides/what-are-qc-photos",
     label: "Learn how to check QC photos",
   },
   {
@@ -18,7 +18,7 @@ const TIPS = [
   },
   {
     text: "Want fresh products?",
-    href: "/recently-added",
+    href: "/latest-finds",
     label: "View Recently Added",
   },
   {

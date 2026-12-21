@@ -66,9 +66,9 @@ function pathFor(slug: string): string {
 }
 
 const BUYING_LINKS = [
-  { href: "/what-is-boonbuy-finds", label: "How to use BoonBuy Finds" },
-  { href: "/guides/how-to-check-qc-photos", label: "QC photo guide" },
-  { href: "/how-to-buy", label: "How to buy" },
+  { href: "/about", label: "How to use BoonBuy Finds" },
+  { href: "/guides/what-are-qc-photos", label: "QC photo guide" },
+  { href: "/how-to-use-boonbuy", label: "How to buy" },
 ];
 
 export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
@@ -89,9 +89,8 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     categoryLinks: ["shoes"],
     relatedLinks: [
       { href: "/brands/nike", label: "All Nike" },
-      { href: "/top-nike-finds", label: "Top Nike list" },
-      { href: "/best-jordan-finds", label: "Jordan finds" },
-      { href: "/best-shoes", label: "Best shoes" },
+      { href: "/brands/jordan", label: "Jordan finds" },
+      { href: "/categories/shoes", label: "Best shoes" },
     ],
     faqs: [
       {
@@ -125,8 +124,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     categoryLinks: ["shoes"],
     relatedLinks: [
       { href: "/brands/jordan", label: "All Jordan" },
-      { href: "/best-nike-finds", label: "Nike finds" },
-      { href: "/best-jordan-finds-2026", label: "Jordan 2026 list" },
+      { href: "/brands/nike", label: "Nike finds" },
     ],
     faqs: [
       {
@@ -154,8 +152,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     categoryLinks: ["shoes"],
     relatedLinks: [
       { href: "/categories/shoes", label: "Shoe category" },
-      { href: "/top-rep-sneakers", label: "Top sneakers" },
-      { href: "/best-nike-finds", label: "Nike finds" },
+      { href: "/brands/nike", label: "Nike finds" },
     ],
     faqs: [
       {
@@ -184,8 +181,8 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     categoryLinks: ["hoodies-and-pants", "tshirts-and-shorts"],
     relatedLinks: [
       { href: "/brands/stussy", label: "All Stussy" },
-      { href: "/best-hoodies", label: "Best hoodies" },
-      { href: "/top-streetwear-finds", label: "Streetwear picks" },
+      { href: "/categories/hoodies-and-pants", label: "Best hoodies" },
+      { href: "/streetwear-finds", label: "Streetwear picks" },
     ],
     faqs: [
       {
@@ -217,7 +214,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
         ],
         links: [
           { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet guide" },
-          { href: "/best-nike-finds", label: "Best Nike finds" },
+          { href: "/brands/nike", label: "Best Nike finds" },
         ],
       },
     ],
@@ -251,7 +248,6 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     getProducts: TOP_LISTS["best-jordan-finds-2026"].getProducts,
     relatedLinks: [
       { href: "/brands/jordan", label: "Jordan brand page" },
-      { href: "/best-jordan-finds", label: "Best Jordan finds" },
       { href: "/boonbuy-spreadsheet", label: "Spreadsheet hub" },
     ],
     faqs: [
@@ -280,7 +276,6 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     categoryLinks: ["shoes"],
     relatedLinks: [
       { href: "/categories/shoes", label: "All shoes" },
-      { href: "/best-shoes", label: "Best shoes" },
       { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
     ],
     faqs: [
@@ -309,8 +304,8 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
       keywords: ["stussy", "corteiz", "supreme", "bape", "hoodie", "cargo"],
     },
     relatedLinks: [
-      { href: "/top-streetwear-finds", label: "Top streetwear" },
-      { href: "/best-hoodies", label: "Best hoodies" },
+      { href: "/streetwear-finds", label: "Top streetwear" },
+      { href: "/categories/hoodies-and-pants", label: "Best hoodies" },
       { href: "/boonbuy-spreadsheet", label: "Spreadsheet hub" },
     ],
     faqs: [
@@ -337,10 +332,10 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     updateFrequency: "weekly",
     filter: { trending: true },
     relatedLinks: [
-      { href: "/litbuy-finds", label: "LitBuy finds hub" },
+      { href: "/boonbuy-finds", label: "LitBuy finds hub" },
       { href: "/boonbuy-vs-litbuy", label: "BoonBuy vs LitBuy" },
       { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
-      { href: "/best-boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
+      { href: "/boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
     ],
     faqs: [
       {
@@ -371,9 +366,9 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     updateFrequency: "weekly",
     filter: { trending: true },
     relatedLinks: [
-      { href: "/mulebuy-finds", label: "MuleBuy finds hub" },
+      { href: "/boonbuy-finds", label: "MuleBuy finds hub" },
       { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
-      { href: "/boonbuy-vs-mulebuy", label: "BoonBuy vs MuleBuy" },
+      { href: "/boonbuy-vs-other-agents", label: "BoonBuy vs MuleBuy" },
     ],
     faqs: [
       {
@@ -399,7 +394,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     updateFrequency: "weekly",
     filter: { trending: true },
     relatedLinks: [
-      { href: "/kakobuy-finds", label: "Kakobuy finds hub" },
+      { href: "/boonbuy-finds", label: "Kakobuy finds hub" },
       { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
     ],
     faqs: [
@@ -426,7 +421,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     updateFrequency: "weekly",
     filter: { trending: true },
     relatedLinks: [
-      { href: "/oopbuy-finds", label: "OopBuy finds hub" },
+      { href: "/boonbuy-finds", label: "OopBuy finds hub" },
       { href: "/boonbuy-vs-oopbuy", label: "BoonBuy vs OopBuy" },
     ],
     faqs: [
@@ -452,7 +447,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     updateFrequency: "weekly",
     filter: { trending: true },
     relatedLinks: [
-      { href: "/acbuy-finds", label: "ACBuy finds hub" },
+      { href: "/boonbuy-finds", label: "ACBuy finds hub" },
       { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
     ],
     faqs: [
@@ -500,8 +495,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
           "BoonBuy Finds links and QC workflow examples on this site are BoonBuy-only. Browse here, then checkout on BoonBuy with direct links.",
         ],
         links: [
-          { href: "/mulebuy-finds", label: "MuleBuy finds" },
-          { href: "/boonbuy-finds", label: "BoonBuy finds" },
+          { href: "/boonbuy-finds", label: "MuleBuy finds" },
         ],
       },
     ],
@@ -516,7 +510,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
       },
     ],
     relatedLinks: [
-      { href: "/guides/what-is-a-shopping-agent", label: "Shopping agent guide" },
+      { href: "/boonbuy", label: "Shopping agent guide" },
       { href: "/boonbuy-vs-other-agents", label: "More comparisons" },
       { href: "/best-shopping-agent", label: "Best shopping agent" },
       { href: "/boonbuy-questions", label: "BoonBuy questions" },
@@ -576,8 +570,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
       },
     ],
     relatedLinks: [
-      { href: "/oopbuy-finds", label: "OopBuy finds" },
-      { href: "/boonbuy-finds", label: "BoonBuy finds" },
+      { href: "/boonbuy-finds", label: "OopBuy finds" },
       { href: "/best-shopping-agent", label: "Agent overview" },
       { href: "/boonbuy-questions", label: "BoonBuy questions" },
     ],
@@ -616,10 +609,10 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
           "BoonBuy Finds is built around BoonBuy discovery and checkout. Other agents remain useful for quote shopping; this catalog’s buy buttons open BoonBuy.",
         ],
         links: [
-          { href: "/what-is-boonbuy", label: "What is BoonBuy?" },
+          { href: "/boonbuy", label: "What is BoonBuy?" },
           { href: "/boonbuy-vs-litbuy", label: "BoonBuy vs LitBuy" },
-          { href: "/boonbuy-vs-cnfans", label: "BoonBuy vs CNFans" },
-          { href: "/how-shipping-works", label: "Shipping basics" },
+          { href: "/boonbuy-vs-other-agents", label: "BoonBuy vs CNFans" },
+          { href: "/boonbuy-shipping", label: "Shipping basics" },
         ],
       },
       {
@@ -628,8 +621,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
           "Start with BoonBuy if you shop this catalog. Compare LitBuy, Kakobuy, MuleBuy, OopBuy, and CNFans when your circle already standardizes on those wallets or when a live freight quote wins clearly.",
         ],
         links: [
-          { href: "/boonbuy-vs-kakobuy", label: "vs Kakobuy" },
-          { href: "/boonbuy-vs-mulebuy", label: "vs MuleBuy" },
+          { href: "/boonbuy-vs-other-agents", label: "vs Kakobuy" },
           { href: "/boonbuy-vs-oopbuy", label: "vs OopBuy" },
           { href: "/boonbuy-coupons", label: "BoonBuy coupons" },
         ],
@@ -640,11 +632,6 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
       { href: "/boonbuy", label: "BoonBuy hub" },
       { href: "/boonbuy-finds", label: "BoonBuy finds" },
       { href: "/boonbuy-questions", label: "BoonBuy questions" },
-      { href: "/mulebuy-finds", label: "MuleBuy finds" },
-      { href: "/kakobuy-finds", label: "Kakobuy finds" },
-      { href: "/oopbuy-finds", label: "OopBuy finds" },
-      { href: "/litbuy-finds", label: "LitBuy finds" },
-      { href: "/acbuy-finds", label: "ACBuy finds" },
     ],
     faqs: [
       {
@@ -676,9 +663,8 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     filter: { freshness: "popularToday" },
     productLimit: 48,
     relatedLinks: [
-      { href: "/most-popular-finds-now", label: "Most popular now" },
-      { href: "/trending-this-week", label: "Trending this week" },
-      { href: "/recently-added", label: "Recently added" },
+      { href: "/trending", label: "Most popular now" },
+      { href: "/latest-finds", label: "Recently added" },
     ],
     faqs: [
       {
@@ -706,8 +692,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     productLimit: 48,
     relatedLinks: [
       { href: "/trending", label: "Trending hub" },
-      { href: "/trending-today", label: "Trending today" },
-      { href: "/best-finds-this-week", label: "Best this week" },
+      { href: "/latest-finds", label: "Best this week" },
     ],
     faqs: [
       {
@@ -734,9 +719,7 @@ export const SEO_LANDING_CONFIG: Record<string, SeoLandingPageEntry> = {
     filter: { freshness: "bestValue" },
     productLimit: 48,
     relatedLinks: [
-      { href: "/best-under-20", label: "Best under $20" },
-      { href: "/top-budget-finds", label: "Top budget finds" },
-      { href: "/collections/best-budget-finds", label: "Budget collection" },
+      { href: "/best-budget-finds", label: "Best under $20" },
     ],
     faqs: [
       {

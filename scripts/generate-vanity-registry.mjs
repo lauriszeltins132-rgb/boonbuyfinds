@@ -219,26 +219,26 @@ const CATEGORIES = {
   sneakers: "/categories/shoes",
   sneaker: "/categories/shoes",
   shoes: "/categories/shoes",
-  hoodies: "/categories/hoodies",
-  hoodie: "/categories/hoodies",
-  jackets: "/categories/jackets",
-  jacket: "/categories/jackets",
+  hoodies: "/categories/hoodies-and-pants",
+  hoodie: "/categories/hoodies-and-pants",
+  jackets: "/categories/coats-and-jackets",
+  jacket: "/categories/coats-and-jackets",
   bags: "/categories/bags",
   bag: "/categories/bags",
   accessories: "/categories/accessories",
-  jerseys: "/best-jerseys",
-  jersey: "/best-jerseys",
+  jerseys: "/categories/tshirts-and-shorts",
+  jersey: "/categories/tshirts-and-shorts",
 };
 
 const COLLECTIONS = {
   trending: "/trending",
   latest: "/latest-finds",
-  under50: "/best-under-50",
-  "under-50": "/best-under-50",
-  "nike-finds": "/collections/best-nike-finds",
-  "moncler-finds": "/collections/best-moncler-finds",
-  "jordan-finds": "/collections/best-jordan-finds",
-  "stussy-finds": "/collections/best-stussy-finds",
+  under50: "/best-budget-finds",
+  "under-50": "/best-budget-finds",
+  "nike-finds": "/brands/nike",
+  "moncler-finds": "/brands/moncler",
+  "jordan-finds": "/brands/jordan",
+  "stussy-finds": "/brands/stussy",
 };
 
 function slugify(name) {

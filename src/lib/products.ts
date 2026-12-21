@@ -30,6 +30,11 @@ const browsableRows = filterBrowsableProducts(
 );
 
 const gscImpressions = gscProductImpressions as Record<string, number>;
+
+/** Thin listing: no QC link and no Search Console impressions → noindex and out of the sitemap. */
+export function isNoindexListing(product: Product): boolean {
+  return !product.qc_link?.trim() && !gscImpressions[String(product.id)];
+}
 const canonicalIdByListing = new Map<string, string>();
 const conflictingListings = new Set<string>();
 {

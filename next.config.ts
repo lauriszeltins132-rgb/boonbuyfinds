@@ -22,6 +22,19 @@ function loadVanityRegistry(): VanityRegistry {
 
 const vanity = loadVanityRegistry();
 
+// Consolidation map (docs/CONSOLIDATION-MAP.md): retired hub page → the one page that owns its topic.
+const consolidated = require("./src/data/consolidated-page-redirects.json") as Record<string, string>;
+const SITE = "https://boonbuyfinds.net";
+type Redirect = Awaited<ReturnType<NonNullable<NextConfig["redirects"]>>>[number];
+/** Point any redirect destination at its final URL so nothing chains through a retired page. */
+function finalDestination(destination: string): string {
+  if (destination.startsWith(SITE)) {
+    const path = destination.slice(SITE.length);
+    return consolidated[path] ? SITE + consolidated[path] : destination;
+  }
+  return consolidated[destination] ?? destination;
+}
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   staticPageGenerationTimeout: 300,
@@ -108,8 +121,14 @@ const nextConfig: NextConfig = {
         destination: `/brands/${canonical}`,
       }));
 
+    const consolidatedPaths = Object.entries(consolidated).map(([source, destination]) => ({
+      source,
+      destination,
+    }));
+
     const hostRemaps = marketingHosts.flatMap((host) =>
       [
+        ...consolidatedPaths,
         ...shortMarketingPaths,
         ...vanityOnlyMarketingPaths,
         ...categoryShortcuts,
@@ -123,7 +142,7 @@ const nextConfig: NextConfig = {
       }))
     );
 
-    return [
+    const rules: Redirect[] = [
       // One-hop remaps from boonbuys.com short URLs → canonical hubs
       ...hostRemaps,
 
@@ -148,6 +167,7 @@ const nextConfig: NextConfig = {
 
       // Same short aliases on the primary domain (skip identity paths like /trending → /trending)
       ...[
+        ...consolidatedPaths,
         ...shortMarketingPaths,
         ...categoryShortcuts,
         ...collectionShortcuts,
@@ -344,6 +364,34 @@ const nextConfig: NextConfig = {
       { source: "/guides/boonbuy-finds", destination: "/boonbuy-finds", permanent: true },
       { source: "/guides/boonbuy-qc-photos", destination: "/boonbuy-qc", permanent: true },
     ];
+
+    // Resolve every destination to its final URL (consolidation map + other primary redirects),
+    // then keep the first rule per host+source. Result: every redirect is one hop.
+    const primaryHop = new Map<string, string>();
+    for (const rule of rules) {
+      if (!rule.has && !primaryHop.has(rule.source)) primaryHop.set(rule.source, rule.destination);
+    }
+    const resolve = (destination: string): string => {
+      for (let i = 0; i < 5; i++) {
+        const next = finalDestination(destination);
+        const isAbsolute = next.startsWith(SITE);
+        const path = isAbsolute ? next.slice(SITE.length) : next;
+        const hop = primaryHop.get(path);
+        const resolved = hop && hop !== path ? (isAbsolute ? SITE + hop : hop) : next;
+        if (resolved === destination) return resolved;
+        destination = resolved;
+      }
+      return destination;
+    };
+    const seen = new Set<string>();
+    return rules
+      .map((rule) => ({ ...rule, destination: resolve(rule.destination) }))
+      .filter((rule) => {
+        const key = `${rule.has?.[0]?.value ?? ""} ${rule.source}`;
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
   },
   images: {
     remotePatterns: [

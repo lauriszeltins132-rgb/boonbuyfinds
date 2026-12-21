@@ -90,13 +90,13 @@ export default function BrandsPage() {
           </p>
           <div className="mt-4 flex flex-wrap gap-2">
             <Link
-              href="/collections/best-nike-finds"
+              href="/brands/nike"
               className="rounded-full border border-border px-3 py-1.5 text-xs font-bold hover:border-accent/40 hover:text-accent"
             >
               Best Nike finds
             </Link>
             <Link
-              href="/collections/best-moncler-finds"
+              href="/brands/moncler"
               className="rounded-full border border-border px-3 py-1.5 text-xs font-bold hover:border-accent/40 hover:text-accent"
             >
               Best Moncler finds
@@ -126,7 +126,7 @@ export default function BrandsPage() {
               QC photos
             </Link>
             <Link
-              href="/guides/beginner-guide-to-boonbuy"
+              href="/how-to-use-boonbuy"
               className="rounded-full border border-border px-3 py-1.5 text-xs font-bold hover:border-accent/40 hover:text-accent"
             >
               How to buy guide

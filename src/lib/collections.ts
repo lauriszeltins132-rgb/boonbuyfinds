@@ -40,7 +40,7 @@ export const COLLECTIONS: Record<string, CollectionConfig> = {
       "The newest BoonBuy finds — recently added products across sneakers, streetwear, accessories, and electronics.",
     intro:
       "Fresh drops land here first. Browse the latest additions with photos, pricing, and outbound BoonBuy purchase links.",
-    href: "/new-finds",
+    href: "/latest-finds",
     getProducts: getLatestProducts,
   },
   "best-under-30": {
@@ -51,7 +51,7 @@ export const COLLECTIONS: Record<string, CollectionConfig> = {
       "Affordable BoonBuy finds under $30 — budget-friendly sneakers and fashion with direct agent links.",
     intro:
       "Strong value picks that stay under $30. Ideal when you want quality finds without overspending.",
-    href: "/best-under-30",
+    href: "/best-budget-finds",
     getProducts: () => getDealProducts(30),
   },
   "daily-drop": {
@@ -62,7 +62,7 @@ export const COLLECTIONS: Record<string, CollectionConfig> = {
       "Today’s featured BoonBuy find — one standout product selected automatically every day.",
     intro:
       "One featured product changes every day at midnight UTC. Come back tomorrow for the next drop.",
-    href: "/daily-drop",
+    href: "/latest-finds",
     getProducts: () => [getDailyDrop()],
   },
   "hidden-gems": {
@@ -73,7 +73,7 @@ export const COLLECTIONS: Record<string, CollectionConfig> = {
       "Underrated BoonBuy finds with strong photos and QC — quality picks outside the main spotlight.",
     intro:
       "These listings fly under the radar but still deliver on photos, QC references, and direct buy links.",
-    href: "/hidden-gems",
+    href: "/boonbuy-finds",
     getProducts: () => getHiddenGems(48),
   },
   "editors-picks": {
@@ -84,7 +84,7 @@ export const COLLECTIONS: Record<string, CollectionConfig> = {
       "Hand-selected BoonBuy finds with photos and QC — editor-curated highlights from across the catalog.",
     intro:
       "A tighter shortlist of listings that combine strong visuals, QC availability, and clear purchase paths.",
-    href: "/editors-picks",
+    href: "/boonbuy-finds",
     getProducts: () => getEditorsPicks(48),
   },
 };

@@ -1,3 +1,4 @@
+import { finalHref, isRetiredPath, uniqueLinks } from "@/lib/consolidated-links";
 import Link from "next/link";
 import { COLLECTION_SLUGS, COLLECTIONS } from "@/lib/collections";
 import { CATEGORY_ALIAS_SLUGS } from "@/lib/category-aliases";
@@ -36,15 +37,16 @@ const BEST_OF_LINKS = BEST_OF_SLUGS.slice(0, 6).map((slug) => {
 
 const GUIDE_LINKS = [
   { href: "/guides", label: "Guides" },
-  { href: "/collections", label: "Collections" },
-  { href: "/most-popular-finds-now", label: "Popular now" },
+  { href: "/boonbuy-finds", label: "Collections" },
+  { href: "/trending", label: "Popular now" },
   { href: "/boonbuy-spreadsheet", label: "Spreadsheet guide" },
 ];
 
 export default function RelatedSeoLinks() {
   const discoveryCollections = COLLECTION_SLUGS.filter((slug) => slug !== "trending")
-    .slice(0, 4)
-    .map((slug) => COLLECTIONS[slug]);
+    .map((slug) => COLLECTIONS[slug])
+    .filter((item) => !isRetiredPath(item.href))
+    .slice(0, 4);
 
   return (
     <section className="px-4 pb-4 sm:px-6">
@@ -53,7 +55,7 @@ export default function RelatedSeoLinks() {
           Explore more
         </p>
         <div className="mt-3 flex flex-wrap gap-2">
-          {SHARE_COLLECTION_LINKS.map((link) => (
+          {uniqueLinks(SHARE_COLLECTION_LINKS).map((link) => (
             <Link
               key={link.href}
               href={link.href}
@@ -71,7 +73,7 @@ export default function RelatedSeoLinks() {
               {item.title}
             </Link>
           ))}
-          {CATEGORY_ALIAS_SLUGS.slice(0, 4).map((slug) => (
+          {CATEGORY_ALIAS_SLUGS.filter((slug) => !isRetiredPath(`/categories/${slug}`)).slice(0, 4).map((slug) => (
             <Link
               key={slug}
               href={`/categories/${slug}`}
@@ -89,7 +91,7 @@ export default function RelatedSeoLinks() {
               {slug.replace(/-/g, " ")}
             </Link>
           ))}
-          {BEST_OF_LINKS.map((link) => (
+          {uniqueLinks(BEST_OF_LINKS).map((link) => (
             <Link
               key={link.href}
               href={link.href}

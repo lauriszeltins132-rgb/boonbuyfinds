@@ -26,12 +26,9 @@ export type StaticPage = {
 const GUIDE_LINKS = [
   { href: "/guides", label: "All guides" },
   { href: "/boonbuy-questions", label: "BoonBuy questions" },
-  { href: "/guides/beginner-guide-to-boonbuy", label: "Beginner guide" },
-  { href: "/guides/how-boonbuy-works", label: "How BoonBuy works" },
-  { href: "/how-to-buy", label: "How to buy" },
-  { href: "/best-rep-sneakers", label: "Best rep sneakers" },
+  { href: "/how-to-use-boonbuy", label: "Beginner guide" },
+  { href: "/categories/shoes", label: "Best rep sneakers" },
   { href: "/trending", label: "Trending finds" },
-  { href: "/categories/shoes", label: "Shoe finds" },
 ];
 
 const TRUST_LINKS = [
@@ -75,8 +72,8 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
           "Featured rails and top lists rank items by category placement, QC availability, image quality, and engagement signals when available.",
         ],
         links: [
-          { href: "/guides/boonbuy-spreadsheet-guide", label: "Spreadsheet guide" },
-          { href: "/recently-added", label: "Recently added" },
+          { href: "/boonbuy-spreadsheet", label: "Spreadsheet guide" },
+          { href: "/latest-finds", label: "Recently added" },
         ],
       },
       {
@@ -87,7 +84,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
         ],
         links: [
           { href: "/guides/what-are-qc-photos", label: "What are QC photos?" },
-          { href: "/best-qc-approved-finds", label: "QC-approved finds" },
+          { href: "/boonbuy-qc", label: "QC-approved finds" },
         ],
       },
       {
@@ -107,8 +104,8 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
           "Agents like BoonBuy let you buy from Weidian, Taobao, and 1688 in one cart, store items in a warehouse, and combine shipments internationally. BoonBuy Finds helps you discover listings before you open the agent checkout flow.",
         ],
         links: [
-          { href: "/guides/what-is-a-shopping-agent", label: "What is an agent?" },
-          { href: "/guides/how-to-order-from-boonbuy", label: "How to order" },
+          { href: "/boonbuy", label: "What is an agent?" },
+          { href: "/how-to-use-boonbuy", label: "How to order" },
         ],
       },
       {
@@ -118,8 +115,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
           "Agent links may be affiliate links. If you register or buy through them, we may earn a commission at no extra cost to you. This supports the site.",
         ],
         links: [
-          { href: "/guides/how-to-use-boonbuy-agent-links", label: "Agent links guide" },
-          { href: "/guides/how-to-order-from-boonbuy", label: "How to order" },
+          { href: "/how-to-use-boonbuy", label: "Agent links guide" },
         ],
       },
       {
@@ -137,7 +133,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
           "Always verify product details on BoonBuy, read community feedback, and use your own judgment before ordering. Laws around imports vary by country — that is your responsibility.",
         ],
         links: [
-          { href: "/guides/beginner-guide-to-boonbuy", label: "Beginner guide" },
+          { href: "/how-to-use-boonbuy", label: "Beginner guide" },
           { href: "/guides/what-are-qc-photos", label: "What are QC photos?" },
         ],
       },
@@ -216,8 +212,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
           "BoonBuy Finds does not process orders. For payment, warehouse, QC, or shipping issues, contact BoonBuy directly or ask in the buyer communities above.",
         ],
         links: [
-          { href: "/guides/how-to-order-from-boonbuy", label: "How to order guide" },
-          { href: "/guides/beginner-guide-to-boonbuy", label: "Beginner guide" },
+          { href: "/how-to-use-boonbuy", label: "How to order guide" },
         ],
       },
       {
@@ -345,7 +340,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
             label: "Claim 40% Coupon",
           },
           { href: "/boonbuy-coupons", label: "BoonBuy coupons guide" },
-          { href: "/deals", label: "Deals under $30" },
+          { href: "/latest-finds", label: "Deals under $30" },
         ],
       },
       {
@@ -409,7 +404,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
           "Pick one affordable item from our Best Under $30 collection. You learn the full flow — payment, warehouse, QC, shipping — without risking a large budget.",
         ],
         links: [
-          { href: "/deals", label: "Deals under $30" },
+          { href: "/latest-finds", label: "Deals under $30" },
           { href: "/best-budget-finds", label: "Best budget finds" },
         ],
       },
@@ -418,7 +413,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
         paragraphs: [
           "QC means quality check photos taken at the warehouse. Compare them to retail photos and community reviews. Small flaws might be acceptable; major flaws are not.",
         ],
-        links: [{ href: "/how-to-buy", label: "Full buying guide" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "Full buying guide" }],
       },
       {
         heading: "Use categories and brands",
@@ -481,7 +476,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
         links: [
           { href: "/categories/shoes", label: "All shoes" },
           { href: "/trending", label: "Trending" },
-          { href: "/daily-drop", label: "Daily drop" },
+          { href: "/latest-finds", label: "Daily drop" },
         ],
       },
       {
@@ -510,14 +505,14 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
         paragraphs: [
           "Our deals page filters the catalog to items at or below $30, sorted with photos first so you can scan quickly.",
         ],
-        links: [{ href: "/deals", label: "Shop deals under $30" }],
+        links: [{ href: "/latest-finds", label: "Shop deals under $30" }],
       },
       {
         heading: "Hidden gems",
         paragraphs: [
           "Hidden gems are strong products that fly under the radar — fewer clicks, but often great value when you want something different from the hype list.",
         ],
-        links: [{ href: "/hidden-gems", label: "Hidden gems" }],
+        links: [{ href: "/boonbuy-finds", label: "Hidden gems" }],
       },
       {
         heading: "Good categories for budget buys",
@@ -525,9 +520,9 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
           "T-shirts, accessories, and basic hoodies often land under $30. Electronics and premium outerwear usually do not — set expectations accordingly.",
         ],
         links: [
-          { href: "/categories/tshirts", label: "T-shirts" },
+          { href: "/categories/tshirts-and-shorts", label: "T-shirts" },
           { href: "/categories/accessories", label: "Accessories" },
-          { href: "/categories/hoodies", label: "Hoodies" },
+          { href: "/categories/hoodies-and-pants", label: "Hoodies" },
         ],
       },
     ],
@@ -567,8 +562,8 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
             label: "Claim 40% Coupon",
           },
           { href: "/boonbuy-coupons", label: "BoonBuy coupons" },
-          { href: "/deals", label: "Deals under $30" },
-          { href: "/new-user-guide", label: "New user guide" },
+          { href: "/latest-finds", label: "Deals under $30" },
+          { href: "/how-to-use-boonbuy", label: "New user guide" },
         ],
       },
     ],
@@ -676,7 +671,6 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
             label: "Register on BoonBuy",
           },
           { href: "/boonbuy-coupons", label: "BoonBuy coupons" },
-          { href: "/boonbuy-shipping-coupon", label: "Shipping coupon" },
           { href: "/boonbuy-finds", label: "Browse BoonBuy finds" },
         ],
       },
@@ -700,7 +694,6 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
         links: [
           { href: "/boonbuy-shipping", label: "BoonBuy shipping" },
           { href: "/boonbuy-coupons", label: "BoonBuy coupons" },
-          { href: "/boonbuy-shipping-coupon", label: "Shipping coupon" },
           { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
         ],
       },
@@ -722,7 +715,7 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
       { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
       { href: "/boonbuy-qc", label: "BoonBuy QC" },
       { href: "/boonbuy-shipping", label: "BoonBuy shipping" },
-      { href: "/guides/beginner-guide-to-boonbuy", label: "Beginner guide" },
+      { href: "/how-to-use-boonbuy", label: "Beginner guide" },
       { href: "https://boonbuy.com", label: "Official BoonBuy site" },
     ],
   },

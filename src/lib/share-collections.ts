@@ -60,13 +60,12 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
       "Premium Nike picks from the BoonBuy Finds catalog. Ideal for Telegram shares, Pinterest boards, and haul planning.",
     getProducts: TOP_LISTS["top-nike-finds"].getProducts,
     relatedLinks: [
-      { href: "/top-nike-finds", label: "Top Nike list" },
-      { href: "/brands/nike", label: "All Nike" },
+      { href: "/brands/nike", label: "Top Nike list" },
       { href: "/boonbuy-finds", label: "BoonBuy finds hub" },
     ],
     clusterLinks: [
-      { href: "/collections/best-sneakers", label: "Best sneakers" },
-      { href: "/collections/best-jordan-finds", label: "Jordan finds" },
+      { href: "/categories/shoes", label: "Best sneakers" },
+      { href: "/brands/jordan", label: "Jordan finds" },
     ],
   }),
   "best-jordan-finds": wrap("best-jordan-finds", {
@@ -79,12 +78,11 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
       "Jordan-heavy collection ranked for photos and QC. Share this page when someone asks for Jordan links.",
     getProducts: TOP_LISTS["best-jordan-finds-2026"].getProducts,
     relatedLinks: [
-      { href: "/best-jordan-finds-2026", label: "Jordan 2026 list" },
-      { href: "/brands/jordan", label: "All Jordan" },
+      { href: "/brands/jordan", label: "Jordan 2026 list" },
     ],
     clusterLinks: [
-      { href: "/collections/best-nike-finds", label: "Nike finds" },
-      { href: "/collections/best-sneakers", label: "Sneakers" },
+      { href: "/brands/nike", label: "Nike finds" },
+      { href: "/categories/shoes", label: "Sneakers" },
     ],
   }),
   "best-moncler-finds": wrap("best-moncler-finds", {
@@ -98,11 +96,11 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
     getProducts: () =>
       filterFeaturedEligible(byBrand("Moncler")).slice(0, 72),
     relatedLinks: [
-      { href: "/guides/best-moncler-finds", label: "Moncler guide" },
-      { href: "/collections/best-jackets", label: "Best jackets" },
+      { href: "/brands/moncler", label: "Moncler guide" },
+      { href: "/categories/coats-and-jackets", label: "Best jackets" },
     ],
     clusterLinks: [
-      { href: "/collections/best-qc-approved-finds", label: "QC finds" },
+      { href: "/boonbuy-qc", label: "QC finds" },
     ],
   }),
   "best-budget-finds": wrap("best-budget-finds", {
@@ -115,11 +113,11 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
       "Low-risk haul fillers and starter picks. Confirm live BoonBuy price before checkout.",
     getProducts: TOP_LISTS["top-budget-finds"].getProducts,
     relatedLinks: [
-      { href: "/top-budget-finds", label: "Top budget list" },
-      { href: "/deals", label: "Deals page" },
+      { href: "/best-budget-finds", label: "Top budget list" },
+      { href: "/latest-finds", label: "Deals page" },
     ],
     clusterLinks: [
-      { href: "/guides/boonbuy-spreadsheet", label: "Spreadsheet guide" },
+      { href: "/boonbuy-spreadsheet", label: "Spreadsheet guide" },
     ],
   }),
   "best-qc-approved-finds": wrap("best-qc-approved-finds", {
@@ -132,11 +130,10 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
       "Listings with QC references attached. Use these when you want extra confidence before buying.",
     getProducts: TOP_LISTS["best-qc-approved-finds"].getProducts,
     relatedLinks: [
-      { href: "/best-qc-approved-finds", label: "QC list page" },
-      { href: "/boonbuy-qc", label: "QC guide" },
+      { href: "/boonbuy-qc", label: "QC list page" },
     ],
     clusterLinks: [
-      { href: "/collections/best-nike-finds", label: "Nike finds" },
+      { href: "/brands/nike", label: "Nike finds" },
     ],
   }),
   "best-jackets": wrap("best-jackets", {
@@ -153,10 +150,10 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
       ).slice(0, 72),
     relatedLinks: [
       { href: "/categories/coats-and-jackets", label: "Jackets category" },
-      { href: "/collections/best-moncler-finds", label: "Moncler finds" },
+      { href: "/brands/moncler", label: "Moncler finds" },
     ],
     clusterLinks: [
-      { href: "/collections/best-qc-approved-finds", label: "QC finds" },
+      { href: "/boonbuy-qc", label: "QC finds" },
     ],
   }),
   "best-bags": wrap("best-bags", {
@@ -169,11 +166,10 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
       "Handbags, crossbody, and backpack picks with photos and direct BoonBuy links.",
     getProducts: TOP_LISTS["top-designer-bags"].getProducts,
     relatedLinks: [
-      { href: "/top-designer-bags", label: "Designer bags list" },
-      { href: "/best-bag-brands-on-boonbuy", label: "Bag brands" },
+      { href: "/categories/bags", label: "Designer bags list" },
     ],
     clusterLinks: [
-      { href: "/collections/best-budget-finds", label: "Budget finds" },
+      { href: "/best-budget-finds", label: "Budget finds" },
     ],
   }),
   "best-sneakers": wrap("best-sneakers", {
@@ -186,12 +182,11 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
       "Sneaker-heavy shareable collection for TikTok bios, and Reddit threads.",
     getProducts: TOP_LISTS["top-rep-sneakers"].getProducts,
     relatedLinks: [
-      { href: "/top-rep-sneakers", label: "Top sneakers list" },
-      { href: "/categories/shoes", label: "Shoes category" },
+      { href: "/categories/shoes", label: "Top sneakers list" },
     ],
     clusterLinks: [
-      { href: "/collections/best-nike-finds", label: "Nike" },
-      { href: "/collections/best-jordan-finds", label: "Jordan" },
+      { href: "/brands/nike", label: "Nike" },
+      { href: "/brands/jordan", label: "Jordan" },
     ],
   }),
   "best-boonbuy-finds-2026": wrap("best-boonbuy-finds-2026", {
@@ -204,12 +199,12 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
       "A shareable snapshot of standout catalog picks for 2026. The catalog sync date is shown.",
     getProducts: () => getEditorsPicks(96),
     relatedLinks: [
-      { href: "/top-boonbuy-finds-this-month", label: "This month" },
-      { href: "/most-popular-finds-now", label: "Popular today" },
+      { href: "/latest-finds", label: "This month" },
+      { href: "/trending", label: "Popular today" },
       { href: "/boonbuy-finds", label: "BoonBuy finds hub" },
     ],
     clusterLinks: [
-      { href: "/collections/best-qc-approved-finds", label: "QC finds" },
+      { href: "/boonbuy-qc", label: "QC finds" },
     ],
   }),
   "boonbuy-spreadsheet-alternative": wrap("boonbuy-spreadsheet-alternative", {
@@ -222,11 +217,11 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
       "Skip endless rows. Search by brand, open product pages with QC badges, and share collection links instead of fragile sheet URLs.",
     getProducts: () => getEditorsPicks(72),
     relatedLinks: [
-      { href: "/guides/boonbuy-spreadsheet", label: "Spreadsheet guide" },
+      { href: "/boonbuy-spreadsheet", label: "Spreadsheet guide" },
       { href: "/boonbuy-finds", label: "BoonBuy finds hub" },
     ],
     clusterLinks: [
-      { href: "/collections/best-boonbuy-finds-2026", label: "Best finds 2026" },
+      { href: "/boonbuy-finds", label: "Best finds 2026" },
     ],
   }),
 
@@ -241,10 +236,10 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
     getProducts: () => filterFeaturedEligible(byBrand("Stussy")).slice(0, 72),
     relatedLinks: [
       { href: "/brands/stussy", label: "All Stussy" },
-      { href: "/collections/best-hoodies", label: "Best hoodies" },
+      { href: "/categories/hoodies-and-pants", label: "Best hoodies" },
     ],
     clusterLinks: [
-      { href: "/collections/best-corteiz-finds", label: "Corteiz finds" },
+      { href: "/brands/corteiz", label: "Corteiz finds" },
     ],
   }),
 
@@ -259,10 +254,10 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
     getProducts: () => filterFeaturedEligible(byBrand("Corteiz")).slice(0, 72),
     relatedLinks: [
       { href: "/brands/corteiz", label: "All Corteiz" },
-      { href: "/collections/best-hoodies", label: "Best hoodies" },
+      { href: "/categories/hoodies-and-pants", label: "Best hoodies" },
     ],
     clusterLinks: [
-      { href: "/collections/best-stussy-finds", label: "Stussy finds" },
+      { href: "/brands/stussy", label: "Stussy finds" },
     ],
   }),
 
@@ -281,12 +276,11 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
         )
       ).slice(0, 72),
     relatedLinks: [
-      { href: "/categories/hoodies", label: "Hoodies category" },
-      { href: "/best-hoodies", label: "Best hoodies list" },
+      { href: "/categories/hoodies-and-pants", label: "Hoodies category" },
     ],
     clusterLinks: [
-      { href: "/collections/best-stussy-finds", label: "Stussy" },
-      { href: "/collections/best-corteiz-finds", label: "Corteiz" },
+      { href: "/brands/stussy", label: "Stussy" },
+      { href: "/brands/corteiz", label: "Corteiz" },
     ],
   }),
 
@@ -301,9 +295,8 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
     getProducts: () => filterFeaturedEligible(byCategory("accessories")).slice(0, 72),
     relatedLinks: [
       { href: "/categories/accessories", label: "Accessories category" },
-      { href: "/best-accessories", label: "Best accessories list" },
     ],
-    clusterLinks: [{ href: "/collections/best-bags", label: "Best bags" }],
+    clusterLinks: [{ href: "/categories/bags", label: "Best bags" }],
   }),
 
   "best-under-20": wrap("best-under-20", {
@@ -315,10 +308,9 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
     intro: "Lowest-risk picks under $20 — ideal for first hauls or filling shipping weight.",
     getProducts: TOP_LISTS["top-products-under-20"].getProducts,
     relatedLinks: [
-      { href: "/best-under-20", label: "Under $20 list" },
-      { href: "/collections/best-under-30", label: "Under $30" },
+      { href: "/best-budget-finds", label: "Under $20 list" },
     ],
-    clusterLinks: [{ href: "/collections/best-budget-finds", label: "Budget finds" }],
+    clusterLinks: [{ href: "/best-budget-finds", label: "Budget finds" }],
   }),
 
   "best-under-30": wrap("best-under-30", {
@@ -330,10 +322,9 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
     intro: "Budget-friendly rotation pieces under $30 with direct BoonBuy links.",
     getProducts: TOP_LISTS["top-budget-finds"].getProducts,
     relatedLinks: [
-      { href: "/best-under-30", label: "Under $30 list" },
-      { href: "/collections/best-under-50", label: "Under $50" },
+      { href: "/best-budget-finds", label: "Under $30 list" },
     ],
-    clusterLinks: [{ href: "/collections/best-under-20", label: "Under $20" }],
+    clusterLinks: [{ href: "/best-budget-finds", label: "Under $20" }],
   }),
 
   "best-under-50": wrap("best-under-50", {
@@ -345,10 +336,9 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
     intro: "Mid-budget picks under $50 — strong value for haul building and first-time buyers.",
     getProducts: TOP_LISTS["top-products-under-50"].getProducts,
     relatedLinks: [
-      { href: "/best-under-50", label: "Under $50 list" },
-      { href: "/collections/best-under-100", label: "Under $100" },
+      { href: "/best-budget-finds", label: "Under $50 list" },
     ],
-    clusterLinks: [{ href: "/collections/best-sneakers", label: "Best sneakers" }],
+    clusterLinks: [{ href: "/categories/shoes", label: "Best sneakers" }],
   }),
 
   "best-under-100": wrap("best-under-100", {
@@ -360,10 +350,9 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
     intro: "Mid-range haul picks under $100 with photos, QC links, and verified agent checkout.",
     getProducts: TOP_LISTS["top-products-under-100"].getProducts,
     relatedLinks: [
-      { href: "/best-under-100", label: "Under $100 list" },
-      { href: "/collections/best-under-50", label: "Under $50" },
+      { href: "/best-budget-finds", label: "Under $100 list" },
     ],
-    clusterLinks: [{ href: "/collections/best-jackets", label: "Best jackets" }],
+    clusterLinks: [{ href: "/categories/coats-and-jackets", label: "Best jackets" }],
   }),
 
   "top-qc-finds": wrap("top-qc-finds", {
@@ -376,12 +365,12 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
       "The strongest QC-documented listings in the catalog — compare batches before you order.",
     getProducts: TOP_LISTS["best-qc-approved-finds"].getProducts,
     relatedLinks: [
-      { href: "/top-qc-finds", label: "Top QC page" },
-      { href: "/guides/how-to-check-qc-photos", label: "QC guide" },
+      { href: "/boonbuy-qc", label: "Top QC page" },
+      { href: "/guides/what-are-qc-photos", label: "QC guide" },
     ],
     clusterLinks: [
-      { href: "/collections/best-qc-approved-finds", label: "QC approved" },
-      { href: "/collections/best-sneakers", label: "Sneakers" },
+      { href: "/boonbuy-qc", label: "QC approved" },
+      { href: "/categories/shoes", label: "Sneakers" },
     ],
   }),
 
@@ -396,10 +385,10 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
     getProducts: () => filterFeaturedEligible(priced(getTrendingProducts())).slice(0, 72),
     relatedLinks: [
       { href: "/trending", label: "Trending page" },
-      { href: "/best-finds-this-week", label: "Best this week" },
+      { href: "/latest-finds", label: "Best this week" },
     ],
     clusterLinks: [
-      { href: "/collections/best-boonbuy-finds-2026", label: "Best 2026" },
+      { href: "/boonbuy-finds", label: "Best 2026" },
     ],
   }),
 
@@ -413,11 +402,10 @@ export const SHARE_COLLECTIONS: Record<string, SeoListConfig> = {
       "High-engagement picks from visitor clicks and saves — useful when you want what others are bookmarking.",
     getProducts: () => getEngagementPicks(72),
     relatedLinks: [
-      { href: "/most-popular-finds-now", label: "Popular today" },
-      { href: "/collections/trending-this-week", label: "Trending week" },
+      { href: "/trending", label: "Popular today" },
     ],
     clusterLinks: [
-      { href: "/collections/best-nike-finds", label: "Nike finds" },
+      { href: "/brands/nike", label: "Nike finds" },
     ],
   }),
 };

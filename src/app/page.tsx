@@ -97,7 +97,7 @@ export default async function HomePage() {
           <ServerDiscoveryRail
             title="Best Under $50"
             subtitle="Budget-friendly picks with clean listing photos"
-            href="/best-under-50"
+            href="/best-budget-finds"
             products={rails.bestUnder50}
           />
         </LazyMount>
@@ -108,7 +108,7 @@ export default async function HomePage() {
           <ServerDiscoveryRail
             title="Best Nike Finds"
             subtitle="Dunks, Air Force, and everyday Nike picks"
-            href="/collections/best-nike-finds"
+            href="/brands/nike"
             products={rails.nikeFinds}
           />
         </LazyMount>
@@ -119,7 +119,7 @@ export default async function HomePage() {
           <ServerDiscoveryRail
             title="Best Moncler Finds"
             subtitle="Puffers and outerwear with strong photos"
-            href="/collections/best-moncler-finds"
+            href="/brands/moncler"
             products={rails.monclerFinds}
           />
         </LazyMount>

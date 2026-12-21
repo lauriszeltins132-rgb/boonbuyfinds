@@ -11,31 +11,31 @@ const STEPS = [
     step: "2",
     title: "Open QC photos",
     description: "Check quality references before you buy when a QC link is available.",
-    href: "/guides/how-to-check-qc-photos",
+    href: "/guides/what-are-qc-photos",
   },
   {
     step: "3",
     title: "Click the BoonBuy link",
     description: "Open the verified listing on BoonBuy from any product page.",
-    href: "/guides/how-boonbuy-works",
+    href: "/how-to-use-boonbuy",
   },
   {
     step: "4",
     title: "Register or log in",
     description: "Create a BoonBuy account or sign in to your existing one.",
-    href: "/guides/beginner-guide-to-boonbuy",
+    href: "/how-to-use-boonbuy",
   },
   {
     step: "5",
     title: "Add item to cart",
     description: "Confirm size and color, then purchase through BoonBuy.",
-    href: "/guides/how-to-order-from-boonbuy",
+    href: "/how-to-use-boonbuy",
   },
   {
     step: "6",
     title: "Ship your haul",
     description: "Review warehouse QC and bundle items into one shipment.",
-    href: "/guides/how-shipping-works-with-agents",
+    href: "/boonbuy-shipping",
   },
 ] as const;
 
@@ -58,7 +58,7 @@ export default function HowItWorks({ compact = false }: HowItWorksProps) {
             {!compact && (
               <p className="mt-2 max-w-2xl text-sm text-muted">
                 Six steps from discovery to delivery. New here?{" "}
-                <Link href="/guides/beginner-guide-to-boonbuy" className="font-bold text-accent hover:underline">
+                <Link href="/how-to-use-boonbuy" className="font-bold text-accent hover:underline">
                   Read the beginner guide
                 </Link>
                 .

@@ -1,3 +1,4 @@
+import { finalHref, isRetiredPath, uniqueLinks } from "@/lib/consolidated-links";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ServerProductGrid from "@/components/ServerProductGrid";
@@ -99,7 +100,7 @@ export default function FindsHubLanding({ config }: FindsHubLandingProps) {
           </aside>
 
           <nav aria-label="Authority resources" className="mt-6 flex flex-wrap gap-2">
-            {config.authorityLinks.map((link) => (
+            {uniqueLinks(config.authorityLinks).map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
@@ -175,7 +176,7 @@ export default function FindsHubLanding({ config }: FindsHubLandingProps) {
             More finds hubs
           </h2>
           <ul className="mt-3 flex flex-wrap gap-2">
-            {config.relatedHubHrefs.map((link) => (
+            {uniqueLinks(config.relatedHubHrefs).map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
@@ -196,7 +197,7 @@ export default function FindsHubLanding({ config }: FindsHubLandingProps) {
               Related guides
             </h2>
             <ul className="mt-3 flex flex-wrap gap-2">
-              {config.relatedGuideHrefs.map((link) => (
+              {uniqueLinks(config.relatedGuideHrefs).map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}

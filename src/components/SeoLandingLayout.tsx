@@ -81,7 +81,7 @@ export default function SeoLandingLayout({ config }: SeoLandingLayoutProps) {
               { href: "/boonbuy-coupons", label: "Coupons" },
               { href: "/latest-finds", label: "Latest" },
               { href: "/categories", label: "Categories" },
-              { href: "/collections", label: "Collections" },
+              { href: "/boonbuy-finds", label: "Collections" },
               { href: "/trending", label: "Trending" },
               { href: "/guides", label: "Guides" },
             ].map((link) => (

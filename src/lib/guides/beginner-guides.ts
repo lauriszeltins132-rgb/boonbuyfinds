@@ -21,8 +21,8 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
           "When you click an agent link on BoonBuy Finds, you land on the matching product listing inside BoonBuy. Use your own judgment on price, batch, and seller before you buy.",
         ],
         links: [
-          { href: "/guides/what-is-a-shopping-agent", label: "What is a shopping agent?" },
-          { href: "/how-to-buy", label: "How to buy overview" },
+          { href: "/boonbuy", label: "What is a shopping agent?" },
+          { href: "/how-to-use-boonbuy", label: "How to buy overview" },
         ],
       },
       {
@@ -32,7 +32,7 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
           "You browse here first. When something looks worth a closer look, you follow the agent link and finish checkout on BoonBuy.",
         ],
         links: [
-          { href: "/what-is-boonbuy-finds", label: "How to use BoonBuy Finds" },
+          { href: "/about", label: "How to use BoonBuy Finds" },
           { href: "/trending", label: "Trending finds" },
         ],
       },
@@ -43,8 +43,8 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
           "QC references on a find page can help you compare batches, but warehouse photos of your exact item are still the check that matters before you ship.",
         ],
         links: [
-          { href: "/guides/how-boonbuy-works", label: "How BoonBuy works" },
-          { href: "/recently-added", label: "Recently added listings" },
+          { href: "/how-to-use-boonbuy", label: "How BoonBuy works" },
+          { href: "/latest-finds", label: "Recently added listings" },
         ],
       },
     ],
@@ -86,7 +86,7 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
           "An agent gives sellers a warehouse address in China and converts your payment so the order can go through.",
         ],
         links: [
-          { href: "/guides/why-use-a-shopping-agent", label: "Why use a shopping agent?" },
+          { href: "/boonbuy", label: "Why use a shopping agent?" },
           { href: "/categories", label: "Browse categories" },
         ],
       },
@@ -96,8 +96,7 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
           "You submit a link, pay the item price plus a service fee, and wait for domestic delivery to the warehouse. Staff can photograph the product for QC. When you are happy — or when you have more items ready — you pay freight and the parcel leaves for your country.",
         ],
         links: [
-          { href: "/guides/how-boonbuy-works", label: "How BoonBuy works" },
-          { href: "/guides/how-to-order-from-boonbuy", label: "How to order from BoonBuy" },
+          { href: "/how-to-use-boonbuy", label: "How BoonBuy works" },
         ],
       },
       {
@@ -113,7 +112,7 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/brands", label: "Browse brands" },
-          { href: "/guides/boonbuy-spreadsheet-guide", label: "Spreadsheet guide" },
+          { href: "/boonbuy-spreadsheet", label: "Spreadsheet guide" },
         ],
       },
     ],
@@ -148,7 +147,7 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Agents accept cards, PayPal, or balance top-ups in currencies buyers already use. The agent pays the seller in yuan and absorbs the messy part of cross-border checkout.",
         ],
-        links: [{ href: "/guides/what-is-boonbuy", label: "What is BoonBuy?" }],
+        links: [{ href: "/boonbuy", label: "What is BoonBuy?" }],
       },
       {
         heading: "A place to receive and inspect",
@@ -167,8 +166,8 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
           "Shipping one small item alone is often expensive. Agents let you store approved pieces and combine them into one parcel so freight cost per item drops.",
         ],
         links: [
-          { href: "/guides/how-to-build-your-first-haul", label: "Build your first haul" },
-          { href: "/guides/how-to-save-money-on-shipping", label: "Save on shipping" },
+          { href: "/how-to-use-boonbuy", label: "Build your first haul" },
+          { href: "/boonbuy-shipping", label: "Save on shipping" },
         ],
       },
       {
@@ -176,7 +175,7 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "A $12 accessory plus fees and solo shipping rarely makes sense. Many buyers shortlist finds on BoonBuy Finds, buy a few pieces over a couple of weeks, then ship once.",
         ],
-        links: [{ href: "/recently-added", label: "Recently added finds" }],
+        links: [{ href: "/latest-finds", label: "Recently added finds" }],
       },
     ],
     faqs: [
@@ -225,7 +224,7 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Check color, size, and variant on the BoonBuy product screen. Prices can shift slightly from the find page — marketplace sellers update listings often. Pay with your BoonBuy balance or linked method.",
         ],
-        links: [{ href: "/guides/how-to-order-from-boonbuy", label: "How to order from BoonBuy" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "How to order from BoonBuy" }],
       },
       {
         heading: "Warehouse arrival and QC",
@@ -239,8 +238,8 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
           "Select approved items, pick a shipping line for your country, declare the parcel as instructed, and pay freight. Tracking updates until delivery.",
         ],
         links: [
-          { href: "/guides/how-to-save-money-on-shipping", label: "Shipping cost tips" },
-          { href: "/guides/how-to-build-your-first-haul", label: "First haul guide" },
+          { href: "/boonbuy-shipping", label: "Shipping cost tips" },
+          { href: "/how-to-use-boonbuy", label: "First haul guide" },
         ],
       },
     ],
@@ -277,7 +276,7 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/categories", label: "All categories" },
-          { href: "/what-is-boonbuy-finds", label: "Using this site" },
+          { href: "/about", label: "Using this site" },
         ],
       },
       {
@@ -285,14 +284,14 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Register, add balance or a payment method, and skim their help pages for your country. You will reuse the same account for every future haul.",
         ],
-        links: [{ href: "/guides/what-is-boonbuy", label: "What is BoonBuy?" }],
+        links: [{ href: "/boonbuy", label: "What is BoonBuy?" }],
       },
       {
         heading: "Buy small, inspect carefully",
         paragraphs: [
           "Open the agent link from a find page, double-check size charts, and pay. When QC photos appear, zoom in. Wrong color or bad stitching is cheaper to fix before international shipping.",
         ],
-        links: [{ href: "/guides/how-to-order-from-boonbuy", label: "Order walkthrough" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "Order walkthrough" }],
       },
       {
         heading: "Ship when ready — not instantly",
@@ -300,8 +299,7 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
           "Free storage has limits. Beginners often ship after one or two approved items so they learn freight cost and delivery time without a huge cart sitting in the warehouse.",
         ],
         links: [
-          { href: "/guides/how-to-build-your-first-haul", label: "First haul tips" },
-          { href: "/how-to-buy", label: "How to buy hub" },
+          { href: "/how-to-use-boonbuy", label: "First haul tips" },
         ],
       },
     ],
@@ -349,8 +347,8 @@ export const BEGINNER_GUIDES: Record<string, GuidePage> = {
           "We map each row to a URL on BoonBuy Finds with brand detection, category placement, and card text for browsing. Agent links on the product page should match the sheet intent — always confirm on BoonBuy before paying.",
         ],
         links: [
-          { href: "/recently-added", label: "Recently added imports" },
-          { href: "/what-is-boonbuy-finds", label: "Site browsing tips" },
+          { href: "/latest-finds", label: "Recently added imports" },
+          { href: "/about", label: "Site browsing tips" },
         ],
       },
       {

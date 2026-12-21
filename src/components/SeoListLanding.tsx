@@ -39,7 +39,7 @@ export default function SeoListLanding({ config }: SeoListLandingProps) {
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
-          { label: "Collections", href: "/collections" },
+          { label: "Collections", href: "/boonbuy-finds" },
           { label: config.h1 },
         ]}
         currentPath={config.path}

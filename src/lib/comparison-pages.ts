@@ -48,12 +48,12 @@ export const COMPARISON_PAGES: Record<string, ComparisonConfig> = {
       },
     ],
     relatedLinks: [
-      { href: "/top-nike-finds", label: "Top Nike" },
+      { href: "/brands/nike", label: "Top Nike" },
       { href: "/brands/adidas", label: "All Adidas" },
-      { href: "/top-rep-sneakers", label: "Top sneakers" },
+      { href: "/categories/shoes", label: "Top sneakers" },
     ],
     clusterLinks: [
-      { href: "/what-is-boonbuy-finds", label: "How to use BoonBuy Finds" },
+      { href: "/about", label: "How to use BoonBuy Finds" },
       { href: "/trending", label: "Trending" },
     ],
   },
@@ -78,9 +78,9 @@ export const COMPARISON_PAGES: Record<string, ComparisonConfig> = {
         )
       ).slice(0, 48),
     relatedLinks: [
-      { href: "/top-designer-bags", label: "Top designer bags" },
-      { href: "/top-louis-vuitton-finds", label: "Louis Vuitton" },
-      { href: "/top-gucci-finds", label: "Gucci" },
+      { href: "/categories/bags", label: "Top designer bags" },
+      { href: "/brands/louis-vuitton", label: "Louis Vuitton" },
+      { href: "/brands/gucci", label: "Gucci" },
     ],
     clusterLinks: [
       { href: "/brands/goyard", label: "Goyard" },
@@ -113,11 +113,10 @@ export const COMPARISON_PAGES: Record<string, ComparisonConfig> = {
     relatedLinks: [
       { href: "/trending", label: "Trending page" },
       { href: "/latest-finds", label: "Latest finds" },
-      { href: "/recently-added", label: "Recently added" },
     ],
     clusterLinks: [
-      { href: "/guides/boonbuy-spreadsheet-guide", label: "Spreadsheet guide" },
-      { href: "/what-is-boonbuy-finds", label: "How to use BoonBuy Finds" },
+      { href: "/boonbuy-spreadsheet", label: "Spreadsheet guide" },
+      { href: "/about", label: "How to use BoonBuy Finds" },
     ],
   },
 };

@@ -35,20 +35,12 @@ export const TELEGRAM_SUPPORTED_AGENTS = [
 const AGENT_LIST_TEXT = TELEGRAM_SUPPORTED_AGENTS.join(", ");
 
 const HUB_LINKS = [
-  { href: "/telegram", label: "Telegram finds hub" },
-  { href: "/rn-finds", label: "RN Finds community" },
-  { href: "/agent-finds-telegram", label: "Agent finds Telegram" },
-  { href: "/spreadsheet-telegram", label: "Spreadsheet Telegram" },
-  { href: "/qc-finds-telegram", label: "QC finds Telegram" },
+  { href: "/boonbuy-telegram", label: "Telegram finds hub" },
 ];
 
 const AGENT_TELEGRAM_LINKS = [
   { href: "/telegram-boonbuy", label: "BoonBuy Telegram" },
-  { href: "/telegram-mulebuy", label: "MuleBuy Telegram" },
-  { href: "/telegram-hipobuy", label: "HipoBuy Telegram" },
-  { href: "/telegram-oopbuy", label: "OopBuy Telegram" },
-  { href: "/acbuy-telegram", label: "ACBuy Telegram" },
-  { href: "/telegram-kakobuy", label: "Kakobuy Telegram" },
+  { href: "/boonbuy-telegram", label: "MuleBuy Telegram" },
 ];
 
 export const TELEGRAM_COMMUNITY_FOOTER_LINKS = [
@@ -107,7 +99,7 @@ function agentSections(
       ],
       links: [
         { href: findsPath, label: `Browse ${agentName} finds on site` },
-        { href: "/spreadsheet-telegram", label: "Spreadsheet Telegram guide" },
+        { href: "/boonbuy-telegram", label: "Spreadsheet Telegram guide" },
       ],
     },
     {
@@ -117,8 +109,8 @@ function agentSections(
         `Use ${agentName} QC photo finds as reference — not a guarantee — then open the product on your agent to confirm the live listing before you pay.`,
       ],
       links: [
-        { href: "/qc-finds-telegram", label: "QC finds Telegram" },
-        { href: "/guides/how-to-check-qc-photos", label: "How to read QC photos" },
+        { href: "/boonbuy-telegram", label: "QC finds Telegram" },
+        { href: "/guides/what-are-qc-photos", label: "How to read QC photos" },
       ],
     },
     {
@@ -128,8 +120,7 @@ function agentSections(
         `Whether you care about streetwear finds, clothing finds, or shoe finds, the channel mixes spreadsheet rows with short commentary so you know why a link is worth opening.`,
       ],
       links: [
-        { href: "/sneaker-finds-telegram", label: "Sneaker finds Telegram" },
-        { href: "/fashion-finds-telegram", label: "Fashion finds Telegram" },
+        { href: "/boonbuy-telegram", label: "Sneaker finds Telegram" },
       ],
     },
     {
@@ -139,8 +130,7 @@ function agentSections(
         `That makes RN Finds useful if you want daily finds Telegram updates without joining separate single-agent channels for every platform.`,
       ],
       links: [
-        { href: "/agent-finds-telegram", label: "Best shopping agent Telegram" },
-        { href: "/telegram", label: "All Telegram guides" },
+        { href: "/boonbuy-telegram", label: "Best shopping agent Telegram" },
       ],
     },
   ];
@@ -224,8 +214,7 @@ const HUB_PAGE: TelegramSeoPageConfig = {
         "You will see BoonBuy links often because they are verified on this catalog, but the Telegram feed intentionally supports MuleBuy, OopBuy, ACBuy, and Kakobuy when a listing fits that workflow.",
       ],
       links: [
-        { href: "/rn-finds", label: "About RN Finds" },
-        { href: "/spreadsheet-telegram", label: "Spreadsheet Telegram" },
+        { href: "/boonbuy-telegram", label: "About RN Finds" },
       ],
     },
     {
@@ -243,7 +232,7 @@ const HUB_PAGE: TelegramSeoPageConfig = {
         "QC-approved finds on Telegram are community references — always request your own warehouse photos when your agent supports QC.",
       ],
       links: [
-        { href: "/guides/how-to-check-qc-photos", label: "QC photo guide" },
+        { href: "/guides/what-are-qc-photos", label: "QC photo guide" },
         { href: "/trending", label: "Trending catalog" },
       ],
     },
@@ -296,8 +285,7 @@ const RN_FINDS_PAGE: TelegramSeoPageConfig = {
         "Treat the channel as a discovery accelerator — not a replacement for reading listing details on your agent checkout page.",
       ],
       links: [
-        { href: "/sneaker-finds-telegram", label: "Sneaker finds" },
-        { href: "/fashion-finds-telegram", label: "Fashion finds" },
+        { href: "/boonbuy-telegram", label: "Sneaker finds" },
       ],
     },
     {
@@ -307,7 +295,7 @@ const RN_FINDS_PAGE: TelegramSeoPageConfig = {
         "We built RN Finds SEO pages separately so Google can surface Telegram-related searches without turning the homepage into a community landing page.",
       ],
       links: [
-        { href: "/telegram", label: "Telegram hub" },
+        { href: "/boonbuy-telegram", label: "Telegram hub" },
         { href: "/boonbuy-finds", label: "BoonBuy finds catalog" },
       ],
     },
@@ -315,9 +303,9 @@ const RN_FINDS_PAGE: TelegramSeoPageConfig = {
   faqs: baseFaqs(),
   relatedLinks: [
     { href: SOCIAL_LINKS.telegram, label: "Join on Telegram" },
-    { href: "/telegram", label: "Telegram guides hub" },
+    { href: "/boonbuy-telegram", label: "Telegram guides hub" },
     ...AGENT_TELEGRAM_LINKS,
-    { href: "/agent-finds-telegram", label: "Agent finds Telegram" },
+    { href: "/boonbuy-telegram", label: "Agent finds Telegram" },
   ],
 };
 
@@ -354,8 +342,7 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
           "That social proof is especially valuable for sneaker finds and fashion finds where small batch differences matter.",
         ],
         links: [
-          { href: "/spreadsheet-telegram", label: "Spreadsheet Telegram" },
-          { href: "/qc-finds-telegram", label: "QC finds Telegram" },
+          { href: "/boonbuy-telegram", label: "Spreadsheet Telegram" },
         ],
       },
       {
@@ -378,7 +365,7 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
     relatedLinks: [
       { href: SOCIAL_LINKS.telegram, label: `Join ${TELEGRAM_MEMBER_LABEL}` },
       ...AGENT_TELEGRAM_LINKS,
-      { href: "/telegram", label: "Telegram hub" },
+      { href: "/boonbuy-telegram", label: "Telegram hub" },
     ],
   },
   "spreadsheet-telegram": {
@@ -413,7 +400,6 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
         ],
         links: [
           { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet guide" },
-          { href: "/collections/boonbuy-spreadsheet-alternative", label: "Sheet alternative" },
         ],
       },
       {
@@ -422,7 +408,7 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
           "Good spreadsheet Telegram posts include more than a URL — they note batch, seller reputation, approximate USD price, and whether QC photos exist. RN Finds members often add that context in replies.",
           "Use QC-approved finds as a filter, not a promise. Request fresh warehouse photos when your agent allows it.",
         ],
-        links: [{ href: "/qc-finds-telegram", label: "QC finds Telegram" }],
+        links: [{ href: "/boonbuy-telegram", label: "QC finds Telegram" }],
       },
       {
         heading: "Categories that move fastest",
@@ -430,8 +416,7 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
           "Sneaker spreadsheet rows and fashion spreadsheet rows tend to get the most engagement — Jordans, Dunks, puffers, hoodies, and crossbody bags. RN Finds mixes categories so the feed stays useful even if you are not a sneakerhead.",
         ],
         links: [
-          { href: "/sneaker-finds-telegram", label: "Sneaker finds" },
-          { href: "/fashion-finds-telegram", label: "Fashion finds" },
+          { href: "/boonbuy-telegram", label: "Sneaker finds" },
         ],
       },
     ],
@@ -439,8 +424,7 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
     relatedLinks: [
       { href: SOCIAL_LINKS.telegram, label: "Join for spreadsheet updates" },
       { href: "/telegram-boonbuy", label: "BoonBuy spreadsheet Telegram" },
-      { href: "/telegram-mulebuy", label: "MuleBuy spreadsheet Telegram" },
-      { href: "/telegram", label: "Telegram hub" },
+      { href: "/boonbuy-telegram", label: "MuleBuy spreadsheet Telegram" },
     ],
   },
   "qc-finds-telegram": {
@@ -474,8 +458,8 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
           "BoonBuy Finds marks catalog items with QC references when available; Telegram adds real-time discussion around those references.",
         ],
         links: [
-          { href: "/best-qc-approved-finds", label: "QC-approved catalog" },
-          { href: "/guides/how-to-check-qc-photos", label: "How to check QC" },
+          { href: "/boonbuy-qc", label: "QC-approved catalog" },
+          { href: "/guides/what-are-qc-photos", label: "How to check QC" },
         ],
       },
       {
@@ -484,7 +468,7 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
           "Sneaker QC finds get the most scrutiny — toe box shape, suede movement, logo placement. Fashion QC covers embroidery, zippers, and hardware on jackets and bags.",
           "RN Finds mixes both so you can follow QC context for the categories you actually buy.",
         ],
-        links: [{ href: "/sneaker-finds-telegram", label: "Sneaker QC finds" }],
+        links: [{ href: "/boonbuy-telegram", label: "Sneaker QC finds" }],
       },
       {
         heading: "Multi-agent QC links",
@@ -498,7 +482,7 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
     relatedLinks: [
       { href: SOCIAL_LINKS.telegram, label: "Join for QC updates" },
       { href: "/boonbuy-qc", label: "BoonBuy QC guide" },
-      { href: "/telegram", label: "Telegram hub" },
+      { href: "/boonbuy-telegram", label: "Telegram hub" },
     ],
   },
   "sneaker-finds-telegram": {
@@ -531,8 +515,7 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
           `Popular searches include BoonBuy sneaker finds, MuleBuy sneaker finds, and Kakobuy sneaker QC. RN Finds supports ${AGENT_LIST_TEXT}, so you can follow shoe links even if you switch agents between hauls.`,
         ],
         links: [
-          { href: "/best-rep-sneakers", label: "Best rep sneakers" },
-          { href: "/categories/shoes", label: "Shoe catalog" },
+          { href: "/categories/shoes", label: "Best rep sneakers" },
         ],
       },
       {
@@ -541,21 +524,21 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
           "Always look for recent sneaker QC photos — toe box, heel cup, and outsole matter more than the seller’s marketing render. Telegram is ideal for sharing multi-angle albums quickly.",
           "Pair Telegram discovery with BoonBuy Finds product pages when you want related picks in the same price band.",
         ],
-        links: [{ href: "/qc-finds-telegram", label: "QC finds Telegram" }],
+        links: [{ href: "/boonbuy-telegram", label: "QC finds Telegram" }],
       },
       {
         heading: "Streetwear crossovers",
         paragraphs: [
           "Many sneakerheads also want hoodies, track pants, and bags in the same haul. RN Finds mixes sneaker finds with broader streetwear finds so you can build a coherent cart.",
         ],
-        links: [{ href: "/fashion-finds-telegram", label: "Fashion finds Telegram" }],
+        links: [{ href: "/boonbuy-telegram", label: "Fashion finds Telegram" }],
       },
     ],
     faqs: baseFaqs(),
     relatedLinks: [
       { href: SOCIAL_LINKS.telegram, label: "Join for sneaker drops" },
       { href: "/telegram-boonbuy", label: "BoonBuy sneaker Telegram" },
-      { href: "/telegram", label: "Telegram hub" },
+      { href: "/boonbuy-telegram", label: "Telegram hub" },
     ],
   },
   "fashion-finds-telegram": {
@@ -588,8 +571,8 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
           "Streetwear finds Telegram posts spike before colder months — jackets and hoodies dominate, then bags and belts follow. Members flag when a seller restocks a popular fleece or when QC for a new batch lands.",
         ],
         links: [
-          { href: "/top-streetwear-finds", label: "Streetwear catalog" },
-          { href: "/categories/jackets", label: "Jacket finds" },
+          { href: "/streetwear-finds", label: "Streetwear catalog" },
+          { href: "/categories/coats-and-jackets", label: "Jacket finds" },
         ],
       },
       {
@@ -598,7 +581,7 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
           "Fashion QC focuses on embroidery alignment, zipper brands, hardware color, and lining materials. Telegram makes it easy to compare two batches side by side in an album.",
           "Combine RN Finds posts with BoonBuy Finds filters when you want QC-approved catalog items only.",
         ],
-        links: [{ href: "/qc-finds-telegram", label: "QC finds Telegram" }],
+        links: [{ href: "/boonbuy-telegram", label: "QC finds Telegram" }],
       },
       {
         heading: "Agent links for fashion hauls",
@@ -611,8 +594,8 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
     faqs: baseFaqs(),
     relatedLinks: [
       { href: SOCIAL_LINKS.telegram, label: "Join for fashion drops" },
-      { href: "/top-streetwear-finds", label: "Streetwear catalog" },
-      { href: "/telegram", label: "Telegram hub" },
+      { href: "/streetwear-finds", label: "Streetwear catalog" },
+      { href: "/boonbuy-telegram", label: "Telegram hub" },
     ],
   },
 };

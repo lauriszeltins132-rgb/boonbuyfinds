@@ -1,3 +1,4 @@
+import { finalHref, isRetiredPath, uniqueLinks } from "@/lib/consolidated-links";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ServerDiscoveryRail from "@/components/ServerDiscoveryRail";
@@ -39,7 +40,7 @@ export default function BestOfLanding({ config }: BestOfLandingProps) {
       <Breadcrumbs
         items={[
           { label: "Home", href: "/" },
-          { label: "Best of", href: "/best-finds" },
+          { label: "Best of", href: "/boonbuy-finds" },
           { label: config.h1 },
         ]}
         currentPath={config.path}
@@ -146,7 +147,7 @@ export default function BestOfLanding({ config }: BestOfLandingProps) {
               Related guides
             </h2>
             <ul className="mt-3 flex flex-wrap gap-2">
-              {config.relatedGuideHrefs.map((link) => (
+              {uniqueLinks(config.relatedGuideHrefs).map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
@@ -168,7 +169,7 @@ export default function BestOfLanding({ config }: BestOfLandingProps) {
               More best-of collections
             </h2>
             <ul className="mt-3 flex flex-wrap gap-2">
-              {config.relatedBestOfHrefs.map((link) => (
+              {uniqueLinks(config.relatedBestOfHrefs).map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
@@ -187,7 +188,7 @@ export default function BestOfLanding({ config }: BestOfLandingProps) {
         <ServerDiscoveryRail
           title="Recently added"
           subtitle="Fresh listings from the catalog"
-          href="/recently-added"
+          href="/latest-finds"
           products={rails.recentlyAdded}
         />
       ) : null}
@@ -196,7 +197,7 @@ export default function BestOfLanding({ config }: BestOfLandingProps) {
         <ServerDiscoveryRail
           title="Popular this week"
           subtitle="Trending picks right now"
-          href="/best-finds-this-week"
+          href="/latest-finds"
           products={rails.popularWeek}
           showTrendingScore
         />
@@ -206,7 +207,7 @@ export default function BestOfLanding({ config }: BestOfLandingProps) {
         <ServerDiscoveryRail
           title="Most engaged"
           subtitle="High click and save activity"
-          href="/most-popular-finds-now"
+          href="/trending"
           products={rails.mostSaved}
         />
       ) : null}

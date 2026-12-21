@@ -313,7 +313,7 @@ export default function BoonBuyCouponsLanding() {
             </p>
             <ul className="list-disc space-y-1 pl-5">
               <li>
-                <Link href="/boonbuy-shipping-coupon" className="font-semibold text-accent hover:underline">
+                <Link href="/boonbuy-coupons" className="font-semibold text-accent hover:underline">
                   BoonBuy shipping coupon
                 </Link>{" "}
                 — shipping-focused claim guidance (kept separate on purpose)

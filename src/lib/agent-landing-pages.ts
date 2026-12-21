@@ -5,12 +5,6 @@ import { getAllProducts, getTrendingProducts } from "./products";
 
 const AGENT_LINKS = [
   { href: "/boonbuy-finds", label: "BoonBuy finds" },
-  { href: "/litbuy-finds", label: "LitBuy finds" },
-  { href: "/kakobuy-finds", label: "Kakobuy finds" },
-  { href: "/oopbuy-finds", label: "OopBuy finds" },
-  { href: "/hipobuy-finds", label: "HipoBuy finds" },
-  { href: "/acbuy-finds", label: "ACBuy finds" },
-  { href: "/mulebuy-finds", label: "MuleBuy finds" },
   { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
 ];
 

@@ -22,7 +22,7 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/boonbuy-finds", label: "BoonBuy finds hub" },
-          { href: "/collections/best-qc-approved-finds", label: "QC-approved finds" },
+          { href: "/boonbuy-qc", label: "QC-approved finds" },
         ],
       },
       {
@@ -32,8 +32,8 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
           "Use spreadsheets when you want the raw source. Use BoonBuy Finds when you want discovery, filters, and shareable collection pages.",
         ],
         links: [
-          { href: "/top-boonbuy-finds-this-month", label: "Top finds this month" },
-          { href: "/guides/boonbuy-shopping-agent", label: "BoonBuy shopping agent" },
+          { href: "/latest-finds", label: "Top finds this month" },
+          { href: "/boonbuy", label: "BoonBuy shopping agent" },
         ],
       },
     ],
@@ -56,7 +56,7 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
     ],
     relatedLinks: [
       { href: "/boonbuy-finds", label: "BoonBuy finds" },
-      { href: "/collections/best-budget-finds", label: "Budget finds" },
+      { href: "/best-budget-finds", label: "Budget finds" },
       ...CORE_LINKS,
     ],
   }),
@@ -89,7 +89,7 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/boonbuy-qc", label: "BoonBuy QC photos" },
-          { href: "/how-to-buy", label: "How to buy" },
+          { href: "/how-to-use-boonbuy", label: "How to buy" },
         ],
       },
     ],
@@ -105,8 +105,8 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
       },
     ],
     relatedLinks: [
-      { href: "/guides/boonbuy-spreadsheet", label: "Spreadsheet guide" },
-      { href: "/most-popular-finds-now", label: "Popular today" },
+      { href: "/boonbuy-spreadsheet", label: "Spreadsheet guide" },
+      { href: "/trending", label: "Popular today" },
       ...CORE_LINKS,
     ],
   }),
@@ -127,8 +127,8 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
           "Find pages may link to reference QC from other buyers or batches. Warehouse QC is photos of your paid item — that is what you approve before shipping.",
         ],
         links: [
-          { href: "/guides/how-to-check-qc-photos", label: "How to check QC" },
-          { href: "/collections/best-qc-approved-finds", label: "QC finds" },
+          { href: "/guides/what-are-qc-photos", label: "How to check QC" },
+          { href: "/boonbuy-qc", label: "QC finds" },
         ],
       },
     ],
@@ -141,7 +141,7 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
     ],
     relatedLinks: [
       { href: "/boonbuy-finds", label: "BoonBuy finds" },
-      { href: "/best-qc-approved-finds", label: "Best QC finds" },
+      { href: "/boonbuy-qc", label: "Best QC finds" },
       ...CORE_LINKS,
     ],
   }),
@@ -162,8 +162,8 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
           "Marketplaces often require local payment and addresses. BoonBuy handles purchase, optional QC, consolidation, and freight lines to your country.",
         ],
         links: [
-          { href: "/guides/what-is-boonbuy", label: "What is BoonBuy?" },
-          { href: "/guides/how-to-order-from-boonbuy", label: "How to order" },
+          { href: "/boonbuy", label: "What is BoonBuy?" },
+          { href: "/how-to-use-boonbuy", label: "How to order" },
         ],
       },
     ],
@@ -175,8 +175,8 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
       },
     ],
     relatedLinks: [
-      { href: "/guides/boonbuy-weidian-finds", label: "Weidian finds" },
-      { href: "/guides/boonbuy-taobao-finds", label: "Taobao finds" },
+      { href: "/how-to-buy-from-weidian", label: "Weidian finds" },
+      { href: "/how-to-buy-from-taobao", label: "Taobao finds" },
       ...CORE_LINKS,
     ],
   }),
@@ -197,7 +197,7 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
           "Use brand and category filters or search by keyword. Product pages show the source marketplace when available.",
         ],
         links: [
-          { href: "/guides/how-to-buy-from-weidian", label: "Weidian how-to" },
+          { href: "/how-to-buy-from-weidian", label: "Weidian how-to" },
           { href: "/trending", label: "Trending finds" },
         ],
       },
@@ -210,8 +210,8 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
       },
     ],
     relatedLinks: [
-      { href: "/guides/boonbuy-taobao-finds", label: "Taobao finds" },
-      { href: "/collections/best-sneakers", label: "Best sneakers" },
+      { href: "/how-to-buy-from-taobao", label: "Taobao finds" },
+      { href: "/categories/shoes", label: "Best sneakers" },
       ...CORE_LINKS,
     ],
   }),
@@ -232,7 +232,7 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
           "Search by brand or browse categories like shoes and outerwear. Confirm sizing and live price on BoonBuy before checkout.",
         ],
         links: [
-          { href: "/guides/how-to-buy-from-taobao", label: "Taobao how-to" },
+          { href: "/how-to-buy-from-taobao", label: "Taobao how-to" },
           { href: "/categories/shoes", label: "Shoes category" },
         ],
       },
@@ -245,8 +245,8 @@ export const BOONBUY_SEO_GUIDES: Record<string, GuidePage> = {
       },
     ],
     relatedLinks: [
-      { href: "/guides/boonbuy-weidian-finds", label: "Weidian finds" },
-      { href: "/collections/best-jackets", label: "Best jackets" },
+      { href: "/how-to-buy-from-weidian", label: "Weidian finds" },
+      { href: "/categories/coats-and-jackets", label: "Best jackets" },
       ...CORE_LINKS,
     ],
   }),

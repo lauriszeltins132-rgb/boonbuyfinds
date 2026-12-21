@@ -4,12 +4,12 @@ const CARDS = [
   {
     title: "Beginner Guide",
     description: "Agents, BoonBuy basics, and your first haul — start here.",
-    href: "/guides/beginner-guide-to-boonbuy",
+    href: "/how-to-use-boonbuy",
   },
   {
     title: "How to Order",
     description: "From find to cart: account setup, QC, and shipping prep.",
-    href: "/guides/how-to-order-from-boonbuy",
+    href: "/how-to-use-boonbuy",
   },
   {
     title: "QC Photos Explained",

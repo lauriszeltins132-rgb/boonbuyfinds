@@ -1,3 +1,4 @@
+import { finalHref, isRetiredPath, uniqueLinks } from "@/lib/consolidated-links";
 import Link from "next/link";
 import SchemaScript from "@/components/SchemaScript";
 import { getBrandAuthority } from "@/lib/brand-authority-content";
@@ -78,7 +79,7 @@ export default function BrandSeoCollapsible({
                 </div>
                 {section.links && section.links.length > 0 ? (
                   <ul className="mt-3 flex flex-wrap gap-2">
-                    {section.links.map((link) => (
+                    {uniqueLinks(section.links).map((link) => (
                       <li key={link.href}>
                         <Link
                           href={link.href}

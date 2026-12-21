@@ -55,8 +55,8 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
           "Reject or exchange early if stitching, color, or sizing is wrong. Fixing problems after international shipping is expensive.",
         ],
         links: [
-          { href: "/guides/how-to-check-qc-photos", label: "How to check QC" },
-          { href: "/top-qc-finds", label: "Top QC finds" },
+          { href: "/guides/what-are-qc-photos", label: "How to check QC" },
+          { href: "/boonbuy-qc", label: "Top QC finds" },
         ],
       },
       {
@@ -67,7 +67,6 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
         ],
         links: [
           { href: "/boonbuy-shipping", label: "BoonBuy shipping" },
-          { href: "/how-to-save-on-shipping", label: "Save on shipping" },
           { href: "/ai", label: "BoonBuy AI haul helper" },
         ],
       },
@@ -146,7 +145,7 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
         ],
         links: [
           { href: "/how-to-use-boonbuy", label: "How to use BoonBuy" },
-          { href: "/telegram", label: "Telegram community" },
+          { href: "/boonbuy-telegram", label: "Telegram community" },
         ],
       },
       {
@@ -176,7 +175,7 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
     relatedLinks: [
       { href: "/boonbuy-warehouse", label: "Warehouse guide" },
       { href: "/boonbuy-payment", label: "Payment guide" },
-      { href: "/is-boonbuy-safe", label: "Is BoonBuy safe?" },
+      { href: "/boonbuy-review", label: "Is BoonBuy safe?" },
       { href: "/boonbuy-questions", label: "BoonBuy questions" },
       { href: "/boonbuy-coupons", label: "Coupons" },
       { href: "/ai", label: "BoonBuy AI" },
@@ -229,7 +228,7 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
           "Domestic seller shipping is often billed with the item. International freight is not — that comes later.",
         ],
         links: [
-          { href: "/how-to-buy", label: "How to buy" },
+          { href: "/how-to-use-boonbuy", label: "How to buy" },
           { href: "/boonbuy-finds", label: "Browse finds" },
           { href: "/ai", label: "Ask BoonBuy AI" },
         ],
@@ -242,7 +241,7 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
         ],
         links: [
           { href: "/boonbuy-shipping", label: "Shipping guide" },
-          { href: "/boonbuy-shipping-coupon", label: "Shipping coupon" },
+          { href: "/boonbuy-coupons", label: "Shipping coupon" },
           { href: "/boonbuy-warehouse", label: "Warehouse guide" },
         ],
       },
@@ -261,11 +260,10 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
     ]),
     relatedLinks: [
       { href: "/boonbuy-coupons", label: "Referral / invite code" },
-      { href: "/boonbuy-coupons", label: "Discount code" },
       { href: "/boonbuy-questions", label: "BoonBuy questions" },
       { href: "/boonbuy-warehouse", label: "Warehouse" },
       { href: "/boonbuy-returns", label: "Returns" },
-      { href: "/deals", label: "Deals under $30" },
+      { href: "/latest-finds", label: "Deals under $30" },
     ],
     relatedArticleSlugs: [
       "boonbuy-discount-code",
@@ -307,7 +305,6 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
         links: [
           { href: BOONBUY_COUPON_URL, label: "Claim invite signup" },
           { href: "/boonbuy-coupons", label: "Invite / coupon hub" },
-          { href: "/boonbuy-coupons", label: "All BoonBuy coupons" },
         ],
       },
       {
@@ -318,8 +315,6 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
         ],
         links: [
           { href: "/boonbuy-coupons", label: "Coupon code hub" },
-          { href: "/boonbuy-coupons", label: "Promo codes" },
-          { href: "/boonbuy-coupons", label: "Best coupons" },
         ],
       },
       {
@@ -353,8 +348,6 @@ export const AUTHORITY_GUIDE_PAGES: Record<string, SeoArchitecturePage> = {
     ],
     relatedLinks: [
       { href: "/boonbuy-coupons", label: "BoonBuy coupons hub" },
-      { href: "/boonbuy-coupons", label: "Discount / promo codes" },
-      { href: "/boonbuy-shipping-coupon", label: "Shipping coupon" },
       { href: "/editorial-policy", label: "Editorial policy" },
     ],
     relatedArticleSlugs: [

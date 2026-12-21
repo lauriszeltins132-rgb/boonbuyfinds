@@ -56,7 +56,7 @@ export const REVIEW_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
     faqs: buildGuideFaqs("choosing a Chinese shopping agent"),
     relatedLinks: [
       { href: "/boonbuy-coupons", label: "BoonBuy coupons" },
-      { href: "/how-to-use-agents", label: "How to use agents" },
+      { href: "/how-to-use-boonbuy", label: "How to use agents" },
     ],
     relatedArticleSlugs: REVIEW_RELATED,
   }),
@@ -78,7 +78,7 @@ export const REVIEW_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         paragraphs: [
           "Choose agents with clear warehouse photo UI and paid extra-angle options. Dispute before international freight.",
         ],
-        links: [{ href: "/how-to-find-best-reps", label: "Find best reps" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "Find best reps" }],
       },
       {
         heading: "Discovery stack",
@@ -87,7 +87,7 @@ export const REVIEW_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         ],
         links: [
           { href: "/boonbuy-spreadsheet", label: "Spreadsheet" },
-          { href: "/top-qc-finds", label: "QC finds" },
+          { href: "/boonbuy-qc", label: "QC finds" },
         ],
       },
       {
@@ -127,7 +127,7 @@ export const REVIEW_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
         paragraphs: [
           "BoonBuy Finds Taobao-sourced rows reduce bad searches. Use /boonbuy-taobao and category filters before manual paste.",
         ],
-        links: [{ href: "/boonbuy-taobao", label: "Taobao finds" }],
+        links: [{ href: "/how-to-buy-from-taobao", label: "Taobao finds" }],
       },
       {
         heading: "Recommendation",
@@ -137,7 +137,7 @@ export const REVIEW_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = {
       },
     ],
     faqs: buildGuideFaqs("Taobao agents"),
-    relatedLinks: [{ href: "/china-spreadsheet", label: "China spreadsheet" }],
+    relatedLinks: [{ href: "/boonbuy-spreadsheet", label: "China spreadsheet" }],
     relatedArticleSlugs: REVIEW_RELATED,
   }),
 };

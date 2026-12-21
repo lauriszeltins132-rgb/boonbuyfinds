@@ -17,22 +17,22 @@ const RESOURCES = [
     description: "Reference QC and warehouse photo checks",
   },
   {
-    href: "/boonbuy-sneakers",
+    href: "/categories/shoes",
     label: "Best BoonBuy Sneakers",
     description: "Nike, Jordan, Adidas and New Balance picks",
   },
   {
-    href: "/boonbuy-jackets",
+    href: "/categories/coats-and-jackets",
     label: "Best BoonBuy Jackets",
     description: "Puffers, shells and streetwear outerwear",
   },
   {
-    href: "/best-boonbuy-finds",
+    href: "/boonbuy-finds",
     label: "Best BoonBuy Finds",
     description: "Editor picks from the catalog",
   },
   {
-    href: "/boonbuy-weidian",
+    href: "/how-to-buy-from-weidian",
     label: "BoonBuy Weidian Guide",
     description: "How to buy Weidian through BoonBuy",
   },

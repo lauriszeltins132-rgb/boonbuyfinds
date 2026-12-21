@@ -1,4 +1,5 @@
-import { getAllProducts } from "@/lib/products";
+import { getAllProducts, isNoindexListing } from "@/lib/products";
+import consolidatedRedirects from "@/data/consolidated-page-redirects.json";
 import { resolveProductDisplayImage } from "@/lib/product-image-presentation";
 import { getProductHref } from "@/lib/slugs";
 import { getProductImageAlt } from "@/lib/product-details";
@@ -24,6 +25,7 @@ export async function GET() {
 
   for (const slug of SEO_ARCHITECTURE_SLUGS) {
     const page = SEO_ARCHITECTURE_PAGES[slug];
+    if ((consolidatedRedirects as Record<string, string>)[page.path]) continue;
     if (page.heroImage) {
       const imageUrl = page.heroImage.src.startsWith("http")
         ? page.heroImage.src
@@ -44,7 +46,9 @@ export async function GET() {
     caption: "BoonBuy Finds — QC catalog and verified shopping-agent links",
   });
 
-  const products = getAllProducts().slice(0, MAX_PRODUCT_IMAGES);
+  const products = getAllProducts()
+    .filter((product) => !isNoindexListing(product))
+    .slice(0, MAX_PRODUCT_IMAGES);
   for (const product of products) {
     const resolved = resolveProductDisplayImage(product);
     const src = resolved?.displaySrc;

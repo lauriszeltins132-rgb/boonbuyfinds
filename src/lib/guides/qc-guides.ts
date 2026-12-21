@@ -26,8 +26,8 @@ export const QC_GUIDES: Record<string, GuidePage> = {
           "You buy through an agent. The seller ships domestically to the warehouse. Staff unpacks the parcel, photographs the item from several angles, and uploads the images to your order panel. You approve, request a closer shot, or open a support ticket if something looks wrong.",
         ],
         links: [
-          { href: "/guides/how-boonbuy-works", label: "How BoonBuy works" },
-          { href: "/guides/how-to-check-qc-photos", label: "How to check QC photos" },
+          { href: "/how-to-use-boonbuy", label: "How BoonBuy works" },
+          { href: "/guides/what-are-qc-photos", label: "How to check QC photos" },
         ],
       },
       {
@@ -35,7 +35,7 @@ export const QC_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Listing photos are often pulled from the seller page and may show a sample batch. Warehouse QC shows your specific unit. Community QC albums linked on some finds can help you know what to expect, but your warehouse photos are the final look before freight.",
         ],
-        links: [{ href: "/qc", label: "QC-ready finds" }],
+        links: [{ href: "/boonbuy-qc", label: "QC-ready finds" }],
       },
       {
         heading: "When QC might not be available",
@@ -82,8 +82,7 @@ export const QC_GUIDES: Record<string, GuidePage> = {
           "For shoes, compare toe shape, midsole curve, heel tab, and stitching lines. For apparel, check print alignment, zipper pull, and wash tags. For bags, look at hardware engraving, strap attachments, and interior lining.",
         ],
         links: [
-          { href: "/guides/qc-checklist-for-shoes", label: "Shoe QC checklist" },
-          { href: "/guides/qc-checklist-for-clothing", label: "Clothing QC checklist" },
+          { href: "/guides/what-are-qc-photos", label: "Shoe QC checklist" },
         ],
       },
       {
@@ -91,7 +90,7 @@ export const QC_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Compare QC to listing photos, community albums, or review posts if you have them. You are checking for obvious mismatches and defects — not hunting sub-millimeter differences unless you paid for that tier of product.",
         ],
-        links: [{ href: "/qc", label: "Browse QC references" }],
+        links: [{ href: "/boonbuy-qc", label: "Browse QC references" }],
       },
       {
         heading: "Decide: approve, re-shoot, or exchange",
@@ -161,7 +160,7 @@ export const QC_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/categories/shoes", label: "Browse shoe finds" },
-          { href: "/guides/how-to-check-qc-photos", label: "How to check QC photos" },
+          { href: "/guides/what-are-qc-photos", label: "How to check QC photos" },
         ],
       },
     ],
@@ -218,8 +217,8 @@ export const QC_GUIDES: Record<string, GuidePage> = {
           "Look for holes, uneven dye, or loose hems. Strong chemical smell sometimes fades with air — heavy staining usually does not.",
         ],
         links: [
-          { href: "/categories/hoodies", label: "Hoodie finds" },
-          { href: "/categories/jackets", label: "Jacket finds" },
+          { href: "/categories/hoodies-and-pants", label: "Hoodie finds" },
+          { href: "/categories/coats-and-jackets", label: "Jacket finds" },
         ],
       },
     ],
@@ -277,7 +276,7 @@ export const QC_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/categories/bags", label: "Browse bag finds" },
-          { href: "/guides/how-to-check-qc-photos", label: "QC photo guide" },
+          { href: "/guides/what-are-qc-photos", label: "QC photo guide" },
         ],
       },
     ],
@@ -322,9 +321,9 @@ export const QC_GUIDES: Record<string, GuidePage> = {
             "A haul is multiple warehouse items packed into one international parcel. Shipping three pieces together usually lowers cost per item than three separate shipments because you pay base freight once.",
           ],
           links: [
-            { href: "/guides/how-shipping-works-with-agents", label: "Shipping and hauls" },
+            { href: "/boonbuy-shipping", label: "Shipping and hauls" },
             {
-              href: "/guides/what-to-check-before-shipping-your-haul",
+              href: "/boonbuy-shipping",
               label: "Pre-ship checklist",
             },
           ],
@@ -378,8 +377,7 @@ export const QC_GUIDES: Record<string, GuidePage> = {
             "Open each order and confirm you GL'd the photos. Unapproved or pending QC items should not be in the parcel unless you accept shipping blind.",
           ],
           links: [
-            { href: "/guides/how-to-check-qc-photos", label: "How to check QC" },
-            { href: "/guides/qc-checklist-for-shoes", label: "Shoe checklist" },
+            { href: "/guides/what-are-qc-photos", label: "How to check QC" },
           ],
         },
         {
@@ -395,7 +393,7 @@ export const QC_GUIDES: Record<string, GuidePage> = {
           ],
           links: [
             {
-              href: "/guides/how-shipping-works-with-agents",
+              href: "/boonbuy-shipping",
               label: "How agent shipping works",
             },
           ],

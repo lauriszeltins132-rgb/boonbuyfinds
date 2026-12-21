@@ -40,7 +40,7 @@ export default function BrandProductRails({
         <ServerDiscoveryRail
           title={`Recently Added ${brandName} (${rails.stats.recentlyAddedCount})`}
           subtitle="Fresh listings in the catalog"
-          href="/recently-added"
+          href="/latest-finds"
           products={rails.recentlyAdded}
         />
       ) : null}
@@ -49,7 +49,7 @@ export default function BrandProductRails({
         <ServerDiscoveryRail
           title={`Best QC ${brandName} Finds (${rails.stats.bestQcCount})`}
           subtitle="Listings with QC reference photos"
-          href="/best-qc-approved-finds"
+          href="/boonbuy-qc"
           products={rails.bestQcProducts}
         />
       ) : null}
@@ -58,7 +58,7 @@ export default function BrandProductRails({
         <ServerDiscoveryRail
           title={`Budget ${brandName} Finds (${rails.stats.budgetCount})`}
           subtitle="Under $50 — great for haul fillers"
-          href="/best-under-50"
+          href="/best-budget-finds"
           products={rails.bestUnder50}
         />
       ) : null}

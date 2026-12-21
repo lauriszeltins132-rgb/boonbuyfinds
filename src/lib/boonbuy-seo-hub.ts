@@ -21,7 +21,7 @@ export const BOONBUY_SEO_HUB = {
     cta: BOONBUY_SHIPPING_COUPON_CTA,
   },
   shippingCoupon: {
-    href: "/boonbuy-shipping-coupon",
+    href: "/boonbuy-coupons",
     label: "BoonBuy Shipping Coupon",
   },
   brandHub: {
@@ -49,7 +49,7 @@ export const BOONBUY_SEO_HUB = {
     label: "Latest Finds",
   },
   repFinds: {
-    href: "/rep-finds",
+    href: "/boonbuy-finds",
     label: "Rep Finds",
   },
   spreadsheet: {

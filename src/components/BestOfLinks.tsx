@@ -1,3 +1,4 @@
+import { finalHref, isRetiredPath, uniqueLinks } from "@/lib/consolidated-links";
 import Link from "next/link";
 import { getContextualBestOfLinks } from "@/lib/best-of-pages";
 
@@ -14,7 +15,7 @@ export default function BestOfLinks({
   maxPrice,
   title = "Best-of collections",
 }: BestOfLinksProps) {
-  const links = getContextualBestOfLinks({ categorySlug, brandSlug, maxPrice });
+  const links = uniqueLinks(getContextualBestOfLinks({ categorySlug, brandSlug, maxPrice }));
   if (links.length === 0) return null;
 
   return (

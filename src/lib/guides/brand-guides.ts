@@ -20,7 +20,7 @@ export const BRAND_GUIDES: Record<string, GuidePage> = {
           "The Louis Vuitton top list surfaces stronger catalog rows without scrolling the entire brand page. Start there when you know you want LV but not which silhouette yet.",
           "Note which product types repeat — bags, card holders, belts — then jump to the brand page for depth in that lane.",
         ],
-        links: [{ href: "/top-louis-vuitton-finds", label: "Top Louis Vuitton finds" }],
+        links: [{ href: "/brands/louis-vuitton", label: "Top Louis Vuitton finds" }],
       },
       {
         heading: "Drill into the brand page for full catalog",
@@ -76,7 +76,7 @@ export const BRAND_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "The Gucci top list highlights catalog entries that are actively browsed or recently imported. Good for spotting trending belts, bags, and graphic pieces without keyword guessing.",
         ],
-        links: [{ href: "/top-gucci-finds", label: "Top Gucci finds" }],
+        links: [{ href: "/brands/gucci", label: "Top Gucci finds" }],
       },
       {
         heading: "Open the brand page for depth",
@@ -145,7 +145,7 @@ export const BRAND_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Similar nylon silhouettes differ in strap width, clasp color, and interior pockets. Open two listings at the same price and read QC references when available.",
         ],
-        links: [{ href: "/guides/how-to-check-qc-photos", label: "QC photo guide" }],
+        links: [{ href: "/guides/what-are-qc-photos", label: "QC photo guide" }],
       },
       {
         heading: "Check outerwear in seasonal categories",
@@ -200,14 +200,14 @@ export const BRAND_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Chrome Hearts hoodies and denim add significant weight to international shipments. Browse apparel alongside shipping guides if you are stacking multiple pieces.",
         ],
-        links: [{ href: "/guides/how-shipping-works-with-agents", label: "Shipping and hauls" }],
+        links: [{ href: "/boonbuy-shipping", label: "Shipping and hauls" }],
       },
       {
         heading: "Use QC for engraving and cross details",
         paragraphs: [
           "Hardware engraving and cross motifs are the main comparison points. QC photos show fine details that listing thumbnails compress.",
         ],
-        links: [{ href: "/guides/how-to-check-qc-photos", label: "How to check QC photos" }],
+        links: [{ href: "/guides/what-are-qc-photos", label: "How to check QC photos" }],
       },
     ],
     faqs: [
@@ -255,14 +255,14 @@ export const BRAND_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Arm patch placement and baffle pattern are common comparison points. Open QC when linked — warehouse angles show puff loft better than flat seller photos.",
         ],
-        links: [{ href: "/guides/how-to-check-qc-photos", label: "QC photo guide" }],
+        links: [{ href: "/guides/what-are-qc-photos", label: "QC photo guide" }],
       },
       {
         heading: "Layer with hoodies for transitional weather",
         paragraphs: [
           "Light Moncler vests pair with hoodies from the streetwear category. Browse both when building a fall rotation instead of only heavy puffers.",
         ],
-        links: [{ href: "/categories/hoodies", label: "Hoodie category" }],
+        links: [{ href: "/categories/hoodies-and-pants", label: "Hoodie category" }],
       },
     ],
     faqs: [
@@ -304,8 +304,8 @@ export const BRAND_GUIDES: Record<string, GuidePage> = {
           "Polos and tees behave differently from cable knits and outerwear in sizing. Open one garment category per session — tees in the t-shirt lane, layers in jackets.",
         ],
         links: [
-          { href: "/categories/tshirts", label: "T-shirt category" },
-          { href: "/categories/jackets", label: "Jacket category" },
+          { href: "/categories/tshirts-and-shorts", label: "T-shirt category" },
+          { href: "/categories/coats-and-jackets", label: "Jacket category" },
         ],
       },
       {
@@ -319,7 +319,7 @@ export const BRAND_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Simple RL tees and polos sometimes overlap with budget collections. Check deals when you want rotation basics at lower price points.",
         ],
-        links: [{ href: "/deals", label: "Budget finds under $30" }],
+        links: [{ href: "/latest-finds", label: "Budget finds under $30" }],
       },
     ],
     faqs: [
@@ -368,7 +368,7 @@ export const BRAND_GUIDES: Record<string, GuidePage> = {
           "Trending Supreme rows often surface in streetwear collections before you find them on a long brand scroll. Cross-check when hunting current graphics.",
         ],
         links: [
-          { href: "/top-streetwear-finds", label: "Top streetwear finds" },
+          { href: "/streetwear-finds", label: "Top streetwear finds" },
           { href: "/trending", label: "Trending finds" },
         ],
       },
@@ -377,7 +377,7 @@ export const BRAND_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Box logo centering and tag details matter for graphic pieces. QC photos show print edges and neck tag layout more clearly than compressed listing images.",
         ],
-        links: [{ href: "/guides/how-to-check-qc-photos", label: "QC photo guide" }],
+        links: [{ href: "/guides/what-are-qc-photos", label: "QC photo guide" }],
       },
     ],
     faqs: [

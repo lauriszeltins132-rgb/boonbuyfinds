@@ -43,9 +43,9 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
           "Use specialized hubs below instead of one mega-sheet. Shoe spreadsheets filter sneaker batches; designer spreadsheets focus luxury bags and labels; budget spreadsheets cap prices for starter hauls.",
         ],
         links: [
-          { href: "/shoe-spreadsheet", label: "Shoe spreadsheet" },
-          { href: "/designer-spreadsheet", label: "Designer spreadsheet" },
-          { href: "/budget-spreadsheet", label: "Budget spreadsheet" },
+          { href: "/categories/shoes", label: "Shoe spreadsheet" },
+          { href: "/boonbuy-spreadsheet", label: "Designer spreadsheet" },
+          { href: "/best-budget-finds", label: "Budget spreadsheet" },
         ],
       },
       {
@@ -54,7 +54,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
           "Most rows trace to Taobao, Weidian, or 1688. Each marketplace has different shop vibes — Weidian for street batches, Taobao for structured size charts, 1688 for bulk basics.",
         ],
         links: [
-          { href: "/china-spreadsheet", label: "China spreadsheet" },
+          { href: "/boonbuy-spreadsheet", label: "China spreadsheet" },
           { href: "/how-to-buy-from-taobao", label: "Taobao guide" },
         ],
       },
@@ -68,7 +68,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
     ],
     faqs: buildGuideFaqs("shopping spreadsheets"),
     relatedLinks: [
-      { href: "/best-spreadsheet", label: "Best spreadsheet" },
+      { href: "/boonbuy-spreadsheet", label: "Best spreadsheet" },
       { href: "/boonbuy-telegram", label: "Telegram" },
     ],
     relatedArticleSlugs: SHEET_RELATED,
@@ -100,7 +100,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
           "Start with /boonbuy-spreadsheet and /best-boonbuy-spreadsheet on this site. Layer Telegram for same-day drops. Keep a personal notes doc for batches you have researched.",
         ],
         links: [
-          { href: "/best-boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
+          { href: "/boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
           { href: "/boonbuy-spreadsheet-2026", label: "2026 spreadsheet" },
         ],
       },
@@ -112,7 +112,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
       },
     ],
     faqs: buildGuideFaqs("choosing the best spreadsheet"),
-    relatedLinks: [{ href: "/spreadsheet", label: "Spreadsheet hub" }],
+    relatedLinks: [{ href: "/boonbuy-spreadsheet", label: "Spreadsheet hub" }],
     relatedArticleSlugs: SHEET_RELATED,
     spreadsheetHref: "/boonbuy-spreadsheet",
   }),
@@ -154,7 +154,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
       },
     ],
     faqs: buildGuideFaqs("China marketplace spreadsheets"),
-    relatedLinks: [{ href: "/spreadsheet", label: "Hub" }],
+    relatedLinks: [{ href: "/boonbuy-spreadsheet", label: "Hub" }],
     relatedArticleSlugs: SHEET_RELATED,
     spreadsheetHref: "/boonbuy-spreadsheet",
   }),
@@ -177,8 +177,8 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
           "Hardware color, leather grain, stamp alignment, and interior lining. QC references are mandatory reading, not optional scrolling.",
         ],
         links: [
-          { href: "/top-designer-bags", label: "Top designer bags" },
-          { href: "/luxury-spreadsheet", label: "Luxury spreadsheet" },
+          { href: "/categories/bags", label: "Top designer bags" },
+          { href: "/boonbuy-spreadsheet", label: "Luxury spreadsheet" },
         ],
       },
       {
@@ -215,9 +215,9 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
           "Split browsing by hoodies, jackets, pants, and tees instead of one apparel megasheet. Size issues cause most returns — read charts per listing.",
         ],
         links: [
-          { href: "/best-hoodies", label: "Best hoodies" },
-          { href: "/best-jackets", label: "Best jackets" },
-          { href: "/streetwear-spreadsheet", label: "Streetwear spreadsheet" },
+          { href: "/categories/hoodies-and-pants", label: "Best hoodies" },
+          { href: "/categories/coats-and-jackets", label: "Best jackets" },
+          { href: "/streetwear-finds", label: "Streetwear spreadsheet" },
         ],
       },
       {
@@ -253,9 +253,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
           "Bundle budget lines into one parcel. Prioritize categories with lower failure rates — caps, socks, basic tees — before gambling on budget leather.",
         ],
         links: [
-          { href: "/best-under-20", label: "Under $20" },
-          { href: "/best-under-50", label: "Under $50" },
-          { href: "/best-budget-finds", label: "Budget finds" },
+          { href: "/best-budget-finds", label: "Under $20" },
         ],
       },
       {
@@ -297,13 +295,13 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
           "Designer and luxury hubs share DNA — bags, leather goods, watches. Watches add movement and weight verification layers.",
         ],
         links: [
-          { href: "/designer-spreadsheet", label: "Designer spreadsheet" },
-          { href: "/best-watches", label: "Best watches" },
+          { href: "/boonbuy-spreadsheet", label: "Designer spreadsheet" },
+          { href: "/categories/accessories", label: "Best watches" },
         ],
       },
     ],
     faqs: buildGuideFaqs("luxury spreadsheets"),
-    relatedLinks: [{ href: "/top-designer-bags", label: "Designer bags" }],
+    relatedLinks: [{ href: "/categories/bags", label: "Designer bags" }],
     relatedArticleSlugs: ["designer-spreadsheet", "china-spreadsheet", "best-spreadsheet"],
     spreadsheetHref: "/boonbuy-spreadsheet",
     productFilter: { minPrice: 80, requireQc: true },
@@ -329,7 +327,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
         ],
         links: [
           { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
-          { href: "/trending-finds", label: "Trending finds" },
+          { href: "/trending", label: "Trending finds" },
           { href: "/boonbuy-spreadsheet-2026", label: "2026 edition" },
         ],
       },
@@ -341,7 +339,7 @@ export const SPREADSHEET_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage>
       },
     ],
     faqs: buildGuideFaqs("the best BoonBuy spreadsheet"),
-    relatedLinks: [{ href: "/best-spreadsheet", label: "Best spreadsheet overall" }],
+    relatedLinks: [{ href: "/boonbuy-spreadsheet", label: "Best spreadsheet overall" }],
     relatedArticleSlugs: SHEET_RELATED,
     spreadsheetHref: "/boonbuy-spreadsheet",
     productFilter: { trending: true },

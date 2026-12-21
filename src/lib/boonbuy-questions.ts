@@ -34,17 +34,17 @@ export const BOONBUY_QUESTION_GROUPS: QuestionGroup[] = [
     title: "Getting started",
     questions: [
       {
-        href: "/what-is-boonbuy",
+        href: "/boonbuy",
         label: "What is BoonBuy?",
         teaser: "Shopping agent explained — not a retail store.",
       },
       {
-        href: "/what-is-boonbuy-finds",
+        href: "/about",
         label: "What is BoonBuy Finds?",
         teaser: "This catalog vs the BoonBuy agent site.",
       },
       {
-        href: "/guides/how-boonbuy-works",
+        href: "/how-to-use-boonbuy",
         label: "How does BoonBuy work?",
         teaser: "Link → pay → warehouse → QC → ship.",
       },
@@ -54,17 +54,17 @@ export const BOONBUY_QUESTION_GROUPS: QuestionGroup[] = [
         teaser: "Account, checkout, and first-order workflow.",
       },
       {
-        href: "/how-to-buy",
+        href: "/how-to-use-boonbuy",
         label: "How to buy from BoonBuy",
         teaser: "Step-by-step buying from finds to parcel.",
       },
       {
-        href: "/boonbuy-products",
+        href: "/boonbuy-finds",
         label: "What can you buy on BoonBuy?",
         teaser: "Marketplace products via Weidian, Taobao, and more.",
       },
       {
-        href: "/what-is-boonbuy",
+        href: "/boonbuy",
         label: "Is BoonBuy a shopping agent?",
         teaser: "Yes — it buys from Chinese marketplaces for you.",
       },
@@ -180,7 +180,7 @@ export const BOONBUY_QUESTION_GROUPS: QuestionGroup[] = [
         teaser: "Curated product discoveries with photos and links.",
       },
       {
-        href: "/best-boonbuy-finds",
+        href: "/boonbuy-finds",
         label: "What are the best BoonBuy finds?",
         teaser: "Editor and engagement shortlists from the catalog.",
       },
@@ -238,17 +238,17 @@ export const BOONBUY_QUESTION_GROUPS: QuestionGroup[] = [
         teaser: "Agent comparison hub for other shopping agents.",
       },
       {
-        href: "/boonbuy-vs-cnfans",
+        href: "/boonbuy-vs-other-agents",
         label: "BoonBuy vs CNFans",
         teaser: "Balanced agent comparison.",
       },
       {
-        href: "/boonbuy-vs-mulebuy",
+        href: "/boonbuy-vs-other-agents",
         label: "BoonBuy vs MuleBuy",
         teaser: "Fees, QC, and when each may fit.",
       },
       {
-        href: "/boonbuy-vs-kakobuy",
+        href: "/boonbuy-vs-other-agents",
         label: "BoonBuy vs Kakobuy",
         teaser: "Workflow and shipping differences.",
       },
@@ -269,7 +269,7 @@ export const BOONBUY_QUESTION_GROUPS: QuestionGroup[] = [
 /** Compact homepage rail — highest-intent questions only. */
 export const POPULAR_BOONBUY_QUESTIONS: QuestionLink[] = [
   {
-    href: "/what-is-boonbuy",
+    href: "/boonbuy",
     label: "What is BoonBuy?",
     teaser: "Shopping agent basics",
   },

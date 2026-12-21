@@ -34,7 +34,7 @@ export default function HomepageQuickCtas() {
           Telegram
         </a>
         <Link
-          href="/best-boonbuy-finds"
+          href="/boonbuy-finds"
           className="inline-flex rounded-full border border-border bg-panel px-4 py-2 text-sm font-bold hover:border-accent/40 hover:text-accent"
         >
           Best finds

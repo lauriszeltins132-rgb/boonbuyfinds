@@ -52,7 +52,7 @@ function buildCategoryPage(c: CategoryConfig): SeoArchitecturePage {
         ],
         links: [
           { href: "/boonbuy-spreadsheet", label: "Spreadsheet" },
-          { href: "/trending-finds", label: "Trending" },
+          { href: "/trending", label: "Trending" },
           { href: "/boonbuy-coupons", label: "Coupons" },
         ],
       },
@@ -61,7 +61,7 @@ function buildCategoryPage(c: CategoryConfig): SeoArchitecturePage {
     faqs: buildGuideFaqs(c.h1.toLowerCase()),
     relatedLinks: [
       { href: "/", label: "Homepage" },
-      { href: "/collections", label: "Collections" },
+      { href: "/boonbuy-finds", label: "Collections" },
     ],
     relatedArticleSlugs: CAT_RELATED,
     productFilter: c.filter,
@@ -123,7 +123,7 @@ export const CATEGORY_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = 
         paragraphs: [
           "Photos lie about heft. QC threads that mention movement type and bracelet grams matter more than studio lighting.",
         ],
-        links: [{ href: "/luxury-spreadsheet", label: "Luxury spreadsheet" }],
+        links: [{ href: "/boonbuy-spreadsheet", label: "Luxury spreadsheet" }],
       },
     ],
   }),
@@ -147,7 +147,6 @@ export const CATEGORY_ARCHITECTURE_PAGES: Record<string, SeoArchitecturePage> = 
         ],
         links: [
           { href: "/trending", label: "Trending hub" },
-          { href: "/trending-boonbuy-finds", label: "BoonBuy trending" },
         ],
       },
       {

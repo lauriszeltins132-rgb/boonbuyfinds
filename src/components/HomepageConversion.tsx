@@ -16,7 +16,7 @@ export default function HomepageConversion() {
           </p>
           <div className="mt-3 flex flex-wrap gap-3">
             <Link
-              href="/guides/beginner-guide-to-boonbuy"
+              href="/how-to-use-boonbuy"
               className="text-sm font-bold text-accent hover:underline"
             >
               Beginner guide →
@@ -57,7 +57,7 @@ export default function HomepageConversion() {
             no redirect chains.
           </p>
           <Link
-            href="/what-is-boonbuy-finds"
+            href="/about"
             className="mt-3 inline-block text-sm font-bold text-accent hover:underline"
           >
             How BoonBuy Finds works →

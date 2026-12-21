@@ -1,3 +1,4 @@
+import { finalHref, isRetiredPath, uniqueLinks } from "@/lib/consolidated-links";
 import Link from "next/link";
 import { SHARE_COLLECTIONS } from "@/lib/share-collections";
 
@@ -18,9 +19,12 @@ const FEATURED_COLLECTION_SLUGS = [
 ];
 
 export default function HomepageCollections() {
-  const collections = FEATURED_COLLECTION_SLUGS.map(
-    (slug) => SHARE_COLLECTIONS[slug]
-  ).filter(Boolean);
+  // Retired collections point at the page that replaced them (brand, category, budget…); one link each.
+  const collections = uniqueLinks(
+    FEATURED_COLLECTION_SLUGS.map((slug) => SHARE_COLLECTIONS[slug])
+      .filter(Boolean)
+      .map((item) => ({ ...item, href: item.path }))
+  );
 
   return (
     <section className="px-4 py-4 sm:px-6">
@@ -33,7 +37,7 @@ export default function HomepageCollections() {
             {collections.map((item) => (
               <li key={item.slug}>
                 <Link
-                  href={item.path}
+                  href={item.href}
                   className="inline-flex rounded-full border border-border bg-surface/40 px-3 py-1 text-xs font-bold text-foreground/85 hover:border-accent/40 hover:text-accent"
                 >
                   {item.h1.replace(/\s+BoonBuy finds$/i, "").trim() || item.h1}
@@ -42,7 +46,7 @@ export default function HomepageCollections() {
             ))}
             <li>
               <Link
-                href="/collections"
+                href="/boonbuy-finds"
                 className="inline-flex rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-xs font-bold text-accent hover:bg-accent/15"
               >
                 View all

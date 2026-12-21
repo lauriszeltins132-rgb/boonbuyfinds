@@ -1,3 +1,4 @@
+import { finalHref, isRetiredPath, uniqueLinks } from "@/lib/consolidated-links";
 import Image from "next/image";
 import Link from "next/link";
 import { hasExactPrice } from "@/lib/pricing";
@@ -84,7 +85,7 @@ export default function HomepageCategories({
           {budgets.map(({ max, count }) => (
             <Link
               key={max}
-              href={`/best-under-${max}`}
+              href={finalHref(`/best-under-${max}`)}
               className="inline-flex min-h-11 items-center gap-2 rounded-full border border-border bg-surface px-4 text-sm font-black hover:border-accent/50 hover:text-accent"
             >
               Under ${max}

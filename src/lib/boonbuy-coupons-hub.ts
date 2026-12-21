@@ -168,11 +168,10 @@ export const BOONBUY_COUPONS_RELATED_RESOURCES = [
   { href: "/boonbuy-spreadsheet", label: "BoonBuy Spreadsheet" },
   { href: "/boonbuy-qc", label: "BoonBuy QC" },
   { href: "/boonbuy-shipping", label: "BoonBuy Shipping" },
-  { href: "/boonbuy-shipping-coupon", label: "BoonBuy Shipping Coupon" },
+  { href: "/boonbuy-coupons", label: "BoonBuy Shipping Coupon" },
   { href: "/boonbuy-questions", label: "BoonBuy Questions" },
   { href: "/latest-finds", label: "Latest Finds" },
   { href: "/trending", label: "Trending Finds" },
-  { href: "/best-finds", label: "Best Finds" },
   { href: "/boonbuy-telegram", label: "Telegram" },
 ] as const;
 

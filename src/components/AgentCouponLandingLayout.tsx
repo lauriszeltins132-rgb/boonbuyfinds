@@ -1,3 +1,4 @@
+import { isRetiredPath, uniqueLinks } from "@/lib/consolidated-links";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CopyInviteCodeButton from "@/components/CopyInviteCodeButton";
@@ -113,7 +114,7 @@ export default function AgentCouponLandingLayout({
               Related deals
             </h2>
             <ul className="mt-4 flex flex-wrap gap-2">
-              {config.relatedDeals.map((link) => (
+              {uniqueLinks(config.relatedDeals).map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
@@ -131,7 +132,7 @@ export default function AgentCouponLandingLayout({
               More coupon guides
             </p>
             <ul className="mt-4 flex flex-wrap gap-2">
-              {config.footerLinks.map((link) => (
+              {uniqueLinks(config.footerLinks).map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}

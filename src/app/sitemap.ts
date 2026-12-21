@@ -38,6 +38,8 @@ import { getBoonBuyCouponsLastVerifiedIso } from "@/lib/boonbuy-coupons-hub";
 import { getDatasetSyncedAt } from "@/lib/catalog-meta";
 import { getSeoContentRevisionDate } from "@/lib/seo-content-revisions";
 import { SITE_URL } from "@/lib/site";
+import { isNoindexListing } from "@/lib/products";
+import consolidatedRedirects from "@/data/consolidated-page-redirects.json";
 
 /** Keep sitemap fresh as catalog quality gates change. */
 export const revalidate = 3600;
@@ -282,7 +284,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   for (const slug of productSlugs) {
     // Image sitemap: the same photo the page and its Product schema show (Google Images discovery).
-    const image = getProductBySlug(slug)?.image;
+    const product = getProductBySlug(slug);
+    if (product && isNoindexListing(product)) continue;
+    const image = product?.image;
     routes.push({ ...entry(`/find/${slug}`, "weekly", 0.6, synced), ...(image && { images: [image] }) });
   }
 
@@ -304,10 +308,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     );
   }
 
-  routes.push(entry("/feed.xml", "daily", 0.5, synced));
-
+  // Retired by the consolidation map (docs/CONSOLIDATION-MAP.md): they 308 elsewhere.
+  const consolidated = consolidatedRedirects as Record<string, string>;
   const seen = new Set<string>();
   return routes.filter((route) => {
+    if (consolidated[new URL(route.url).pathname]) return false;
     if (seen.has(route.url)) return false;
     seen.add(route.url);
     return true;

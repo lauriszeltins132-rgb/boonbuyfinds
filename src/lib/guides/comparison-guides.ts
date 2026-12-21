@@ -21,7 +21,6 @@ export const COMPARISON_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/boonbuy-qc", label: "BoonBuy QC guide" },
-          { href: "/best-qc-items", label: "Top QC finds" },
         ],
       },
       {
@@ -30,8 +29,8 @@ export const COMPARISON_GUIDES: Record<string, GuidePage> = {
           "Search by brand on BoonBuy Finds to narrow Nike, Jordan, or Moncler lanes. Check Popular Today and Top QC Finds for community-weighted picks.",
         ],
         links: [
-          { href: "/best-finds", label: "Best finds" },
-          { href: "/guides/how-to-check-qc-photos", label: "Check QC photos" },
+          { href: "/boonbuy-finds", label: "Best finds" },
+          { href: "/guides/what-are-qc-photos", label: "Check QC photos" },
         ],
       },
       {
@@ -39,7 +38,7 @@ export const COMPARISON_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Extremely low prices often mean lower-tier batches. Compare multiple listings and read QC threads before grail purchases.",
         ],
-        links: [{ href: "/best-under-50", label: "Budget finds" }],
+        links: [{ href: "/best-budget-finds", label: "Budget finds" }],
       },
     ],
     faqs: [
@@ -67,14 +66,14 @@ export const COMPARISON_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "BoonBuy Finds is a discovery catalog with direct BoonBuy agent links. AllChinaBuy has its own browse tools — compare which workflow you prefer.",
         ],
-        links: [{ href: "/boonbuy-guide", label: "BoonBuy guide" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "BoonBuy guide" }],
       },
       {
         heading: "QC and shipping",
         paragraphs: [
           "Both agents offer warehouse QC and international lines. Compare current shipping promotions and QC photo policies at checkout.",
         ],
-        links: [{ href: "/guides/how-shipping-works-with-agents", label: "Shipping guide" }],
+        links: [{ href: "/boonbuy-shipping", label: "Shipping guide" }],
       },
     ],
     faqs: [],
@@ -96,7 +95,7 @@ export const COMPARISON_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Many buyers choose based on shipping lines, fees, and UI preference. BoonBuy Finds helps you discover products before opening BoonBuy to purchase.",
         ],
-        links: [{ href: "/how-to-buy", label: "How to buy" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "How to buy" }],
       },
     ],
     faqs: [],
@@ -120,7 +119,7 @@ export const COMPARISON_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/boonbuy-spreadsheet", label: "Spreadsheet guide" },
-          { href: "/guides/beginner-guide-to-boonbuy", label: "Beginner guide" },
+          { href: "/how-to-use-boonbuy", label: "Beginner guide" },
         ],
       },
     ],

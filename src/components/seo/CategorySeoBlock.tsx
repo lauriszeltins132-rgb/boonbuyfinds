@@ -1,3 +1,4 @@
+import { isRetiredPath, uniqueLinks } from "@/lib/consolidated-links";
 import Link from "next/link";
 import SchemaScript from "@/components/SchemaScript";
 import type { BrandInfo } from "@/lib/brands";
@@ -131,7 +132,7 @@ export default function CategorySeoBlock({
             </h3>
             <ul className="mt-3 flex flex-wrap gap-2">
               <li>
-                <Link href="/best-finds" className="rounded-full border border-border px-3 py-1 text-xs font-bold hover:border-accent/40 hover:text-accent">
+                <Link href="/boonbuy-finds" className="rounded-full border border-border px-3 py-1 text-xs font-bold hover:border-accent/40 hover:text-accent">
                   Best finds
                 </Link>
               </li>
@@ -141,7 +142,7 @@ export default function CategorySeoBlock({
                 </Link>
               </li>
               <li>
-                <Link href="/best-under-50" className="rounded-full border border-border px-3 py-1 text-xs font-bold hover:border-accent/40 hover:text-accent">
+                <Link href="/best-budget-finds" className="rounded-full border border-border px-3 py-1 text-xs font-bold hover:border-accent/40 hover:text-accent">
                   Under $50
                 </Link>
               </li>
@@ -153,7 +154,7 @@ export default function CategorySeoBlock({
               Related guides
             </h3>
             <ul className="mt-3 space-y-2 text-sm">
-              {relatedGuides.map((guide) => (
+              {uniqueLinks(relatedGuides).map((guide) => (
                 <li key={guide.href}>
                   <Link
                     href={guide.href}

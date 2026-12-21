@@ -20,7 +20,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
           "Streetwear listings are tagged inconsistently — one seller calls it a crewneck, another a sweatshirt. Collections like our streetwear top list group stronger entries so you see shape and price before diving into filters.",
           "Open the streetwear collection first, then note which brands or silhouettes keep appearing. That tells you what is actively dropping this week.",
         ],
-        links: [{ href: "/top-streetwear-finds", label: "Top streetwear finds" }],
+        links: [{ href: "/streetwear-finds", label: "Top streetwear finds" }],
       },
       {
         heading: "Build outfits by layer",
@@ -30,7 +30,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/categories/hoodies-and-pants", label: "Hoodies and pants" },
-          { href: "/categories/tshirts", label: "T-shirts" },
+          { href: "/categories/tshirts-and-shorts", label: "T-shirts" },
         ],
       },
       {
@@ -41,7 +41,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/trending", label: "Trending finds" },
-          { href: "/recently-added", label: "Recently added" },
+          { href: "/latest-finds", label: "Recently added" },
         ],
       },
       {
@@ -50,7 +50,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
           "Streetwear sizing varies by batch. Keep two or three options in your wishlist, open each product page, and read size notes before you buy through BoonBuy.",
           "When QC references exist on a listing, use them to compare logo placement and fabric weight — especially on branded graphic pieces.",
         ],
-        links: [{ href: "/what-is-boonbuy-finds", label: "How to find products" }],
+        links: [{ href: "/about", label: "How to find products" }],
       },
     ],
     faqs: [
@@ -85,7 +85,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
           "The dedicated hoodie category filters out unrelated sweatshirts mis-tagged from older spreadsheet rows. Start there when you want pullovers and zip hoodies specifically.",
           "From the category page you can scan price spread quickly — budget fleece sits lower, heavier branded pieces cluster higher.",
         ],
-        links: [{ href: "/categories/hoodies", label: "Hoodie category" }],
+        links: [{ href: "/categories/hoodies-and-pants", label: "Hoodie category" }],
       },
       {
         heading: "Read weight and season into the listing",
@@ -108,7 +108,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Editorial streetwear lists sometimes surface hoodies that are trending before they appear in your default sort order. Use both the category lane and collection pages when hunting a specific aesthetic.",
         ],
-        links: [{ href: "/top-streetwear-finds", label: "Top streetwear finds" }],
+        links: [{ href: "/streetwear-finds", label: "Top streetwear finds" }],
       },
     ],
     faqs: [
@@ -143,7 +143,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
           "The jacket category collects standalone outerwear listings — bombers, coaches jackets, light shells, and similar pieces that are not bundled into broader streetwear tags.",
           "Scan thumbnails for length and collar type before opening listings. A cropped bomber and a long parka solve different problems.",
         ],
-        links: [{ href: "/categories/jackets", label: "Jacket category" }],
+        links: [{ href: "/categories/coats-and-jackets", label: "Jacket category" }],
       },
       {
         heading: "Layer heavier pieces from coat collections",
@@ -200,7 +200,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
           "The t-shirt category isolates tops from hoodies and jackets that sometimes share tags in source spreadsheets. You get a cleaner scroll for tees and long-sleeve tops.",
           "Note fabric keywords in titles — heavyweight cotton, vintage wash, mesh — before assuming every tee fits the same.",
         ],
-        links: [{ href: "/categories/tshirts", label: "T-shirt category" }],
+        links: [{ href: "/categories/tshirts-and-shorts", label: "T-shirt category" }],
       },
       {
         heading: "Pair with warm-weather categories",
@@ -222,8 +222,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
           "Neutral blanks anchor a wardrobe; graphics add personality. Browse price-sorted basics first if you are filling gaps, then hunt statement pieces on trending or recently added.",
         ],
         links: [
-          { href: "/deals", label: "Budget finds" },
-          { href: "/recently-added", label: "Recently added" },
+          { href: "/latest-finds", label: "Budget finds" },
         ],
       },
     ],
@@ -266,7 +265,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "If you picked a hoodie first, search the same brand for matching sweats. Coordinated sets often list separately with different titles.",
         ],
-        links: [{ href: "/categories/hoodies", label: "Hoodie category" }],
+        links: [{ href: "/categories/hoodies-and-pants", label: "Hoodie category" }],
       },
       {
         heading: "Think taper and length",
@@ -280,7 +279,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Streetwear top lists sometimes highlight coordinated bottom pieces trending with a specific aesthetic. Check collections when category scrolling feels noisy.",
         ],
-        links: [{ href: "/top-streetwear-finds", label: "Top streetwear finds" }],
+        links: [{ href: "/streetwear-finds", label: "Top streetwear finds" }],
       },
     ],
     faqs: [
@@ -329,7 +328,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Buckles, clasps, and engraving show up clearly in QC photos. For branded accessories, compare logo placement across two listings before choosing.",
         ],
-        links: [{ href: "/guides/how-to-check-qc-photos", label: "How to check QC photos" }],
+        links: [{ href: "/guides/what-are-qc-photos", label: "How to check QC photos" }],
       },
       {
         heading: "Browse by brand for consistent styling",
@@ -377,7 +376,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "When you want label-specific silhouettes — monogram canvas, quilting patterns, hardware families — designer bag collections narrow the field faster than scrolling the full category.",
         ],
-        links: [{ href: "/top-designer-bags", label: "Top designer bags" }],
+        links: [{ href: "/categories/bags", label: "Top designer bags" }],
       },
       {
         heading: "Compare hardware and strap options",
@@ -385,7 +384,7 @@ export const FASHION_GUIDES: Record<string, GuidePage> = {
           "Open multiple listings at the same price tier. Strap length, clasp type, and interior pockets vary by batch even when exteriors look similar.",
           "QC photos are especially useful for bags — stitching on handles and logo alignment show clearly at warehouse angles.",
         ],
-        links: [{ href: "/guides/how-to-check-qc-photos", label: "QC photo guide" }],
+        links: [{ href: "/guides/what-are-qc-photos", label: "QC photo guide" }],
       },
       {
         heading: "Pair bags with your accessory lane",

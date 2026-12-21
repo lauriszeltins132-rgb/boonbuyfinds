@@ -43,7 +43,6 @@ function withQc(limit = 72) {
 
 const RESOURCE_LINKS = [
   { href: "/boonbuy-finds", label: "Browse finds" },
-  { href: "/boonbuy-finds", label: "BoonBuy finds" },
   { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
   { href: "/boonbuy-qc", label: "BoonBuy QC" },
   { href: "/boonbuy-questions", label: "BoonBuy questions" },
@@ -78,12 +77,11 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "BoonBuy Finds imports catalog data and normalizes it into product pages. Each page shows pricing, category, brand tags, QC status, and a direct BoonBuy buy link — the same outcome as copying a row from a sheet, but faster to browse.",
         ],
         links: [
-          { href: "/collections/boonbuy-spreadsheet-alternative", label: "Spreadsheet alternative" },
-          { href: "/boonbuy-products", label: "Browse products" },
-          { href: "/boonbuy-finds", label: "Browse finds" },
+          { href: "/boonbuy-spreadsheet", label: "Spreadsheet alternative" },
+          { href: "/boonbuy-finds", label: "Browse products" },
           { href: "/boonbuy-telegram", label: "BoonBuy Telegram" },
           { href: "/boonbuy-coupons", label: "BoonBuy Coupons" },
-          { href: "/best-boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
+          { href: "/boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
         ],
       },
       {
@@ -93,9 +91,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Pair the coupon with QC photos and filters on BoonBuy Finds so you only ship items you have already checked.",
         ],
         links: [
-          { href: "/boonbuy-shipping-coupon", label: "BoonBuy shipping coupon" },
-          { href: "/boonbuy-coupons", label: "All BoonBuy coupons" },
-          { href: "/boonbuy-coupons", label: "Best BoonBuy coupons" },
+          { href: "/boonbuy-coupons", label: "BoonBuy shipping coupon" },
         ],
       },
       {
@@ -105,8 +101,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "If you already have a spreadsheet URL or seller link, you can still paste it into BoonBuy when ordering. BoonBuy Finds is the discovery layer; BoonBuy is where checkout, QC, and shipping happen.",
         ],
         links: [
-          { href: "/guides/boonbuy-spreadsheet", label: "Extended guide" },
-          { href: "/boonbuy-weidian", label: "Weidian finds" },
+          { href: "/boonbuy-spreadsheet", label: "Extended guide" },
+          { href: "/how-to-buy-from-weidian", label: "Weidian finds" },
         ],
       },
       {
@@ -116,8 +112,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Collection pages like best Nike finds or QC-approved picks are designed for sharing in Telegram, Reddit, and TikTok bios — cleaner than sending someone a 5,000-row Google Sheet.",
         ],
         links: [
-          { href: "/best-boonbuy-finds", label: "Best BoonBuy finds" },
-          { href: "/collections/best-qc-approved-finds", label: "QC finds" },
+          { href: "/boonbuy-finds", label: "Best BoonBuy finds" },
+          { href: "/boonbuy-qc", label: "QC finds" },
         ],
       },
       {
@@ -128,7 +124,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         ],
         links: [
           { href: "/boonbuy-qc", label: "BoonBuy QC guide" },
-          { href: "/how-to-buy", label: "How to buy" },
+          { href: "/how-to-use-boonbuy", label: "How to buy" },
         ],
       },
       {
@@ -175,10 +171,10 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       },
     ],
     relatedLinks: [
-      { href: "/best-boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
+      { href: "/boonbuy-spreadsheet", label: "Best BoonBuy spreadsheet" },
       { href: "/boonbuy-coupons", label: "BoonBuy coupons" },
       { href: "/boonbuy-finds", label: "BoonBuy finds" },
-      { href: "/boonbuy-guide", label: "BoonBuy guide hub" },
+      { href: "/how-to-use-boonbuy", label: "BoonBuy guide hub" },
       ...RESOURCE_LINKS,
     ],
     getProducts: () => getEditorsPicks(48),
@@ -204,8 +200,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         ],
         links: [
           { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet hub" },
-          { href: "/boonbuy-shipping-coupon", label: "40% shipping coupon" },
-          { href: "/boonbuy-coupons", label: "Best BoonBuy coupons" },
+          { href: "/boonbuy-coupons", label: "40% shipping coupon" },
         ],
       },
       {
@@ -214,8 +209,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Start with Popular Today and Editor's Picks, then narrow by Nike, Jordan, Moncler, bags, or jackets. Open QC when available, claim your shipping coupon, and checkout on BoonBuy with a direct link.",
         ],
         links: [
-          { href: "/most-popular-finds-now", label: "Popular today" },
-          { href: "/best-boonbuy-finds", label: "Best BoonBuy finds" },
+          { href: "/trending", label: "Popular today" },
+          { href: "/boonbuy-finds", label: "Best BoonBuy finds" },
           { href: "/boonbuy-coupons", label: "BoonBuy coupon" },
         ],
       },
@@ -235,8 +230,6 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     relatedLinks: [
       { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
       { href: "/boonbuy-coupons", label: "BoonBuy coupons" },
-      { href: "/boonbuy-coupons", label: "Best BoonBuy coupons" },
-      { href: "/boonbuy-shipping-coupon", label: "Shipping coupon" },
       ...RESOURCE_LINKS,
     ],
     getProducts: () => getEditorsPicks(48),
@@ -271,7 +264,6 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         ],
         links: [
           { href: "/boonbuy-qc", label: "Detailed QC guide" },
-          { href: "/best-qc-approved-finds", label: "QC-approved list" },
         ],
       },
       {
@@ -281,8 +273,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "If something looks off, you can often exchange or refund before shipping — but only if you review QC in time. Do not approve items you are unsure about.",
         ],
         links: [
-          { href: "/guides/how-to-check-qc-photos", label: "How to check QC" },
-          { href: "/boonbuy-jackets", label: "Jacket finds" },
+          { href: "/guides/what-are-qc-photos", label: "How to check QC" },
+          { href: "/categories/coats-and-jackets", label: "Jacket finds" },
         ],
       },
       {
@@ -292,8 +284,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Popular sneakers and designer bags tend to have the most community QC threads — search by brand for the best results.",
         ],
         links: [
-          { href: "/collections/best-qc-approved-finds", label: "QC collection" },
-          { href: "/boonbuy-sneakers", label: "Sneaker finds" },
+          { href: "/boonbuy-qc", label: "QC collection" },
+          { href: "/categories/shoes", label: "Sneaker finds" },
         ],
       },
       {
@@ -303,8 +295,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Approve QC only when you are satisfied. If stitching, color, or hardware looks wrong, contact support through BoonBuy before the parcel leaves the warehouse.",
         ],
         links: [
-          { href: "/guides/how-to-check-qc-photos", label: "Check QC photos" },
-          { href: "/boonbuy-guide", label: "BoonBuy guide hub" },
+          { href: "/guides/what-are-qc-photos", label: "Check QC photos" },
+          { href: "/how-to-use-boonbuy", label: "BoonBuy guide hub" },
         ],
       },
       {
@@ -314,8 +306,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "BoonBuy Finds surfaces QC-linked listings in dedicated rails and on this page's product grid so you can build a haul with fewer surprises.",
         ],
         links: [
-          { href: "/best-boonbuy-sneakers-2026", label: "Best sneakers 2026" },
-          { href: "/best-boonbuy-jackets-2026", label: "Best jackets 2026" },
+          { href: "/categories/shoes", label: "Best sneakers 2026" },
+          { href: "/categories/coats-and-jackets", label: "Best jackets 2026" },
         ],
       },
     ],
@@ -333,9 +325,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     ],
     relatedLinks: [
       { href: "/boonbuy-finds", label: "Browse finds" },
-      { href: "/boonbuy-finds", label: "BoonBuy finds" },
       { href: "/boonbuy-spreadsheet", label: "Spreadsheet guide" },
-      { href: "/top-qc-finds", label: "Top QC finds" },
+      { href: "/boonbuy-qc", label: "Top QC finds" },
       ...RESOURCE_LINKS,
     ],
     getProducts: withQc,
@@ -380,8 +371,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Check Popular Today and Top QC Finds for community-weighted picks before diving into the full catalog.",
         ],
         links: [
-          { href: "/most-popular-finds-now", label: "Popular today" },
-          { href: "/trending", label: "Trending" },
+          { href: "/trending", label: "Popular today" },
         ],
       },
       {
@@ -391,8 +381,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Save products to your wishlist on BoonBuy Finds, then open BoonBuy when you are ready to build a haul.",
         ],
         links: [
-          { href: "/boonbuy-guide", label: "BoonBuy guide" },
-          { href: "/how-to-buy", label: "How to buy" },
+          { href: "/how-to-use-boonbuy", label: "BoonBuy guide" },
         ],
       },
       {
@@ -403,7 +392,6 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         ],
         links: [
           { href: "/boonbuy-spreadsheet", label: "Spreadsheet guide" },
-          { href: "/collections/boonbuy-spreadsheet-alternative", label: "Spreadsheet alternative" },
         ],
       },
       {
@@ -412,8 +400,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Most listings originate from Weidian or Taobao sellers. BoonBuy acts as the agent so you can pay in familiar currencies and ship to your country. Browse Weidian and Taobao guides for marketplace-specific tips.",
         ],
         links: [
-          { href: "/boonbuy-weidian", label: "Weidian guide" },
-          { href: "/boonbuy-taobao", label: "Taobao guide" },
+          { href: "/how-to-buy-from-weidian", label: "Weidian guide" },
+          { href: "/how-to-buy-from-taobao", label: "Taobao guide" },
         ],
       },
     ],
@@ -429,12 +417,9 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       },
     ],
     relatedLinks: [
-      { href: "/best-boonbuy-finds", label: "Best finds" },
+      { href: "/boonbuy-finds", label: "Best finds" },
       { href: "/boonbuy-finds", label: "Browse finds" },
       { href: "/latest-finds", label: "Latest finds" },
-      { href: "/rep-finds", label: "Rep finds" },
-      { href: "/boonbuy-finds", label: "BoonBuy Finds hub" },
-      { href: "/boonbuy-products", label: "All products" },
       ...RESOURCE_LINKS,
     ],
     getProducts: () => getEditorsPicks(72),
@@ -461,7 +446,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         links: [
           { href: "/", label: "BoonBuy Finds homepage" },
           { href: "/boonbuy-finds", label: "BoonBuy finds hub" },
-          { href: "/what-is-boonbuy", label: "What is BoonBuy?" },
+          { href: "/boonbuy", label: "What is BoonBuy?" },
         ],
       },
       {
@@ -471,7 +456,6 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         ],
         links: [
           { href: "/boonbuy-coupons", label: "BoonBuy coupons" },
-          { href: "/boonbuy-coupons", label: "Best BoonBuy coupons" },
           { href: "/boonbuy-spreadsheet", label: "BoonBuy spreadsheet" },
           { href: "/telegram-boonbuy", label: "BoonBuy Telegram" },
         ],
@@ -536,7 +520,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         links: [
           { href: "/brands/nike", label: "Nike" },
           { href: "/brands/jordan", label: "Jordan" },
-          { href: "/top-rep-sneakers", label: "Top sneakers list" },
+          { href: "/categories/shoes", label: "Top sneakers list" },
         ],
       },
       {
@@ -547,7 +531,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         ],
         links: [
           { href: "/boonbuy-qc", label: "QC guide" },
-          { href: "/guides/best-rep-sneakers", label: "Sneaker guide" },
+          { href: "/categories/shoes", label: "Sneaker guide" },
         ],
       },
       {
@@ -558,8 +542,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         ],
         links: [
           { href: "/categories/shoes", label: "All shoes" },
-          { href: "/best-boonbuy-sneakers-2026", label: "Best sneakers 2026" },
-          { href: "/top-nike-finds", label: "Top Nike finds" },
+          { href: "/brands/nike", label: "Top Nike finds" },
         ],
       },
       {
@@ -578,7 +561,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       },
     ],
     relatedLinks: [
-      { href: "/best-boonbuy-sneakers-2026", label: "Best sneakers 2026" },
+      { href: "/categories/shoes", label: "Best sneakers 2026" },
       { href: "/boonbuy-finds", label: "All finds" },
     ],
     getProducts: TOP_LISTS["top-rep-sneakers"].getProducts,
@@ -604,7 +587,6 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         ],
         links: [
           { href: "/categories/coats-and-jackets", label: "Jackets category" },
-          { href: "/collections/best-jackets", label: "Jacket collection" },
           { href: "/brands/moncler", label: "Moncler" },
         ],
       },
@@ -622,8 +604,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Consolidate multiple items in one haul to amortize cost. BoonBuy Finds helps you plan the haul before you pay.",
         ],
         links: [
-          { href: "/best-boonbuy-jackets-2026", label: "Best jackets 2026" },
-          { href: "/collections/best-moncler-finds", label: "Moncler collection" },
+          { href: "/categories/coats-and-jackets", label: "Best jackets 2026" },
+          { href: "/brands/moncler", label: "Moncler collection" },
         ],
       },
       {
@@ -646,7 +628,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       },
     ],
     relatedLinks: [
-      { href: "/best-boonbuy-jackets-2026", label: "Best jackets 2026" },
+      { href: "/categories/coats-and-jackets", label: "Best jackets 2026" },
       { href: "/boonbuy-finds", label: "BoonBuy finds" },
     ],
     getProducts: () => filterFeaturedEligible(byCategory("coats-and-jackets")).slice(0, 72),
@@ -671,8 +653,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Product pages on BoonBuy Finds show the source when available. Always confirm the live listing on BoonBuy before paying.",
         ],
         links: [
-          { href: "/guides/boonbuy-weidian-finds", label: "Weidian guide" },
-          { href: "/guides/how-to-buy-from-weidian", label: "How to buy Weidian" },
+          { href: "/how-to-buy-from-weidian", label: "Weidian guide" },
+          { href: "/how-to-buy-from-weidian", label: "How to buy Weidian" },
         ],
       },
       {
@@ -694,7 +676,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       },
     ],
     relatedLinks: [
-      { href: "/boonbuy-taobao", label: "Taobao finds" },
+      { href: "/how-to-buy-from-taobao", label: "Taobao finds" },
       { href: "/boonbuy-finds", label: "BoonBuy finds" },
     ],
     getProducts: () => getEditorsPicks(48),
@@ -719,8 +701,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Browse by category on BoonBuy Finds, then follow the agent link to the matching Taobao product page inside BoonBuy.",
         ],
         links: [
-          { href: "/guides/boonbuy-taobao-finds", label: "Taobao guide" },
-          { href: "/guides/how-to-buy-from-taobao", label: "How to buy Taobao" },
+          { href: "/how-to-buy-from-taobao", label: "Taobao guide" },
+          { href: "/how-to-buy-from-taobao", label: "How to buy Taobao" },
         ],
       },
     ],
@@ -732,8 +714,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       },
     ],
     relatedLinks: [
-      { href: "/boonbuy-weidian", label: "Weidian finds" },
-      { href: "/boonbuy-products", label: "All products" },
+      { href: "/how-to-buy-from-weidian", label: "Weidian finds" },
+      { href: "/boonbuy-finds", label: "All products" },
     ],
     getProducts: () => filterFeaturedEligible(byCategory("shoes", "hoodies-and-pants")).slice(0, 72),
     productSectionTitle: "Taobao-linked finds",
@@ -756,8 +738,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "If you have never used a shopping agent, read how BoonBuy works, then browse the catalog by brand or category. Register on BoonBuy before your first purchase to unlock direct links and order tracking.",
         ],
         links: [
-          { href: "/guides/beginner-guide-to-boonbuy", label: "Beginner guide" },
-          { href: "/how-to-buy", label: "How to buy" },
+          { href: "/how-to-use-boonbuy", label: "Beginner guide" },
           { href: "/boonbuy-finds", label: "Browse finds" },
         ],
       },
@@ -769,10 +750,10 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         links: [
           { href: "/boonbuy-spreadsheet", label: "Spreadsheet" },
           { href: "/boonbuy-qc", label: "QC photos" },
-          { href: "/boonbuy-sneakers", label: "Sneakers" },
-          { href: "/boonbuy-jackets", label: "Jackets" },
-          { href: "/boonbuy-weidian", label: "Weidian" },
-          { href: "/boonbuy-taobao", label: "Taobao" },
+          { href: "/categories/shoes", label: "Sneakers" },
+          { href: "/categories/coats-and-jackets", label: "Jackets" },
+          { href: "/how-to-buy-from-weidian", label: "Weidian" },
+          { href: "/how-to-buy-from-taobao", label: "Taobao" },
         ],
       },
     ],
@@ -785,7 +766,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     ],
     relatedLinks: [
       { href: "/guides", label: "All guides" },
-      { href: "/best-boonbuy-finds", label: "Best finds" },
+      { href: "/boonbuy-finds", label: "Best finds" },
     ],
     getProducts: () => getEditorsPicks(36),
     productSectionTitle: "Recommended finds for new users",
@@ -808,8 +789,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Products are ranked using engagement signals, premium brand weighting, QC availability, and image quality. Popular Today and editor picks feed into this page.",
         ],
         links: [
-          { href: "/most-popular-finds-now", label: "Popular today" },
-          { href: "/collections/best-boonbuy-finds-2026", label: "2026 collection" },
+          { href: "/trending", label: "Popular today" },
+          { href: "/boonbuy-finds", label: "2026 collection" },
         ],
       },
     ],
@@ -821,7 +802,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     ],
     relatedLinks: [
       { href: "/boonbuy-finds", label: "All BoonBuy finds" },
-      { href: "/boonbuy-sneakers", label: "Sneakers" },
+      { href: "/categories/shoes", label: "Sneakers" },
     ],
     getProducts: () => getEditorsPicks(96),
     productSectionTitle: "Best BoonBuy finds today",
@@ -881,8 +862,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Jordan retros, Nike Dunks, and Adidas Campus styles continue to lead searches. Check QC references for batch comparisons before you buy.",
         ],
         links: [
-          { href: "/boonbuy-sneakers", label: "BoonBuy sneakers" },
-          { href: "/best-jordan-finds-2026", label: "Jordan 2026" },
+          { href: "/categories/shoes", label: "BoonBuy sneakers" },
+          { href: "/brands/jordan", label: "Jordan 2026" },
         ],
       },
     ],
@@ -892,7 +873,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         answer: "Yes — product grids refresh daily with catalog sync.",
       },
     ],
-    relatedLinks: [{ href: "/top-rep-sneakers", label: "Top sneakers" }],
+    relatedLinks: [{ href: "/categories/shoes", label: "Top sneakers" }],
     getProducts: TOP_LISTS["top-rep-sneakers"].getProducts,
     productSectionTitle: "Best sneakers 2026",
   },
@@ -914,8 +895,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Moncler and Canada Goose lead jacket searches. Budget for shipping weight and always QC before you approve warehouse photos.",
         ],
         links: [
-          { href: "/boonbuy-jackets", label: "BoonBuy jackets" },
-          { href: "/collections/best-moncler-finds", label: "Moncler finds" },
+          { href: "/categories/coats-and-jackets", label: "BoonBuy jackets" },
+          { href: "/brands/moncler", label: "Moncler finds" },
         ],
       },
     ],
@@ -948,8 +929,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "QC hardware, stitching, and leather texture carefully. Bags are high-value items — warehouse QC is essential.",
         ],
         links: [
-          { href: "/top-designer-bags", label: "Designer bags" },
-          { href: "/collections/best-bags", label: "Bag collection" },
+          { href: "/categories/bags", label: "Designer bags" },
         ],
       },
     ],
@@ -960,7 +940,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Louis Vuitton, Gucci, and Goyard styles have the most QC references. Always request warehouse photos before shipping.",
       },
     ],
-    relatedLinks: [{ href: "/boonbuy-products", label: "All products" }],
+    relatedLinks: [{ href: "/boonbuy-finds", label: "All products" }],
     getProducts: TOP_LISTS["top-designer-bags"].getProducts,
     productSectionTitle: "Best bags 2026",
   },
@@ -1013,8 +993,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Mix budget tees and accessories with one higher-value sneaker or jacket to optimize shipping. Confirm live BoonBuy prices at checkout.",
         ],
         links: [
-          { href: "/top-budget-finds", label: "Budget list" },
-          { href: "/deals", label: "Deals page" },
+          { href: "/best-budget-finds", label: "Budget list" },
+          { href: "/latest-finds", label: "Deals page" },
         ],
       },
     ],
@@ -1025,7 +1005,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "List prices sync from the catalog. Confirm the live BoonBuy price at checkout before paying.",
       },
     ],
-    relatedLinks: [{ href: "/best-boonbuy-finds", label: "Best finds" }],
+    relatedLinks: [{ href: "/boonbuy-finds", label: "Best finds" }],
     getProducts: TOP_LISTS["top-products-under-50"].getProducts,
     productSectionTitle: "Finds under $50",
   },
@@ -1048,9 +1028,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Hoodies are ideal haul fillers — lighter than puffers but higher engagement than basic tees. Compare print placement and drawstrings in QC before shipping.",
         ],
         links: [
-          { href: "/categories/hoodies", label: "Hoodie category" },
+          { href: "/categories/hoodies-and-pants", label: "Hoodie category" },
           { href: "/brands/stussy", label: "Stussy finds" },
-          { href: "/best-hoodies", label: "Best hoodies list" },
         ],
       },
     ],
@@ -1062,7 +1041,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       },
     ],
     relatedLinks: [
-      { href: "/best-boonbuy-finds", label: "Best finds" },
+      { href: "/boonbuy-finds", label: "Best finds" },
       { href: "/boonbuy-finds", label: "All finds" },
     ],
     getProducts: () =>
@@ -1096,8 +1075,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Many of the best Weidian finds include QC reference links from previous buyers — compare before you order.",
         ],
         links: [
-          { href: "/boonbuy-weidian", label: "Weidian guide" },
-          { href: "/guides/how-to-buy-from-weidian", label: "How to buy from Weidian" },
+          { href: "/how-to-buy-from-weidian", label: "Weidian guide" },
+          { href: "/how-to-buy-from-weidian", label: "How to buy from Weidian" },
         ],
       },
     ],
@@ -1110,7 +1089,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
     ],
     relatedLinks: [
       { href: "/boonbuy-finds", label: "BoonBuy finds" },
-      { href: "/best-boonbuy-finds", label: "Best finds" },
+      { href: "/boonbuy-finds", label: "Best finds" },
     ],
     getProducts: () =>
       filterFeaturedEligible(
@@ -1136,8 +1115,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Under-$20 items are great for testing BoonBuy workflow before bigger purchases. Bundle several budget pieces to spread shipping cost.",
         ],
         links: [
-          { href: "/best-under-20", label: "Under $20 list" },
-          { href: "/deals", label: "Deals" },
+          { href: "/best-budget-finds", label: "Under $20 list" },
+          { href: "/latest-finds", label: "Deals" },
         ],
       },
     ],
@@ -1148,7 +1127,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "Best as part of a multi-item haul. Solo shipping on a single $15 tee rarely makes financial sense.",
       },
     ],
-    relatedLinks: [{ href: "/best-boonbuy-finds-under-50", label: "Under $50" }],
+    relatedLinks: [{ href: "/best-budget-finds", label: "Under $50" }],
     getProducts: TOP_LISTS["top-products-under-20"].getProducts,
     productSectionTitle: "Finds under $20",
   },
@@ -1170,13 +1149,13 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "The under-$100 lane covers most sneakers and many jackets. Compare QC references and confirm live BoonBuy prices at checkout.",
         ],
         links: [
-          { href: "/best-under-100", label: "Under $100 list" },
-          { href: "/best-sneakers", label: "Best sneakers" },
+          { href: "/best-budget-finds", label: "Under $100 list" },
+          { href: "/categories/shoes", label: "Best sneakers" },
         ],
       },
     ],
     faqs: [],
-    relatedLinks: [{ href: "/best-boonbuy-finds", label: "Best finds" }],
+    relatedLinks: [{ href: "/boonbuy-finds", label: "Best finds" }],
     getProducts: TOP_LISTS["top-products-under-100"].getProducts,
     productSectionTitle: "Finds under $100",
   },
@@ -1199,7 +1178,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         ],
         links: [
           { href: "/boonbuy-qc", label: "BoonBuy QC guide" },
-          { href: "/guides/how-to-check-qc-photos", label: "Check QC photos" },
+          { href: "/guides/what-are-qc-photos", label: "Check QC photos" },
         ],
       },
     ],
@@ -1211,8 +1190,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       },
     ],
     relatedLinks: [
-      { href: "/best-qc-items", label: "Best QC items" },
-      { href: "/collections/best-qc-approved-finds", label: "QC collection" },
+      { href: "/boonbuy-qc", label: "Best QC items" },
     ],
     getProducts: () => withQc(96),
     productSectionTitle: "Top QC finds",
@@ -1236,7 +1214,6 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
         ],
         links: [
           { href: "/trending", label: "Trending page" },
-          { href: "/most-popular-finds-now", label: "Popular today" },
         ],
       },
     ],
@@ -1247,8 +1224,8 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
       },
     ],
     relatedLinks: [
-      { href: "/best-boonbuy-finds", label: "Best finds" },
-      { href: "/best-finds-this-week", label: "This week" },
+      { href: "/boonbuy-finds", label: "Best finds" },
+      { href: "/latest-finds", label: "This week" },
     ],
     getProducts: () => filterFeaturedEligible(priced(getTrendingProducts())).slice(0, 96),
     productSectionTitle: "Trending now",
@@ -1271,14 +1248,14 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingConfig> = {
           "This page highlights the strongest catalog entries for 2026 — sneakers, outerwear, and designer accessories with the best photos and QC coverage.",
         ],
         links: [
-          { href: "/collections/best-boonbuy-finds-2026", label: "2026 collection" },
-          { href: "/best-boonbuy-sneakers-2026", label: "Sneakers 2026" },
+          { href: "/boonbuy-finds", label: "2026 collection" },
+          { href: "/categories/shoes", label: "Sneakers 2026" },
         ],
       },
     ],
     faqs: [],
     relatedLinks: [
-      { href: "/best-boonbuy-finds", label: "Best finds hub" },
+      { href: "/boonbuy-finds", label: "Best finds hub" },
       { href: "/boonbuy-finds", label: "All finds" },
     ],
     getProducts: () => getEditorsPicks(96),

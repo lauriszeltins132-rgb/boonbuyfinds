@@ -20,7 +20,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
           "On BoonBuy Finds, open a product listing you have already compared. Use the agent link on that page so BoonBuy loads the intended marketplace item. Skipping straight to BoonBuy search can land on the wrong variant.",
         ],
         links: [
-          { href: "/guides/how-to-use-boonbuy-agent-links", label: "Using agent links" },
+          { href: "/how-to-use-boonbuy", label: "Using agent links" },
           { href: "/trending", label: "Trending listings" },
         ],
       },
@@ -29,7 +29,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Match color, size, and price to what you saw on the find page. Chinese sizing runs small on a lot of apparel — read the listing notes. Pay with balance or your saved method and wait for purchased status.",
         ],
-        links: [{ href: "/guides/beginner-guide-to-boonbuy", label: "Beginner guide" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "Beginner guide" }],
       },
       {
         heading: "Track warehouse arrival",
@@ -43,8 +43,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
           "Review warehouse photos against QC references you read during browsing. Approve good pairs, flag bad ones before freight. Add approved items to a parcel when you are ready.",
         ],
         links: [
-          { href: "/guides/how-to-build-your-first-haul", label: "Build a haul" },
-          { href: "/how-to-buy", label: "How to buy hub" },
+          { href: "/how-to-use-boonbuy", label: "Build a haul" },
         ],
       },
     ],
@@ -92,7 +91,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
           "Many product listings here source from Weidian URLs embedded in the agent link. Filter by category or brand, open the card, and read any notes on the row before you click through.",
         ],
         links: [
-          { href: "/recently-added", label: "Recently added" },
+          { href: "/latest-finds", label: "Recently added" },
           { href: "/brands", label: "Brand pages" },
         ],
       },
@@ -101,14 +100,14 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "BoonBuy resolves the Weidian item and shows purchasable options. Confirm SKU, size, and color — Weidian shops love slightly different option names for the same thing.",
         ],
-        links: [{ href: "/guides/how-to-use-boonbuy-agent-links", label: "Agent link tips" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "Agent link tips" }],
       },
       {
         heading: "After purchase",
         paragraphs: [
           "Weidian domestic shipping is usually fast relative to international legs. When QC lands, compare to reference photos you saved while browsing. Use your own judgment on whether flaws are acceptable for the price.",
         ],
-        links: [{ href: "/guides/how-boonbuy-works", label: "Full BoonBuy flow" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "Full BoonBuy flow" }],
       },
     ],
     faqs: [
@@ -143,7 +142,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
           "Taobao listings often have more review photos and structured size charts, but language and domestic-only checkout remain barriers. Agent links bridge that gap.",
         ],
         links: [
-          { href: "/guides/how-to-buy-from-weidian", label: "Weidian guide" },
+          { href: "/how-to-buy-from-weidian", label: "Weidian guide" },
           { href: "/guides/how-to-buy-from-1688", label: "1688 guide" },
         ],
       },
@@ -168,7 +167,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Complete payment on BoonBuy, not on Taobao directly. Warehouse QC is where you confirm the seller sent the colorway you picked. QC references from the find page are comparison material, not a substitute.",
         ],
-        links: [{ href: "/guides/how-to-order-from-boonbuy", label: "Order walkthrough" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "Order walkthrough" }],
       },
     ],
     faqs: [
@@ -207,7 +206,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Listings target shops and resellers. You might see tiered pricing by quantity or a minimum order count. Not every 1688 link is meant for one pair of shoes — check the find notes and BoonBuy options.",
         ],
-        links: [{ href: "/guides/how-to-buy-from-taobao", label: "Taobao guide" }],
+        links: [{ href: "/how-to-buy-from-taobao", label: "Taobao guide" }],
       },
       {
         heading: "Find 1688 rows on BoonBuy Finds",
@@ -216,7 +215,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/categories", label: "Categories" },
-          { href: "/recently-added", label: "Recently added" },
+          { href: "/latest-finds", label: "Recently added" },
         ],
       },
       {
@@ -224,14 +223,14 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Open the agent link and verify BoonBuy lists the quantity you actually want. Buying three when you meant one changes shipping weight and cost. If MOQ is too high, pick a different find.",
         ],
-        links: [{ href: "/guides/how-to-use-boonbuy-agent-links", label: "Agent links" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "Agent links" }],
       },
       {
         heading: "QC still applies",
         paragraphs: [
           "Wholesale does not mean skip inspection. Warehouse photos matter even on cheap blanks — wrong color or bad fabric is still a failed order for your purposes.",
         ],
-        links: [{ href: "/guides/how-to-build-your-first-haul", label: "Haul basics" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "Haul basics" }],
       },
     ],
     faqs: [
@@ -267,7 +266,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
         ],
         links: [
           { href: "/trending", label: "Trending finds" },
-          { href: "/what-is-boonbuy-finds", label: "Browse the site" },
+          { href: "/about", label: "Browse the site" },
         ],
       },
       {
@@ -275,7 +274,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "You do not need one mega checkout day. Buy item one, see how fast it hits the warehouse, then add item two while the first waits in storage. Just watch free storage timers on BoonBuy.",
         ],
-        links: [{ href: "/guides/how-to-order-from-boonbuy", label: "How to order" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "How to order" }],
       },
       {
         heading: "Approve QC before you bundle",
@@ -289,8 +288,8 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
           "Select approved lines, choose a shipping method for your country, declare honestly per BoonBuy's form, and pay freight. Track until delivery — that experience informs how big your second haul should be.",
         ],
         links: [
-          { href: "/guides/how-to-save-money-on-shipping", label: "Shipping savings" },
-          { href: "/how-to-buy", label: "How to buy hub" },
+          { href: "/boonbuy-shipping", label: "Shipping savings" },
+          { href: "/how-to-use-boonbuy", label: "How to buy hub" },
         ],
       },
     ],
@@ -330,7 +329,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "International parcels have a base fee. Three items in one box usually beat three separate shipments. Use BoonBuy Finds to shortlist finds over a week or two, then ship once.",
         ],
-        links: [{ href: "/guides/how-to-build-your-first-haul", label: "Build a haul" }],
+        links: [{ href: "/how-to-use-boonbuy", label: "Build a haul" }],
       },
       {
         heading: "Trim dead weight",
@@ -344,8 +343,8 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
           "Cheapest is not always best. Read recent delivery times for your country, customs habits, and size limits. A mid-priced line with tracking you trust beats a lost budget parcel.",
         ],
         links: [
-          { href: "/guides/how-to-order-from-boonbuy", label: "Order and ship flow" },
-          { href: "/recently-added", label: "Stock up on small finds" },
+          { href: "/how-to-use-boonbuy", label: "Order and ship flow" },
+          { href: "/latest-finds", label: "Stock up on small finds" },
         ],
       },
       {
@@ -396,7 +395,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
           "Each product listing on this site includes a button or link to BoonBuy. That is the agent link for that row. It should match the price, photo, and title you were browsing — if it does not, go back and try another find.",
         ],
         links: [
-          { href: "/what-is-boonbuy-finds", label: "Using BoonBuy Finds" },
+          { href: "/about", label: "Using BoonBuy Finds" },
           { href: "/trending", label: "Example listings" },
         ],
       },
@@ -405,7 +404,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
         paragraphs: [
           "Spreadsheet URLs go stale. Always open agent links from the live product page on BoonBuy Finds rather than a bookmark from last month. Imports refresh on recently added when curators update rows.",
         ],
-        links: [{ href: "/recently-added", label: "Recently added" }],
+        links: [{ href: "/latest-finds", label: "Recently added" }],
       },
       {
         heading: "Verify on BoonBuy before paying",
@@ -413,7 +412,7 @@ export const BUYING_GUIDES: Record<string, GuidePage> = {
           "BoonBuy shows the live marketplace listing. Confirm color code, size, and thumbnail. QC references on the find page helped you browse before buying — this screen is the last check before money leaves your account.",
         ],
         links: [
-          { href: "/guides/how-to-order-from-boonbuy", label: "Complete an order" },
+          { href: "/how-to-use-boonbuy", label: "Complete an order" },
           { href: "/brands/nike", label: "Browse Nike finds" },
         ],
       },

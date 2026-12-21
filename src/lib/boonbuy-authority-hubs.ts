@@ -13,7 +13,7 @@ const AUTHORITY_GRAPH = [
   { href: "/boonbuy-invite-code", label: "Invite code" },
   { href: "/boonbuy-warehouse", label: "Warehouse" },
   { href: "/boonbuy-review", label: "Review" },
-  { href: "/is-boonbuy-legit", label: "Is BoonBuy legit?" },
+  { href: "/boonbuy-review", label: "Is BoonBuy legit?" },
   { href: "/boonbuy-telegram", label: "Telegram" },
 ] as const;
 
@@ -154,7 +154,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
             { href: "/brands/nike", label: "Nike" },
             { href: "/brands/jordan", label: "Jordan" },
             { href: "/categories/shoes", label: "Shoes" },
-            { href: "/categories/jackets", label: "Jackets" },
+            { href: "/categories/coats-and-jackets", label: "Jackets" },
           ],
         },
         {
@@ -165,7 +165,6 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
           ],
           links: [
             { href: "/boonbuy-qc", label: "BoonBuy QC hub" },
-            { href: "/top-qc-finds", label: "Top QC finds" },
           ],
         },
         {
@@ -312,7 +311,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       ],
       heroStatsKind: "qc",
       primaryCtas: [
-        { href: "/top-qc-finds", label: "Browse QC finds", primary: true },
+        { href: "/boonbuy-qc", label: "Browse QC finds", primary: true },
         { href: "/browse?qc=1", label: "Search QC finds" },
         { href: "/boonbuy-warehouse", label: "Warehouse guide" },
         { href: "/boonbuy-spreadsheet", label: "Spreadsheet hub" },
@@ -358,8 +357,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
             "Use Top QC Finds, QC-approved collections, and product pages that show a QC link. Prefer QC-linked rows for sneakers, bags, and outerwear.",
           ],
           links: [
-            { href: "/top-qc-finds", label: "Top QC finds" },
-            { href: "/collections/best-qc-approved-finds", label: "QC collection" },
+            { href: "/boonbuy-qc", label: "Top QC finds" },
           ],
         },
         {
@@ -493,8 +491,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       ],
       heroStatsKind: "default",
       primaryCtas: [
-        { href: "/boonbuy-shipping-coupon", label: "Shipping coupon", primary: true },
-        { href: "/boonbuy-coupons", label: "All coupons" },
+        { href: "/boonbuy-coupons", label: "Shipping coupon", primary: true },
         { href: "/boonbuy-warehouse", label: "Warehouse process" },
       ],
       sections: [
@@ -551,8 +548,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
             `Eligible new accounts can unlock up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping via the BoonBuy Finds invite (${BOONBUY_INVITE_CODE}) when the offer is active. Confirm live terms on BoonBuy before you rely on any percentage.`,
           ],
           links: [
-            { href: "/boonbuy-shipping-coupon", label: "Shipping coupon page" },
-            { href: "/boonbuy-coupons", label: "Coupons hub" },
+            { href: "/boonbuy-coupons", label: "Shipping coupon page" },
           ],
         },
         {
@@ -639,8 +635,8 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         { href: "/latest-finds", label: "New finds" },
         { href: "/brands", label: "Brands" },
         { href: "/categories", label: "Categories" },
-        { href: "/top-qc-finds", label: "QC finds" },
-        { href: "/best-under-50", label: "Budget finds" },
+        { href: "/boonbuy-qc", label: "QC finds" },
+        { href: "/best-budget-finds", label: "Budget finds" },
       ],
       sections: [
         {
@@ -665,7 +661,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
           ],
           links: [
             { href: "/trending", label: "Trending" },
-            { href: "/top-qc-finds", label: "Top QC" },
+            { href: "/boonbuy-qc", label: "Top QC" },
           ],
         },
         {
@@ -676,8 +672,8 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
           ],
           links: [
             { href: "/categories/shoes", label: "Shoes" },
-            { href: "/categories/hoodies", label: "Hoodies" },
-            { href: "/categories/jackets", label: "Jackets" },
+            { href: "/categories/hoodies-and-pants", label: "Hoodies" },
+            { href: "/categories/coats-and-jackets", label: "Jackets" },
           ],
         },
         {
