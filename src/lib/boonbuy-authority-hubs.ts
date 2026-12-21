@@ -32,7 +32,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       path: "/boonbuy-spreadsheet",
       badge: "BoonBuy spreadsheet",
       breadcrumbLabel: "BoonBuy Spreadsheet",
-      title: `BoonBuy Spreadsheet ${SEO_YEAR} | ${stats.qcCountLabel} QC Finds With Links`,
+      title: `BoonBuy Spreadsheet ${SEO_YEAR} | ${stats.findCountLabel} Finds, ${stats.qcCountLabel} With QC Photos`,
       metaDescription: `The BoonBuy spreadsheet as a searchable table: ${stats.findCountLabel} finds, ${stats.qcCountLabel} with QC photos, each with category, price and a direct BoonBuy link.`,
       h1: `BoonBuy Spreadsheet ${SEO_YEAR}`,
       intro: "Search updated BoonBuy finds with product links, prices, brands and QC references.",
