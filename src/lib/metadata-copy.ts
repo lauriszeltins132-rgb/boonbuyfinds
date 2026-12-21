@@ -144,8 +144,8 @@ export function buildCategoryMetaDescription(
 }
 
 /** "{Brand} BoonBuy Finds" matches brand + agent searches; no "coupons" (we have no brand coupons). */
-export function buildBrandMetaTitle(name: string): string {
-  return truncateMetaTitle(`${name} BoonBuy Finds | QC Photos & Direct Links`);
+export function buildBrandMetaTitle(name: string, hasQc = true): string {
+  return truncateMetaTitle(`${name} BoonBuy Finds | ${hasQc ? "QC Photos" : "Prices"} & Direct Links`);
 }
 
 export function buildBrandMetaDescription(

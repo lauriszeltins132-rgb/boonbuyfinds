@@ -89,7 +89,43 @@ const KNOWN_BRANDS = [
   "Casio",
   "Apple",
   "Sony",
+  "Zara",
+  "LV",
+  "Casablanca",
+  "Cartier",
+  "Tissot",
+  "Dyson",
+  "Saint Laurent",
+  "YSL",
+  "Skims",
+  "Trapstar",
+  "Hellstar",
+  "Celine",
+  "Patagonia",
+  "Dsquared2",
+  "Audemars Piguet",
+  "Patek Philippe",
+  "Omega",
+  "Longines",
+  "Syna World",
+  "Enfants Riches Deprimes",
+  "Tommy Hilfiger",
+  "Tommy",
+  "Calvin Klein",
+  "Coach",
+  "Armani",
+  "Vlone",
+  "Lanvin",
+  "MLB",
+  "Boss",
 ];
+
+// Short names must stand alone: "LV" is inside "Calvin", "Boss" inside "Embossed".
+const WHOLE_WORD_BRANDS = new Set(["LV", "YSL", "MLB", "BOSS"]);
+function mentions(upper: string, brand: string): boolean {
+  const b = brand.toUpperCase();
+  return WHOLE_WORD_BRANDS.has(b) ? new RegExp(`\\b${b}\\b`).test(upper) : upper.includes(b);
+}
 
 export type BrandInfo = {
   name: string;
@@ -107,7 +143,7 @@ const KNOWN_BRANDS_BY_LENGTH = [...KNOWN_BRANDS].sort((a, b) => b.length - a.len
 export function extractBrand(productName: string): string | null {
   const upper = productName.toUpperCase();
   for (const brand of KNOWN_BRANDS_BY_LENGTH) {
-    if (upper.includes(brand.toUpperCase())) {
+    if (mentions(upper, brand)) {
       return normalizeBrandDisplayName(brand);
     }
   }
@@ -121,7 +157,7 @@ export function extractAllBrands(text: string): string[] {
   const used = new Set<string>();
 
   for (const brand of KNOWN_BRANDS_BY_LENGTH) {
-    if (!upper.includes(brand.toUpperCase())) continue;
+    if (!mentions(upper, brand)) continue;
     const canonical = normalizeBrandDisplayName(brand);
     const key = canonical.toLowerCase();
     if (used.has(key)) continue;

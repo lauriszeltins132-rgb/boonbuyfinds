@@ -57,11 +57,10 @@ export async function generateMetadata({
   const brand = getBrandBySlug(getAllProducts(), canonicalSlug);
   if (!brand) return {};
 
-  const copy = getBrandSeo(
-    canonicalSlug,
-    brand.name,
-    countListings(getProductsByBrandSlug(getAllProducts(), canonicalSlug))
-  );
+  const brandProducts = getProductsByBrandSlug(getAllProducts(), canonicalSlug);
+  const copy = getBrandSeo(canonicalSlug, brand.name, countListings(brandProducts), {
+    qcCount: brandProducts.filter((product) => Boolean(product.qc_link)).length,
+  });
   const indexable = isBrandIndexable(brand);
   return {
     ...buildPageMetadata({

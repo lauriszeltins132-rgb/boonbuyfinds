@@ -11,6 +11,8 @@ export const BRAND_DISPLAY_ALIASES: Record<string, string> = {
   "Maison Mihara Yasuhiro": "Mihara Yasuhiro",
   "Polo Ralph Lauren": "Ralph Lauren",
   LV: "Louis Vuitton",
+  YSL: "Saint Laurent",
+  Tommy: "Tommy Hilfiger",
 };
 
 /**
