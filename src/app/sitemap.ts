@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { getBrandCategoryPages, getBrandCategoryPath } from "@/lib/brand-category-pages";
 import { CATEGORY_ALIAS_SLUGS, resolveCategorySlug } from "@/lib/category-aliases";
 import { COLLECTION_SLUGS, COLLECTIONS } from "@/lib/collections";
 import { getIndexableBrands } from "@/lib/brand-indexability";
@@ -275,6 +276,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Indexable brands only — never vanity hosts, short aliases, or thin inventory.
   for (const brand of brands) {
     routes.push(entry(`/brands/${brand.slug}`, "weekly", 0.75, synced));
+  }
+  for (const page of getBrandCategoryPages()) {
+    routes.push(entry(getBrandCategoryPath(page), "weekly", 0.7, synced));
   }
 
   for (const slug of SHARE_COLLECTION_SLUGS) {

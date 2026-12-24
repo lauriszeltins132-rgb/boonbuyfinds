@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     "boonbuy spreadsheet",
     "weidian finds",
     "taobao finds",
-    "qc approved finds",
+    "qc photo finds",
     "sneaker finds",
     "fashion finds",
   ],

@@ -31,6 +31,7 @@ import { countListings, getAllProducts, getCategories, getLatestProducts } from 
 import { getBrandPageRails } from "@/lib/brand-page-rails";
 import { getBrandSeo } from "@/lib/seo-content";
 import { getBrandCollectionHref } from "@/lib/brand-collections";
+import { getBrandCategoryPagesForBrand, getBrandCategoryPath } from "@/lib/brand-category-pages";
 import { buildPageMetadata } from "@/lib/seo";
 import { getProductHref } from "@/lib/slugs";
 import { SITE_URL } from "@/lib/site";
@@ -107,6 +108,7 @@ export default async function BrandLandingPage({ params }: BrandPageProps) {
   });
   const allBrands = getBrandsFromProducts(allProducts);
   const relatedBrands = getRelatedIndexableBrands(allBrands, canonicalSlug, 12);
+  const categoryPages = getBrandCategoryPagesForBrand(canonicalSlug);
 
   const breadcrumbs = [
     { label: "Home", href: "/" },
@@ -161,6 +163,19 @@ export default async function BrandLandingPage({ params }: BrandPageProps) {
             <Link href="/boonbuy-invite-code" className="text-accent hover:underline">Invite code</Link>
             <Link href="/boonbuy-qc" className="text-accent hover:underline">QC</Link>
           </p>
+          {categoryPages.length ? (
+            <nav aria-label={`${brand.name} spreadsheets by category`} className="mt-3 flex flex-wrap gap-2">
+              {categoryPages.map((page) => (
+                <Link
+                  key={page.tabSlug}
+                  href={getBrandCategoryPath(page)}
+                  className="rounded-full border border-border px-3 py-1.5 text-sm font-semibold hover:border-accent hover:text-accent"
+                >
+                  {brand.name} {page.tabLabel} ({page.products.length})
+                </Link>
+              ))}
+            </nav>
+          ) : null}
           {collectionHref ? (
             <p className="mt-2">
               <Link

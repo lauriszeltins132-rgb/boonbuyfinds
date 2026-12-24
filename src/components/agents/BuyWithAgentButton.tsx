@@ -10,7 +10,8 @@ type BuyLocation =
   | "product_page_sticky"
   | "product_modal"
   | "daily_drop"
-  | "spreadsheet_table";
+  | "spreadsheet_table"
+  | "brand_category_table";
 
 type BuyWithAgentButtonProps = {
   product: Product;

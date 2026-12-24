@@ -1,26 +1,16 @@
 import Link from "next/link";
-import BuyWithAgentButton from "@/components/agents/BuyWithAgentButton";
+import SheetRowsTable from "@/components/SheetRowsTable";
 import SchemaScript from "@/components/SchemaScript";
-import { formatProductPrice } from "@/lib/pricing";
+import { SHEET_TABS } from "@/lib/brand-category-pages";
 import { ACTUAL_CATALOG_COUNT } from "@/lib/catalog-count-public";
 import { getDatasetSyncedIso } from "@/lib/catalog-meta";
 import { formatContentDate } from "@/lib/content-dates";
 import { SITE_NAME } from "@/lib/constants";
 import { SITE_URL } from "@/lib/site";
-import { getAllProductSlugs, getProductBySlug, getProductHref } from "@/lib/slugs";
+import { getAllProductSlugs, getProductBySlug } from "@/lib/slugs";
 import type { Product } from "@/lib/types";
 
 const ROWS_PER_TAB = 25;
-// Tab order follows the source spreadsheet's tabs.
-const TABS: { slug: string; label: string }[] = [
-  { slug: "shoes", label: "Shoes" },
-  { slug: "hoodies-and-pants", label: "Hoodies & Pants" },
-  { slug: "coats-and-jackets", label: "Jackets" },
-  { slug: "tshirts-and-shorts", label: "Tees & Shorts" },
-  { slug: "accessories", label: "Accessories" },
-  { slug: "women", label: "Women" },
-  { slug: "electronics", label: "Tech" },
-];
 const CSV_PATH = "/boonbuy-spreadsheet.csv";
 
 /** The spreadsheet itself, in tabs like the Google Sheets "boonbuy spreadsheet" searchers expect. */
@@ -31,7 +21,7 @@ export default function SpreadsheetTable() {
     .filter((product): product is Product => Boolean(product));
   // QC-linked rows first, then rows with a known price.
   const rank = (p: Product) => (p.qc_link?.trim() ? 0 : 2) + (p.price != null && !p.price_conflict ? 0 : 1);
-  const tabs = TABS.map((tab) => {
+  const tabs = SHEET_TABS.map((tab) => {
     const rows = all.filter((p) => p.type_slug === tab.slug);
     return { ...tab, total: rows.length, rows: [...rows].sort((a, b) => rank(a) - rank(b)).slice(0, ROWS_PER_TAB) };
   }).filter((tab) => tab.rows.length > 0);
@@ -107,46 +97,7 @@ export default function SpreadsheetTable() {
               All {tab.total.toLocaleString("en-US")} {tab.label.toLowerCase()} →
             </Link>
           </div>
-          <div className="mt-3 -mx-1 overflow-x-auto sm:mx-0">
-            <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
-              <thead>
-                <tr className="border-b border-border bg-surface/40">
-                  {["Item", "Price", "QC", "Buy"].map((h) => (
-                    <th
-                      key={h}
-                      scope="col"
-                      className="px-3 py-3 text-xs font-bold uppercase tracking-[0.12em] text-muted"
-                    >
-                      {h}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {tab.rows.map((product) => (
-                  <tr key={product.id} className="border-b border-border/60">
-                    <td className="px-3 py-2.5">
-                      <Link
-                        href={getProductHref(product)}
-                        className="font-semibold text-foreground hover:text-accent"
-                      >
-                        {product.product_name}
-                      </Link>
-                    </td>
-                    <td className="whitespace-nowrap px-3 py-2.5 text-muted">
-                      {formatProductPrice(product.price, "USD", product.price_conflict)}
-                    </td>
-                    <td className="whitespace-nowrap px-3 py-2.5 text-muted">
-                      {product.qc_link?.trim() ? "QC photos linked" : "No QC photos linked yet"}
-                    </td>
-                    <td className="px-3 py-2.5">
-                      <BuyWithAgentButton product={product} location="spreadsheet_table" compact />
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <SheetRowsTable rows={tab.rows} location="spreadsheet_table" />
         </div>
       ))}
     </section>

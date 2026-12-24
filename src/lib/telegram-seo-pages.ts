@@ -438,7 +438,7 @@ const TOPIC_PAGES: Record<string, TelegramSeoPageConfig> = {
     focus: "topic",
     keywords: [
       "qc finds telegram",
-      "qc approved finds telegram",
+      "qc photo finds telegram",
       "boonbuy qc telegram",
       "qc photos telegram",
       "warehouse photos telegram",
