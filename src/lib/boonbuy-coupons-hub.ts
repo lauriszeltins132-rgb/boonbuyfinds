@@ -53,7 +53,7 @@ export function getBoonBuyCouponsLastVerifiedLabel(): string {
 }
 
 export const BOONBUY_COUPONS_META = {
-  title: `Best BoonBuy Coupons ${SEO_YEAR} | ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% Shipping + ${BOONBUY_INVITE_CODE}`,
+  title: `BoonBuy Coupon Code ${SEO_YEAR} | ${BOONBUY_INVITE_CODE} + ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% Shipping Coupons`,
   description: `Current BoonBuy coupons for ${SEO_YEAR}: up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping for eligible new accounts, how shipping coupons apply, and why a coupon may not work. Invite code ${BOONBUY_INVITE_CODE} is explained on the invite-code page.`,
   h1: `Best BoonBuy Coupons ${SEO_YEAR}`,
   intro: `The current BoonBuy coupon on BoonBuy Finds is up to ${BOONBUY_SHIPPING_DISCOUNT_PERCENT}% off shipping for eligible new accounts. The signup code is ${BOONBUY_INVITE_CODE}. Shipping coupons are chosen when you pay freight, not as a markdown on every product.`,
