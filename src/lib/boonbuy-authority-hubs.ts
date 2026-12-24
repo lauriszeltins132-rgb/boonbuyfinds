@@ -1,4 +1,4 @@
-import { BOONBUY_INVITE_CODE, BOONBUY_SHIPPING_DISCOUNT_PERCENT } from "@/lib/constants";
+import { BOONBUY_INVITE_CODE, BOONBUY_SHIPPING_DISCOUNT_PERCENT, SOCIAL_LINKS } from "@/lib/constants";
 import type { AuthorityHubConfig } from "@/lib/boonbuy-authority-hub-types";
 import { getAuthorityCatalogStats } from "@/lib/boonbuy-authority-stats";
 import { SEO_YEAR } from "@/lib/seo-year";
@@ -1117,7 +1117,7 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
       breadcrumbLabel: "BoonBuy Telegram",
       title: `BoonBuy Telegram | Join BoonBuy Finds Channel ${SEO_YEAR}`,
       metaDescription:
-        "Join BoonBuy Telegram for daily finds, QC alerts, spreadsheet updates, and price drops. Official BoonBuy Finds channel with above-the-fold join CTA.",
+        "Join BoonBuy Telegram (@RNFinds) for daily finds, QC photos, spreadsheet updates and price drops, then search every find with direct BoonBuy links.",
       h1: "BoonBuy Telegram",
       intro:
         "BoonBuy Telegram, BoonBuy Finds Telegram, and spreadsheet Telegram updates — join first, then read how the channel fits the catalog.",
@@ -1134,17 +1134,17 @@ function buildHubs(): Record<string, AuthorityHubConfig> {
         "boonbuy spreadsheet telegram",
       ],
       directAnswer:
-        "Join the official BoonBuy Finds Telegram (@RNFinds) for daily finds, QC alerts, spreadsheet-style updates, and price-drop discussion — then use this site to search and open direct checkout links.",
+        "Join the BoonBuy Finds Telegram (@RNFinds) for daily finds, QC alerts, spreadsheet-style updates, and price-drop discussion — then use this site to search and open direct checkout links.",
       keyFacts: [
-        "Official handle: @RNFinds",
+        "Our handle: @RNFinds",
         "Use the Join Telegram button — avoid impersonators",
         "Telegram for speed · BoonBuy Finds for search",
         "Pinned messages often cover coupons and hubs",
       ],
       primaryCtas: [
+        { href: SOCIAL_LINKS.telegram, label: "Join @RNFinds on Telegram", external: true, primary: true },
         { href: "/boonbuy-spreadsheet", label: "Spreadsheet hub" },
         { href: "/latest-finds", label: "Latest finds" },
-        { href: "/boonbuy-qc", label: "QC hub" },
       ],
       telegramCta: true,
       sections: [

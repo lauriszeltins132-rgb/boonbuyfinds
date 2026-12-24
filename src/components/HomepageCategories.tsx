@@ -2,7 +2,8 @@ import { finalHref, isRetiredPath, uniqueLinks } from "@/lib/consolidated-links"
 import Image from "next/image";
 import Link from "next/link";
 import { hasExactPrice } from "@/lib/pricing";
-import { getAllProducts, getProductsByCategorySlug } from "@/lib/products";
+import { getProductsByCategorySlug } from "@/lib/products";
+import { getAllProductSlugs, getProductBySlug } from "@/lib/slugs";
 import type { CategoryInfo } from "@/lib/types";
 
 type HomepageCategoriesProps = {
@@ -38,10 +39,13 @@ export default function HomepageCategories({
     return category && cover ? [{ ...category, label, cover }] : [];
   }).slice(0, 6);
 
-  const priced = getAllProducts().filter((product) => hasExactPrice(product.price));
+  // One row per listing: the raw catalog repeats listings across feeds, which inflated these counts past the catalog size.
+  const priced = getAllProductSlugs()
+    .map((slug) => getProductBySlug(slug))
+    .filter((product) => product && hasExactPrice(product.price)) as { price: number }[];
   const budgets = BUDGETS.map((max) => ({
     max,
-    count: priced.filter((product) => (product.price as number) <= max).length,
+    count: priced.filter((product) => product.price <= max).length,
   }));
 
   return (

@@ -264,6 +264,9 @@ export default function BoonBuyAuthorityHub({
             ) : null}
           </aside>
 
+          {/* The page's own tool (spreadsheet, calculator) comes first: it is what the visitor searched for. */}
+          {children}
+
           {/* Live catalog proof before long-form SEO prose. */}
           {resolvedPreviewRails.some((rail) => rail.products.length > 0) ? (
             <section className="mt-8 scroll-mt-24">
@@ -313,8 +316,6 @@ export default function BoonBuyAuthorityHub({
               )}
             </section>
           ) : null}
-
-          {children}
 
           {liveTables.map((table) => (
             <section key={table.title} className="mt-10 scroll-mt-24">

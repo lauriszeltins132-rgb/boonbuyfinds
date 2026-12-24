@@ -130,8 +130,8 @@ export default function BrowsePage({ searchParams }: BrowsePageProps) {
       <div className="mx-auto max-w-7xl pb-4">
         <h1 className="text-2xl font-black sm:text-3xl">Browse BoonBuy Finds</h1>
         <p className="mt-1 text-sm text-muted">
-          Internal catalog search and filters. Brand and category SEO pages live
-          at clean URLs under /brands and /categories.
+          Search every find by name, brand or pasted Weidian/Taobao link, then
+          filter by category, price or QC photos.
         </p>
       </div>
       <Suspense

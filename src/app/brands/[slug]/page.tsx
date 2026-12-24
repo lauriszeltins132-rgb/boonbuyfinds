@@ -174,7 +174,7 @@ export default async function BrandLandingPage({ params }: BrandPageProps) {
         </div>
       </section>
 
-      <BrandStats brandName={brand.name} rails={rails} />
+      <BrandStats rails={rails} />
 
       <BrandProductRails brandSlug={canonicalSlug} brandName={brand.name} rails={rails} />
 

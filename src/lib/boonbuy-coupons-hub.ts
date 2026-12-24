@@ -41,7 +41,8 @@ export const BOONBUY_COUPON_INTENT_CLUSTER = [
  * Manual offer verification timestamp — bump when JOINUP / shipping % is re-checked.
  * Do not reuse catalog sync; coupon truth and catalog sync are different signals.
  */
-export const BOONBUY_COUPON_VERIFIED_AT = "2026-10-18T18:00:00.000Z";
+// Re-checked on boonbuy.com: new-user gift with a 40% off shipping coupon, added at sign-up.
+export const BOONBUY_COUPON_VERIFIED_AT = "2026-12-22T12:00:00.000Z";
 
 export function getBoonBuyCouponsLastVerifiedIso(): string {
   return BOONBUY_COUPON_VERIFIED_AT;

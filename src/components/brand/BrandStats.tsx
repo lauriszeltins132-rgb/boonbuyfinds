@@ -1,11 +1,10 @@
 import type { BrandPageRails } from "@/lib/brand-page-rails";
 
 type BrandStatsProps = {
-  brandName: string;
   rails: BrandPageRails;
 };
 
-export default function BrandStats({ brandName, rails }: BrandStatsProps) {
+export default function BrandStats({ rails }: BrandStatsProps) {
   const { stats } = rails;
   const items: { label: string; value: string }[] = [
     { label: "Indexed", value: stats.totalIndexed.toLocaleString() },
@@ -31,17 +30,9 @@ export default function BrandStats({ brandName, rails }: BrandStatsProps) {
   return (
     <section className="px-4 pb-4 sm:px-6">
       <div className="mx-auto max-w-7xl">
-        <p className="text-sm font-semibold text-foreground">
-          {stats.totalIndexed.toLocaleString()} {brandName} catalog listings
-          {stats.qcCount > 0
-            ? ` · ${stats.qcCount.toLocaleString()} with QC (${stats.qcPercent}%)`
-            : ""}
-          {stats.medianPrice != null
-            ? ` · median ~$${Math.round(stats.medianPrice)}`
-            : ""}
-        </p>
+        {/* The h1 subtitle already states these counts in a sentence; the chips are enough here. */}
         {items.length > 0 ? (
-          <ul className="mt-3 flex flex-wrap gap-2">
+          <ul className="flex flex-wrap gap-2">
             {items.map((item) => (
               <li
                 key={item.label}
